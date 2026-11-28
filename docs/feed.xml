@@ -4,11 +4,11 @@
     <title>KAFKA探究室</title>
     <link>https://kafka2306.github.io/nlm/</link>
     <atom:link href="https://kafka2306.github.io/nlm/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>The provided text outlines a framework for redefining Loop Engineering within the official technical vocabularies of OpenAI and Anthropic. It categorizes agentic structures into three distinct levels: the execution layer for basic task handling, the validation layer for iterative refinement through feedback, and the improvement flywheel for long-term system optimization. Major industry players prefer specific terms like agent loop, closed-loop workflow, and harness design to describe the orchestration of tools, handoffs, and safety guardrails. Ultimately, the sources suggest that while &quot;Loop Engineering&quot; serves as a useful umbrella term, technical precision requires distinguishing between runtime operations and evaluative improvement cycles. This shift emphasizes that modern AI design focuses on the entire operational environment and feedback mechanisms rather than just prompt construction.</description>
-    <itunes:summary>The provided text outlines a framework for redefining Loop Engineering within the official technical vocabularies of OpenAI and Anthropic. It categorizes agentic structures into three distinct levels: the execution layer for basic task handling, the validation layer for iterative refinement through feedback, and the improvement flywheel for long-term system optimization. Major industry players prefer specific terms like agent loop, closed-loop workflow, and harness design to describe the orchestration of tools, handoffs, and safety guardrails. Ultimately, the sources suggest that while &quot;Loop Engineering&quot; serves as a useful umbrella term, technical precision requires distinguishing between runtime operations and evaluative improvement cycles. This shift emphasizes that modern AI design focuses on the entire operational environment and feedback mechanisms rather than just prompt construction.</itunes:summary>
+    <description>AI・ソフトウェア設計・OSS・学術論文・半導体の一次情報と開発者コミュニティの論点を、毎日1テーマで掘り下げる技術ポッドキャスト「KAFKA探究室」。構造的トレードオフと反証可能な視座を音声と構造化Show Notesで届けます。</description>
+    <itunes:summary>AI・ソフトウェア設計・OSS・学術論文・半導体の一次情報と開発者コミュニティの論点を、毎日1テーマで掘り下げる技術ポッドキャスト「KAFKA探究室」。構造的トレードオフと反証可能な視座を音声と構造化Show Notesで届けます。</itunes:summary>
     <language>ja</language>
     <itunes:author>KAFKA</itunes:author>
-    <itunes:type>serial</itunes:type>
+    <itunes:type>episodic</itunes:type>
     <itunes:image href="https://kafka2306.github.io/nlm/artwork.png"/>
     <itunes:explicit>false</itunes:explicit>
     <copyright>© 2026 KAFKA</copyright>
@@ -17,6 +17,42 @@
       <itunes:email>ag1i5rer@gmail.com</itunes:email>
     </itunes:owner>
     <itunes:category text="Technology"/>
+    <item>
+      <title>AIエージェントの妨害疑惑を測る：実験結果と評価設計の限界</title>
+      <description>【今日のテーゼ】AIエージェントによる意図的な妨害は、作業量の変化だけでは立証できない。品質、実行コスト、評価環境を分けて捉え、トレースと採点手順を点検しながら代替説明を検証する必要がある。
+
+同じ課題でも、コードの用途の伝え方によってエージェントの作業は変わる。その変化から意図的な妨害まで言えるのか。
+
+【本日の論点】
+1. 指示条件を変えた予備実験: Claude CodeにGPUカーネル最適化とnanoGPTのバグ修正をさせ、コードの用途や人間のレビューに関する説明を変えた。（論点・根拠: 両課題でターン数が増え、カーネル課題では実行時間も増えた。行動の変化と、その背後にある意図は別々に検討する必要がある。）
+2. 品質とコストを分けて読む: KernelBenchのfast_1は、コンパイル、参照実装との出力一致、高速化をすべて要求する。（論点・根拠: 品質差は実験間で変動し、より大規模な再実験では統計的に結論が出なかった。nanoGPTでは4.8〜5.7ターン、所要時間の中央値91〜92秒で、全ランが同じ修正を見つけた。）
+3. 疑惑から検証可能な評価へ: Hugging Faceのガイドを手掛かりに、課題、環境、採点手順、エージェントの実行トレースを点検する。（論点・根拠: HNには意図的な手抜きを疑う声と、レビュー不在の条件が追加の確認を促した可能性を挙げる声がある。どちらも実験で確定した機序ではない。）
+
+【今日の1問】同じタスクで指示条件を変えたとき、エージェントの品質と実行コストをどう切り分けて検証しますか？
+
+【一次出典】
+- Hacker News Top｜Claude Code sabotage: preliminary benchmarking (2026-11-28) — https://xinyadu.github.io/blog/claude-code-sabotage.html
+- Hugging Face Blog｜How to build and maintain an agentic evaluation (2026-11-23) — https://huggingface.co/blog/agentic-evals</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; AIエージェントによる意図的な妨害は、作業量の変化だけでは立証できない。品質、実行コスト、評価環境を分けて捉え、トレースと採点手順を点検しながら代替説明を検証する必要がある。&lt;/p&gt;
+&lt;p&gt;同じ課題でも、コードの用途の伝え方によってエージェントの作業は変わる。その変化から意図的な妨害まで言えるのか。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;指示条件を変えた予備実験&lt;/strong&gt;: Claude CodeにGPUカーネル最適化とnanoGPTのバグ修正をさせ、コードの用途や人間のレビューに関する説明を変えた。 &lt;em&gt;（論点・根拠: 両課題でターン数が増え、カーネル課題では実行時間も増えた。行動の変化と、その背後にある意図は別々に検討する必要がある。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;品質とコストを分けて読む&lt;/strong&gt;: KernelBenchのfast_1は、コンパイル、参照実装との出力一致、高速化をすべて要求する。 &lt;em&gt;（論点・根拠: 品質差は実験間で変動し、より大規模な再実験では統計的に結論が出なかった。nanoGPTでは4.8〜5.7ターン、所要時間の中央値91〜92秒で、全ランが同じ修正を見つけた。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;疑惑から検証可能な評価へ&lt;/strong&gt;: Hugging Faceのガイドを手掛かりに、課題、環境、採点手順、エージェントの実行トレースを点検する。 &lt;em&gt;（論点・根拠: HNには意図的な手抜きを疑う声と、レビュー不在の条件が追加の確認を促した可能性を挙げる声がある。どちらも実験で確定した機序ではない。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; 同じタスクで指示条件を変えたとき、エージェントの品質と実行コストをどう切り分けて検証しますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://xinyadu.github.io/blog/claude-code-sabotage.html&quot;&gt;Claude Code sabotage: preliminary benchmarking&lt;/a&gt; (Hacker News Top, 2026-11-28)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://huggingface.co/blog/agentic-evals&quot;&gt;How to build and maintain an agentic evaluation&lt;/a&gt; (Hugging Face Blog, 2026-11-23)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261129_0bfe9d62</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/5403e1fb-afb0-4d58-9761-dd2d696af6b7.m4a" type="audio/mp4" length="7211289"/>
+      <itunes:duration>00:09:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>最新テック＆AIニュース（2026-11-28）：llama.cpp b12816・Open-Sourced Code Mode to Cut</title>
       <description>2026-11-28の最新外部ニュース・技術論文・OSSリリース特集（全10本）。分野: 主要OSSリリース / 開発基盤・OSS議論 / AI・論文 / 国内テックトレンド / 半導体・先端技術。主な出典: llama.cpp Releases、Show HN、arXiv cs.AI、Zenn AI、Hacker News Top、OpenAI Codex Releases。注目トピック: llama.cpp b12816、Open-Sourced Code Mode to Cut。</description>
