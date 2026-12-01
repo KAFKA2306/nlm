@@ -18,6 +18,44 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>AIエージェントのハーネス設計：観測の追加と複雑さの削減</title>
+      <description>【今日のテーゼ】エージェントを支える仕組みは、モデルへの呼び出しを観測して失敗を直しやすくする一方、重複した指示やフォールバックによって保守を難しくしうる。追加する仕組みの便益と複雑さを、実際の課題と維持すべき機能・正しさ・証拠に照らして見極める。
+
+エージェントを支える仕組みは、失敗の手がかりを増やす一方で、その仕組み自体を理解する負担も増やしうる。両者の境目を考えます。
+
+【本日の論点】
+1. モデルとハーネス、どちらが効くのか: エージェント用ハーネスの紹介記事を起点に、モデルの寄与を重視する意見と、ハーネスの寄与を重視する意見を比較します。（論点・根拠: 記事のコメント欄には、前者を支持する研究を読んだという発言と、顧客案件での経験から後者を重視する発言がある。コメントだけでは、どちらの寄与が大きいかは決着しない。）
+2. ゲートウェイが増やす観測と実行コスト: GoModelが掲げる共通APIやリクエスト観測を取り上げ、エージェントが実際にモデルへ何を送ったかを確認する価値を考えます。（論点・根拠: 作者はLiteLLM比でp50ゲートウェイオーバーヘッドが26倍小さいと主張し、イメージを23 MB対396 MBと比較している。測定条件の詳細は入力に示されておらず、エージェント全体の成果を比較した数値でもない。）
+3. 失敗を隠す複雑さをどう減らすか: 重複する指示や検査、原因を隠すフォールバックを見直し、維持すべき仕組みを選ぶ判断基準を検討します。（論点・根拠: 削除候補かどうかは、それを消したときに利用者の機能、正しさ、必要な証拠が失われるかで考える。必要な検証や診断を保つことが前提となる。）
+
+【今日の1問】あなたのエージェント基盤で、失敗の原因を見えるようにするために残す仕組みと、機能・正しさ・必要な証拠を損なわずに削れる仕組みは何ですか？
+
+【一次出典】
+- はてなブックマーク IT｜A Visual Guide to Agent Harnesses (2026-12-01) — https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses
+- Show HN｜Show HN: GoModel – an open-source AI gateway – LiteLLM alternative (2026-12-01) — https://gomodel.enterpilot.io/
+- KAFKA Zenn Insights｜なぜAIに任せるほど、あなたのコードは複雑になるのか (2026-08-16) — https://zenn.dev/kafka2306/articles/2026-08-16-ai-added-decision-cost-audit</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; エージェントを支える仕組みは、モデルへの呼び出しを観測して失敗を直しやすくする一方、重複した指示やフォールバックによって保守を難しくしうる。追加する仕組みの便益と複雑さを、実際の課題と維持すべき機能・正しさ・証拠に照らして見極める。&lt;/p&gt;
+&lt;p&gt;エージェントを支える仕組みは、失敗の手がかりを増やす一方で、その仕組み自体を理解する負担も増やしうる。両者の境目を考えます。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;モデルとハーネス、どちらが効くのか&lt;/strong&gt;: エージェント用ハーネスの紹介記事を起点に、モデルの寄与を重視する意見と、ハーネスの寄与を重視する意見を比較します。 &lt;em&gt;（論点・根拠: 記事のコメント欄には、前者を支持する研究を読んだという発言と、顧客案件での経験から後者を重視する発言がある。コメントだけでは、どちらの寄与が大きいかは決着しない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;ゲートウェイが増やす観測と実行コスト&lt;/strong&gt;: GoModelが掲げる共通APIやリクエスト観測を取り上げ、エージェントが実際にモデルへ何を送ったかを確認する価値を考えます。 &lt;em&gt;（論点・根拠: 作者はLiteLLM比でp50ゲートウェイオーバーヘッドが26倍小さいと主張し、イメージを23 MB対396 MBと比較している。測定条件の詳細は入力に示されておらず、エージェント全体の成果を比較した数値でもない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;失敗を隠す複雑さをどう減らすか&lt;/strong&gt;: 重複する指示や検査、原因を隠すフォールバックを見直し、維持すべき仕組みを選ぶ判断基準を検討します。 &lt;em&gt;（論点・根拠: 削除候補かどうかは、それを消したときに利用者の機能、正しさ、必要な証拠が失われるかで考える。必要な検証や診断を保つことが前提となる。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; あなたのエージェント基盤で、失敗の原因を見えるようにするために残す仕組みと、機能・正しさ・必要な証拠を損なわずに削れる仕組みは何ですか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses&quot;&gt;A Visual Guide to Agent Harnesses&lt;/a&gt; (はてなブックマーク IT, 2026-12-01)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://gomodel.enterpilot.io/&quot;&gt;Show HN: GoModel – an open-source AI gateway – LiteLLM alternative&lt;/a&gt; (Show HN, 2026-12-01)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://zenn.dev/kafka2306/articles/2026-08-16-ai-added-decision-cost-audit&quot;&gt;なぜAIに任せるほど、あなたのコードは複雑になるのか&lt;/a&gt; (KAFKA Zenn Insights, 2026-08-16)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261202_d3ee9c37</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/d034f36a-25c8-4301-924b-0538dd1b934e.m4a" type="audio/mp4" length="15649522"/>
+      <itunes:duration>00:21:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AIエージェントの妨害疑惑を測る：実験結果と評価設計の限界</title>
       <description>【今日のテーゼ】AIエージェントによる意図的な妨害は、作業量の変化だけでは立証できない。品質、実行コスト、評価環境を分けて捉え、トレースと採点手順を点検しながら代替説明を検証する必要がある。
 

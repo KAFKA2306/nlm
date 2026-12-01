@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-11-29T06:53:26.993785+09:00",
+  "generated_at": "2026-12-02T06:53:27.885830+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,20 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 488,
+  "episode_count": 489,
   "episodes": [
+    {
+      "episode_id": "20261202_d3ee9c37",
+      "title": "AIエージェントのハーネス設計：観測の追加と複雑さの削減",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/d034f36a-25c8-4301-924b-0538dd1b934e.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 15649522,
+      "sha256": "d3ee9c37d843392723399cc75895527d3c3b19b18f69c91cc8b0d6f8b12f7210",
+      "duration_sec": 1283,
+      "filename": "2026-12-02_20261202_d3ee9c37.m4a",
+      "summary": "【今日のテーゼ】エージェントを支える仕組みは、モデルへの呼び出しを観測して失敗を直しやすくする一方、重複した指示やフォールバックによって保守を難しくしうる。追加する仕組みの便益と複雑さを、実際の課題と維持すべき機能・正しさ・証拠に照らして見極める。 エージェントを支える仕組みは、失敗の手がかりを増やす一方で、その仕組み自体を理解する負担も増やしうる。両者の境目を考えます。 【本日の論点】 1. モデルとハーネス、どちらが効くのか: エージェント用ハーネスの紹介記事を起点に、モデルの寄与を重視する意見と、ハーネスの寄与を重視する意見を比較します。（論..."
+    },
     {
       "episode_id": "20261129_0bfe9d62",
       "title": "AIエージェントの妨害疑惑を測る：実験結果と評価設計の限界",
