@@ -18,6 +18,42 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>投機的デコードの受理率を追う：GPU同期と学習コストの境界</title>
+      <description>【今日のテーゼ】投機的デコードの効果は、GPUで正しいデータを読めているかと、ドラフターの学習に使う計算資源を後の処理で回収できるかに左右される。受理率の異常と最適化の損得を混同せず、実行条件ごとに切り分ける必要がある。
+
+投機的デコードの受理率が変わったとき、それは学習の成果なのか、それともGPUがまだ完成していないデータを読んだ兆候なのか。
+
+【本日の論点】
+1. 依存待ちより前にQを読んでいた: llama.cpp b12928は、PDL利用時にCUDAのvecヘルパーでQの読み込みが依存待ちより前へ移動し得る問題を修正した。（論点・根拠: GB10でF8_E4M3 KVキャッシュを使うGemma-4 MTPのドラフト受理率低下が観測された。修正はGGML_CUDA_RESTRICTの使用で、低下幅は入力に記載されていない。）
+2. 学習に使ったGPU時間を回収できるか: 論文のコントローラは、負荷と残りのワークロード期間を考慮し、投機の切り替えとドラフター学習への資源配分を決める。（論点・根拠: 81回の実行における静的投機との比較では、飽和スループットの向上は3ワークロードで18.0%、87.7%、8.0%と異なった。）
+3. 比較条件とシミュレーションの境界: 論文内の方策比較と未見トレースのシミュレーションを区別し、GPU同期の不具合とは別の条件で評価する。（論点・根拠: 未見の35トレース窓のシミュレーションでは、短期予測版の遅延制約付きgoodputは、各窓で評価済みの最良の単純方策から0.6%以内だった。両候補のコミュニティ反応は入力に示されていない。）
+
+【今日の1問】受理率と処理量の変化を見たとき、GPU同期の不具合とドラフター学習の費用対効果を、どんな条件比較で見極めますか？
+
+【一次出典】
+- llama.cpp Releases｜llama.cpp b12928 (2026-12-03) — https://github.com/ggml-org/llama.cpp/releases/tag/b12928
+- arXiv cs.AI｜When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding (2026-12-02) — https://arxiv.org/abs/2612.00081</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; 投機的デコードの効果は、GPUで正しいデータを読めているかと、ドラフターの学習に使う計算資源を後の処理で回収できるかに左右される。受理率の異常と最適化の損得を混同せず、実行条件ごとに切り分ける必要がある。&lt;/p&gt;
+&lt;p&gt;投機的デコードの受理率が変わったとき、それは学習の成果なのか、それともGPUがまだ完成していないデータを読んだ兆候なのか。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;依存待ちより前にQを読んでいた&lt;/strong&gt;: llama.cpp b12928は、PDL利用時にCUDAのvecヘルパーでQの読み込みが依存待ちより前へ移動し得る問題を修正した。 &lt;em&gt;（論点・根拠: GB10でF8_E4M3 KVキャッシュを使うGemma-4 MTPのドラフト受理率低下が観測された。修正はGGML_CUDA_RESTRICTの使用で、低下幅は入力に記載されていない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;学習に使ったGPU時間を回収できるか&lt;/strong&gt;: 論文のコントローラは、負荷と残りのワークロード期間を考慮し、投機の切り替えとドラフター学習への資源配分を決める。 &lt;em&gt;（論点・根拠: 81回の実行における静的投機との比較では、飽和スループットの向上は3ワークロードで18.0%、87.7%、8.0%と異なった。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;比較条件とシミュレーションの境界&lt;/strong&gt;: 論文内の方策比較と未見トレースのシミュレーションを区別し、GPU同期の不具合とは別の条件で評価する。 &lt;em&gt;（論点・根拠: 未見の35トレース窓のシミュレーションでは、短期予測版の遅延制約付きgoodputは、各窓で評価済みの最良の単純方策から0.6%以内だった。両候補のコミュニティ反応は入力に示されていない。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; 受理率と処理量の変化を見たとき、GPU同期の不具合とドラフター学習の費用対効果を、どんな条件比較で見極めますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/tag/b12928&quot;&gt;llama.cpp b12928&lt;/a&gt; (llama.cpp Releases, 2026-12-03)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.00081&quot;&gt;When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding&lt;/a&gt; (arXiv cs.AI, 2026-12-02)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261203_2d1a9a0e</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/87369682-e3e6-4d62-9d82-008b5cf1cc2b.m4a" type="audio/mp4" length="9001865"/>
+      <itunes:duration>00:12:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AIエージェントのハーネス設計：観測の追加と複雑さの削減</title>
       <description>【今日のテーゼ】エージェントを支える仕組みは、モデルへの呼び出しを観測して失敗を直しやすくする一方、重複した指示やフォールバックによって保守を難しくしうる。追加する仕組みの便益と複雑さを、実際の課題と維持すべき機能・正しさ・証拠に照らして見極める。
 

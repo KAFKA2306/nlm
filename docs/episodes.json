@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-02T06:53:27.885830+09:00",
+  "generated_at": "2026-12-03T06:40:34.207196+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,20 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 489,
+  "episode_count": 490,
   "episodes": [
+    {
+      "episode_id": "20261203_2d1a9a0e",
+      "title": "投機的デコードの受理率を追う：GPU同期と学習コストの境界",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/87369682-e3e6-4d62-9d82-008b5cf1cc2b.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 9001865,
+      "sha256": "2d1a9a0e27440ae992a2597b797147942464499df47962fc9dc0a3ca053f7b5c",
+      "duration_sec": 737,
+      "filename": "2026-12-03_20261203_2d1a9a0e.m4a",
+      "summary": "【今日のテーゼ】投機的デコードの効果は、GPUで正しいデータを読めているかと、ドラフターの学習に使う計算資源を後の処理で回収できるかに左右される。受理率の異常と最適化の損得を混同せず、実行条件ごとに切り分ける必要がある。 投機的デコードの受理率が変わったとき、それは学習の成果なのか、それともGPUがまだ完成していないデータを読んだ兆候なのか。 【本日の論点】 1. 依存待ちより前にQを読んでいた: llama.cpp b12928は、PDL利用時にCUDAのvecヘルパーでQの読み込みが依存待ちより前へ移動し得る問題を修正した。（論点・根拠: GB..."
+    },
     {
       "episode_id": "20261202_d3ee9c37",
       "title": "AIエージェントのハーネス設計：観測の追加と複雑さの削減",
