@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-03T06:40:34.207196+09:00",
+  "generated_at": "2026-12-05T06:41:05.618244+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,32 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 490,
+  "episode_count": 492,
   "episodes": [
+    {
+      "episode_id": "20261205_6bc1b2d3",
+      "title": "日付抜けとスキル不備：AIエージェントの失敗をどこから直すか",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/9badf483-23be-435a-acbe-d2db256e987c.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 9191403,
+      "sha256": "6bc1b2d33a47d652e3ba47e48927482a7bc72ff2b09742565fdb0156b41882d1",
+      "duration_sec": 753,
+      "filename": "2026-12-05_20261205_6bc1b2d3.m4a",
+      "summary": "【今日のテーゼ】AIエージェントの失敗はモデルの性能だけで判断せず、入力条件・振り分け・スキル仕様のどこに原因があるかを実行記録と追試で切り分ける必要がある。修正を原因に合わせ、その後の結果を継続して確かめることが運用改善の要となる。 エージェントの出力が使えなかったとき、モデルを替える前に確かめるべきものは何か。日付の渡し忘れと企業のスキル運用から、失敗の直し方を考えます。 【本日の論点】 1. 失敗をどこへ振り分けたか: 個人運用では、定期ジョブの下処理を複数の席へ振り分け、空の応答や内容の不採用を受けてフォールバックと席順の変更を行った。（論..."
+    },
+    {
+      "episode_id": "20261204_b6c84c52",
+      "title": "AIの推論は正答と行動から測れるか：検証ギャップと後知恵",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/6ba47878-28f6-4c78-8ff2-033720bce1f3.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 7076972,
+      "sha256": "b6c84c52364ff3d46633ec0d231797edb96a216ab7f471bc5b5d884790e5221a",
+      "duration_sec": 579,
+      "filename": "2026-12-04_20261204_b6c84c52.m4a",
+      "summary": "【今日のテーゼ】正答や適切な行動は、推論を評価する手がかりにはなるが、正しい解法や実際の判断理由をそのまま証明しない。評価指標の改善と、推論の妥当性や実務上の成果は分けて検証する必要がある。 AIが正しい答えを出し、期待どおりに行動した。それだけで、正しく考えたと判断できるのでしょうか。 【本日の論点】 1. 正答と正しい解法の隔たり: 数学評価の論文は、最終回答の一致と、解法も正しいことの差を測る。推論能力を評価するなら、答えだけでなく解法の採点が必要になる。（論点・根拠: 881問のベンチマークで、8モデルの相対検証ギャップは21.4%と報告さ..."
+    },
     {
       "episode_id": "20261203_2d1a9a0e",
       "title": "投機的デコードの受理率を追う：GPU同期と学習コストの境界",

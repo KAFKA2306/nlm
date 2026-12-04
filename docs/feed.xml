@@ -18,6 +18,80 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>日付抜けとスキル不備：AIエージェントの失敗をどこから直すか</title>
+      <description>【今日のテーゼ】AIエージェントの失敗はモデルの性能だけで判断せず、入力条件・振り分け・スキル仕様のどこに原因があるかを実行記録と追試で切り分ける必要がある。修正を原因に合わせ、その後の結果を継続して確かめることが運用改善の要となる。
+
+エージェントの出力が使えなかったとき、モデルを替える前に確かめるべきものは何か。日付の渡し忘れと企業のスキル運用から、失敗の直し方を考えます。
+
+【本日の論点】
+1. 失敗をどこへ振り分けたか: 個人運用では、定期ジョブの下処理を複数の席へ振り分け、空の応答や内容の不採用を受けてフォールバックと席順の変更を行った。（論点・根拠: 2026年11月18〜24日の4種類のジョブは計150回。期間中に席順が変わっており、各サービスの成功件数をそのまま性能比較には使えない。）
+2. 日付指示が採用を左右した可能性: さくらのAI Engineの昇格実験では、モデル自体の能力だけでなく、今日の日付を渡していない指示設計が不採用に関わった可能性が示された。（論点・根拠: 報告された採用率は19.6%。日付の有無を変えた簡易追試に基づく示唆として扱い、未記載の追試の母数は補わない。）
+3. 実行記録からスキルを修正する: SkillTideは、複数ターンの記録からタスクの境界と完了を判断し、不備の原因に応じてスキル仕様やコードを局所的に修正する。（論点・根拠: 読み取り専用タスクは更新済みリソースで再実行し、状態変更を伴うタスクは実行履歴からシミュレーションする。）
+4. 改善率の意味と限界: 企業での改善結果は運用を考える材料になるが、単一の施策が改善を生んだという因果関係や、別環境での再現性までは示さない。（論点・根拠: 論文は直近3か月でスキル関連の不備を含むタスクの割合が15.29%から3.05%になったと報告。1週間・10人の比較では平均修復工数が89.8%減ったとしている。）
+
+【今日の1問】次にエージェントの出力が不採用になったとき、モデルの切り替え、入力条件の修正、スキルの改修のうち何を最初に試し、どう確かめますか？
+
+【一次出典】
+- Zenn AI｜「席」で分けるハイブリッドLLM — 個人AIエージェントの振り分け設計と1週間の実測 (2026-12-04) — https://zenn.dev/semjin/articles/673eef432a14b4
+- arXiv cs.SE｜SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills (2026-12-04) — https://arxiv.org/abs/2612.04441</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; AIエージェントの失敗はモデルの性能だけで判断せず、入力条件・振り分け・スキル仕様のどこに原因があるかを実行記録と追試で切り分ける必要がある。修正を原因に合わせ、その後の結果を継続して確かめることが運用改善の要となる。&lt;/p&gt;
+&lt;p&gt;エージェントの出力が使えなかったとき、モデルを替える前に確かめるべきものは何か。日付の渡し忘れと企業のスキル運用から、失敗の直し方を考えます。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;失敗をどこへ振り分けたか&lt;/strong&gt;: 個人運用では、定期ジョブの下処理を複数の席へ振り分け、空の応答や内容の不採用を受けてフォールバックと席順の変更を行った。 &lt;em&gt;（論点・根拠: 2026年11月18〜24日の4種類のジョブは計150回。期間中に席順が変わっており、各サービスの成功件数をそのまま性能比較には使えない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;日付指示が採用を左右した可能性&lt;/strong&gt;: さくらのAI Engineの昇格実験では、モデル自体の能力だけでなく、今日の日付を渡していない指示設計が不採用に関わった可能性が示された。 &lt;em&gt;（論点・根拠: 報告された採用率は19.6%。日付の有無を変えた簡易追試に基づく示唆として扱い、未記載の追試の母数は補わない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;実行記録からスキルを修正する&lt;/strong&gt;: SkillTideは、複数ターンの記録からタスクの境界と完了を判断し、不備の原因に応じてスキル仕様やコードを局所的に修正する。 &lt;em&gt;（論点・根拠: 読み取り専用タスクは更新済みリソースで再実行し、状態変更を伴うタスクは実行履歴からシミュレーションする。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;改善率の意味と限界&lt;/strong&gt;: 企業での改善結果は運用を考える材料になるが、単一の施策が改善を生んだという因果関係や、別環境での再現性までは示さない。 &lt;em&gt;（論点・根拠: 論文は直近3か月でスキル関連の不備を含むタスクの割合が15.29%から3.05%になったと報告。1週間・10人の比較では平均修復工数が89.8%減ったとしている。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; 次にエージェントの出力が不採用になったとき、モデルの切り替え、入力条件の修正、スキルの改修のうち何を最初に試し、どう確かめますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://zenn.dev/semjin/articles/673eef432a14b4&quot;&gt;「席」で分けるハイブリッドLLM — 個人AIエージェントの振り分け設計と1週間の実測&lt;/a&gt; (Zenn AI, 2026-12-04)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.04441&quot;&gt;SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills&lt;/a&gt; (arXiv cs.SE, 2026-12-04)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261205_6bc1b2d3</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/9badf483-23be-435a-acbe-d2db256e987c.m4a" type="audio/mp4" length="9191403"/>
+      <itunes:duration>00:12:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AIの推論は正答と行動から測れるか：検証ギャップと後知恵</title>
+      <description>【今日のテーゼ】正答や適切な行動は、推論を評価する手がかりにはなるが、正しい解法や実際の判断理由をそのまま証明しない。評価指標の改善と、推論の妥当性や実務上の成果は分けて検証する必要がある。
+
+AIが正しい答えを出し、期待どおりに行動した。それだけで、正しく考えたと判断できるのでしょうか。
+
+【本日の論点】
+1. 正答と正しい解法の隔たり: 数学評価の論文は、最終回答の一致と、解法も正しいことの差を測る。推論能力を評価するなら、答えだけでなく解法の採点が必要になる。（論点・根拠: 881問のベンチマークで、8モデルの相対検証ギャップは21.4%と報告された。比較対象のAIME 1983〜2024では41.74%だった。）
+2. 行動履歴から理由を合成する: 行動の種類を手がかりに複数の理由を生成し、記録された行動を学生モデルが予測しやすい候補を選ぶ。ただし、選ばれた理由を実際の判断理由と同一視することはできない。（論点・根拠: 20,000セッション、775,000のassistantターンで、空でない推論ブロックは100ターンあたり17.6件だった。）
+3. 後知恵と代理指標の限界: 行動を知った後にもっともらしい理由を書くと、評価を通過しやすくなる。行動予測の改善が実務の成果につながるかは、別途検証が必要だ。（論点・根拠: 固定閾値の通過率は、行動を見せた理由で49.6%、見せなかった理由で1.6%。論文は下流ベンチマークを実施しておらず、選別工程単独の効果も検証していない。）
+
+【今日の1問】AIが正答や期待どおりの行動を示したとき、推論を信頼するために何を検証しますか？
+
+【一次出典】
+- arXiv cs.SE｜Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation (2026-12-03) — https://arxiv.org/abs/2612.02543
+- arXiv cs.SE｜Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories (2026-12-03) — https://arxiv.org/abs/2612.02919</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; 正答や適切な行動は、推論を評価する手がかりにはなるが、正しい解法や実際の判断理由をそのまま証明しない。評価指標の改善と、推論の妥当性や実務上の成果は分けて検証する必要がある。&lt;/p&gt;
+&lt;p&gt;AIが正しい答えを出し、期待どおりに行動した。それだけで、正しく考えたと判断できるのでしょうか。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;正答と正しい解法の隔たり&lt;/strong&gt;: 数学評価の論文は、最終回答の一致と、解法も正しいことの差を測る。推論能力を評価するなら、答えだけでなく解法の採点が必要になる。 &lt;em&gt;（論点・根拠: 881問のベンチマークで、8モデルの相対検証ギャップは21.4%と報告された。比較対象のAIME 1983〜2024では41.74%だった。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;行動履歴から理由を合成する&lt;/strong&gt;: 行動の種類を手がかりに複数の理由を生成し、記録された行動を学生モデルが予測しやすい候補を選ぶ。ただし、選ばれた理由を実際の判断理由と同一視することはできない。 &lt;em&gt;（論点・根拠: 20,000セッション、775,000のassistantターンで、空でない推論ブロックは100ターンあたり17.6件だった。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;後知恵と代理指標の限界&lt;/strong&gt;: 行動を知った後にもっともらしい理由を書くと、評価を通過しやすくなる。行動予測の改善が実務の成果につながるかは、別途検証が必要だ。 &lt;em&gt;（論点・根拠: 固定閾値の通過率は、行動を見せた理由で49.6%、見せなかった理由で1.6%。論文は下流ベンチマークを実施しておらず、選別工程単独の効果も検証していない。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; AIが正答や期待どおりの行動を示したとき、推論を信頼するために何を検証しますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.02543&quot;&gt;Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation&lt;/a&gt; (arXiv cs.SE, 2026-12-03)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.02919&quot;&gt;Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories&lt;/a&gt; (arXiv cs.SE, 2026-12-03)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261204_b6c84c52</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/6ba47878-28f6-4c78-8ff2-033720bce1f3.m4a" type="audio/mp4" length="7076972"/>
+      <itunes:duration>00:09:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>投機的デコードの受理率を追う：GPU同期と学習コストの境界</title>
       <description>【今日のテーゼ】投機的デコードの効果は、GPUで正しいデータを読めているかと、ドラフターの学習に使う計算資源を後の処理で回収できるかに左右される。受理率の異常と最適化の損得を混同せず、実行条件ごとに切り分ける必要がある。
 
