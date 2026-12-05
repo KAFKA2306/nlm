@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-05T06:41:05.618244+09:00",
+  "generated_at": "2026-12-06T06:36:12.346001+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,20 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 492,
+  "episode_count": 493,
   "episodes": [
+    {
+      "episode_id": "20261206_51390345",
+      "title": "AIエージェントに渡る環境変数：E2Eテストと秘密情報の境界",
+      "published_at": "2026-12-06T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/b4ac21a7-ab32-4732-91e7-e4991ce62979.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 1595185,
+      "sha256": "51390345c2682bd0c8be659d7e67dd5ef9eb8f8df44ceb7375dd125e6dc3fed4",
+      "duration_sec": 129,
+      "filename": "2026-12-06_20261206_51390345.m4a",
+      "summary": "【今日のテーゼ】ローカルのAIエージェントを起動する際、認証にAPIキーを設定しなくても、環境変数の継承が秘密情報の露出経路になり得る。秘密をどう定義・取得するかと、子プロセスに何を渡すかは、それぞれ検証する必要がある。 APIキーを設定しなくても、起動したAIエージェントのプロセスに秘密情報が渡ることがある。見直すべき境界はどこか。 【本日の論点】 1. ACPで起動するのはClaude Code自身: E2EツールはACPクライアントとしてClaude Codeを起動し、Claude Code自身のログインで認証する。（論点・根拠: e2e側で..."
+    },
     {
       "episode_id": "20261205_6bc1b2d3",
       "title": "日付抜けとスキル不備：AIエージェントの失敗をどこから直すか",
