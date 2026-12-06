@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-06T06:36:12.346001+09:00",
+  "generated_at": "2026-12-07T06:42:53.525240+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,20 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 493,
+  "episode_count": 494,
   "episodes": [
+    {
+      "episode_id": "20261207_4ee044fd",
+      "title": "ローカルLLMは実務で十分か：推論環境と検証の境界",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/6cd5bc2f-9365-4dfe-a4da-052bf06077f7.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 12424735,
+      "sha256": "4ee044fdcad10a34c3b4c54077b7cca1fd57d222bc5a3eb164ff4baf61d0b30a",
+      "duration_sec": 1018,
+      "filename": "2026-12-07_20261207_4ee044fd.m4a",
+      "summary": "【今日のテーゼ】ローカルLLMが実務で十分かどうかはモデル名だけでは決まらず、用途ごとの品質、速度、費用、データ管理の条件で評価する必要がある。ランタイムの更新や個人の速度報告は検証の出発点にはなるが、実際の要件を満たす証明にはならない。 ローカルLLMは「もう十分」なのか。同じモデルを使っても評価が割れる理由を、推論環境と実務の合格条件から考えます。 【本日の論点】 1. 「十分」の基準は用途によって変わる: コミュニティではモデルの品質に異なる感想があり、プライバシーや費用を重視する声もある。まず対象業務の合格条件を定める。（論点・根拠: Qw..."
+    },
     {
       "episode_id": "20261206_51390345",
       "title": "AIエージェントに渡る環境変数：E2Eテストと秘密情報の境界",

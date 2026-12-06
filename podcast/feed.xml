@@ -18,6 +18,44 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>ローカルLLMは実務で十分か：推論環境と検証の境界</title>
+      <description>【今日のテーゼ】ローカルLLMが実務で十分かどうかはモデル名だけでは決まらず、用途ごとの品質、速度、費用、データ管理の条件で評価する必要がある。ランタイムの更新や個人の速度報告は検証の出発点にはなるが、実際の要件を満たす証明にはならない。
+
+ローカルLLMは「もう十分」なのか。同じモデルを使っても評価が割れる理由を、推論環境と実務の合格条件から考えます。
+
+【本日の論点】
+1. 「十分」の基準は用途によって変わる: コミュニティではモデルの品質に異なる感想があり、プライバシーや費用を重視する声もある。まず対象業務の合格条件を定める。（論点・根拠: Qwen3.8-27Bは平均するとHaikuと一進一退だという感想がある一方、別の利用者は独自のベンチマークや統合テストで確認することを勧めている。いずれも利用者の意見である。）
+2. 推論環境の更新は評価条件を変える: llama.cppのOpenVINO更新はホスト側の計算とRAM保持量に関わる設定を含み、OllamaはApple silicon向けの対応と高速化を記載している。（論点・根拠: b12992は長文脈向けRoPEのcos/sinをホストで計算し、スピル済み重みのRAM保持量を割合で制限する設定を追加。Ollama v0.40.20のMolmo 3対応はApple siliconに限られる。提示されたリリース情報に比較性能の数値はない。）
+3. 速度の自己申告から実機検証へ: 具体的な速度報告を手掛かりにしつつ、自分の業務では同じタスクの品質、応答時間、費用を確かめる。（論点・根拠: あるHNコメントは5060 Tiでの2セッションについて各100トークン毎秒のデコードを報告したが、提示情報だけでは測定手順や再現性を確認できない。）
+
+【今日の1問】あなたの業務でローカルLLMを「十分」と判断するには、どのタスクで、品質・応答速度・費用・データ管理をどう確かめますか？
+
+【一次出典】
+- Hacker News Top｜Local models are good enough now (2026-12-06) — https://www.potluria.com/blog/local-models-are-good-enough-now
+- llama.cpp Releases｜llama.cpp b12992 (2026-12-05) — https://github.com/ggml-org/llama.cpp/releases/tag/b12992
+- Ollama Releases｜Ollama v0.40.20 (2026-12-04) — https://github.com/ollama/ollama/releases/tag/v0.40.20</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; ローカルLLMが実務で十分かどうかはモデル名だけでは決まらず、用途ごとの品質、速度、費用、データ管理の条件で評価する必要がある。ランタイムの更新や個人の速度報告は検証の出発点にはなるが、実際の要件を満たす証明にはならない。&lt;/p&gt;
+&lt;p&gt;ローカルLLMは「もう十分」なのか。同じモデルを使っても評価が割れる理由を、推論環境と実務の合格条件から考えます。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;「十分」の基準は用途によって変わる&lt;/strong&gt;: コミュニティではモデルの品質に異なる感想があり、プライバシーや費用を重視する声もある。まず対象業務の合格条件を定める。 &lt;em&gt;（論点・根拠: Qwen3.8-27Bは平均するとHaikuと一進一退だという感想がある一方、別の利用者は独自のベンチマークや統合テストで確認することを勧めている。いずれも利用者の意見である。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;推論環境の更新は評価条件を変える&lt;/strong&gt;: llama.cppのOpenVINO更新はホスト側の計算とRAM保持量に関わる設定を含み、OllamaはApple silicon向けの対応と高速化を記載している。 &lt;em&gt;（論点・根拠: b12992は長文脈向けRoPEのcos/sinをホストで計算し、スピル済み重みのRAM保持量を割合で制限する設定を追加。Ollama v0.40.20のMolmo 3対応はApple siliconに限られる。提示されたリリース情報に比較性能の数値はない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;速度の自己申告から実機検証へ&lt;/strong&gt;: 具体的な速度報告を手掛かりにしつつ、自分の業務では同じタスクの品質、応答時間、費用を確かめる。 &lt;em&gt;（論点・根拠: あるHNコメントは5060 Tiでの2セッションについて各100トークン毎秒のデコードを報告したが、提示情報だけでは測定手順や再現性を確認できない。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; あなたの業務でローカルLLMを「十分」と判断するには、どのタスクで、品質・応答速度・費用・データ管理をどう確かめますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.potluria.com/blog/local-models-are-good-enough-now&quot;&gt;Local models are good enough now&lt;/a&gt; (Hacker News Top, 2026-12-06)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/tag/b12992&quot;&gt;llama.cpp b12992&lt;/a&gt; (llama.cpp Releases, 2026-12-05)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ollama/ollama/releases/tag/v0.40.20&quot;&gt;Ollama v0.40.20&lt;/a&gt; (Ollama Releases, 2026-12-04)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261207_4ee044fd</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/6cd5bc2f-9365-4dfe-a4da-052bf06077f7.m4a" type="audio/mp4" length="12424735"/>
+      <itunes:duration>00:16:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AIエージェントに渡る環境変数：E2Eテストと秘密情報の境界</title>
       <description>【今日のテーゼ】ローカルのAIエージェントを起動する際、認証にAPIキーを設定しなくても、環境変数の継承が秘密情報の露出経路になり得る。秘密をどう定義・取得するかと、子プロセスに何を渡すかは、それぞれ検証する必要がある。
 
