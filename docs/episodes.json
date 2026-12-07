@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-07T06:42:53.525240+09:00",
+  "generated_at": "2026-12-08T06:40:01.961681+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,20 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 494,
+  "episode_count": 495,
   "episodes": [
+    {
+      "episode_id": "20261208_326350cc",
+      "title": "コーディングエージェントの順位を左右する予算と採点方式",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/b1fd219a-c6c0-4c44-bd4c-685cc3bf2d92.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 8420107,
+      "sha256": "326350cc26b07724b8caac4df7a28359be7ffc81cdc210d293118183bbc418cb",
+      "duration_sec": 689,
+      "filename": "2026-12-08_20261208_326350cc.m4a",
+      "summary": "【今日のテーゼ】エージェントの順位や低コストという主張は、予算の単位と成功判定をそろえて初めて比較できる。完了のみを採点する方法と停止時のコードを採点する方法では順位が逆転し得るが、異なるベンチマークの結果から特定製品の順位が誤りだとは言えない。 同じエージェントの走行でも、どの時点のコードを採点するかで勝者が変わる。首位と低コストの数字を、現場の選定にどう結びつければよいのか。 【本日の論点】 1. ターンごとに費用と能力を配分する: Copilot Fusionは、単一モデル、審査付きのCascade、複数の批評役を使うCritiqueなどから..."
+    },
     {
       "episode_id": "20261207_4ee044fd",
       "title": "ローカルLLMは実務で十分か：推論環境と検証の境界",

@@ -18,6 +18,42 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>コーディングエージェントの順位を左右する予算と採点方式</title>
+      <description>【今日のテーゼ】エージェントの順位や低コストという主張は、予算の単位と成功判定をそろえて初めて比較できる。完了のみを採点する方法と停止時のコードを採点する方法では順位が逆転し得るが、異なるベンチマークの結果から特定製品の順位が誤りだとは言えない。
+
+同じエージェントの走行でも、どの時点のコードを採点するかで勝者が変わる。首位と低コストの数字を、現場の選定にどう結びつければよいのか。
+
+【本日の論点】
+1. ターンごとに費用と能力を配分する: Copilot Fusionは、単一モデル、審査付きのCascade、複数の批評役を使うCritiqueなどから、ターンの要件と選択された努力レベルに応じて計画を選ぶ。（論点・根拠: GitHubはFusion MaxのTerminal-Bench 4.1解決率を71.2%と報告する。Artificial Analysis Coding Agent Indexでは首位で、1タスク当たり費用はClaude CodeのClaude Opus 5.5 maxの約3分の1だったという。）
+2. 同じ走行でも採点方法で順位が逆転する: SWE-bench Verifiedの150タスクを実際に30ステップで停止した論文は、完了済みの回答だけを数える方法と、停止時に残ったコードを採点する方法を比較した。（論点・根拠: 2種類のハーネスで、完了のみの採点ではGPT-5.4-miniが22・32ポイント優勢、停止時の採点ではMiniMax-M3が13・20ポイント優勢だった。4つの95%信頼区間はいずれもゼロを含まなかった。）
+3. 順位を実務の比較条件へ戻す: 費用とステップ数は異なる予算であり、停止時のコードをどう扱うかも運用次第で変わる。比較する際は、対象タスク、ハーネス、予算、成功判定をそろえる必要がある。（論点・根拠: 論文のCURVEと実際の30ステップ走行が一致したのは4条件中3条件だった。論文とGitHub記事は異なるベンチマークを扱っており、前者だけでFusionの順位を覆すことはできない。）
+
+【今日の1問】あなたのチームが予算内でコーディングエージェントを選ぶなら、停止時に残ったコードをどう評価し、解決率とコストをどの条件で比較しますか？
+
+【一次出典】
+- GitHub Blog｜Copilot Fusion: #1 among coding agents, at one-third the cost (2026-12-08) — https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost
+- arXiv cs.SE｜Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent (2026-12-07) — https://arxiv.org/abs/2612.06816</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; エージェントの順位や低コストという主張は、予算の単位と成功判定をそろえて初めて比較できる。完了のみを採点する方法と停止時のコードを採点する方法では順位が逆転し得るが、異なるベンチマークの結果から特定製品の順位が誤りだとは言えない。&lt;/p&gt;
+&lt;p&gt;同じエージェントの走行でも、どの時点のコードを採点するかで勝者が変わる。首位と低コストの数字を、現場の選定にどう結びつければよいのか。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;ターンごとに費用と能力を配分する&lt;/strong&gt;: Copilot Fusionは、単一モデル、審査付きのCascade、複数の批評役を使うCritiqueなどから、ターンの要件と選択された努力レベルに応じて計画を選ぶ。 &lt;em&gt;（論点・根拠: GitHubはFusion MaxのTerminal-Bench 4.1解決率を71.2%と報告する。Artificial Analysis Coding Agent Indexでは首位で、1タスク当たり費用はClaude CodeのClaude Opus 5.5 maxの約3分の1だったという。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;同じ走行でも採点方法で順位が逆転する&lt;/strong&gt;: SWE-bench Verifiedの150タスクを実際に30ステップで停止した論文は、完了済みの回答だけを数える方法と、停止時に残ったコードを採点する方法を比較した。 &lt;em&gt;（論点・根拠: 2種類のハーネスで、完了のみの採点ではGPT-5.4-miniが22・32ポイント優勢、停止時の採点ではMiniMax-M3が13・20ポイント優勢だった。4つの95%信頼区間はいずれもゼロを含まなかった。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;順位を実務の比較条件へ戻す&lt;/strong&gt;: 費用とステップ数は異なる予算であり、停止時のコードをどう扱うかも運用次第で変わる。比較する際は、対象タスク、ハーネス、予算、成功判定をそろえる必要がある。 &lt;em&gt;（論点・根拠: 論文のCURVEと実際の30ステップ走行が一致したのは4条件中3条件だった。論文とGitHub記事は異なるベンチマークを扱っており、前者だけでFusionの順位を覆すことはできない。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; あなたのチームが予算内でコーディングエージェントを選ぶなら、停止時に残ったコードをどう評価し、解決率とコストをどの条件で比較しますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost&quot;&gt;Copilot Fusion: #1 among coding agents, at one-third the cost&lt;/a&gt; (GitHub Blog, 2026-12-08)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.06816&quot;&gt;Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent&lt;/a&gt; (arXiv cs.SE, 2026-12-07)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261208_326350cc</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/b1fd219a-c6c0-4c44-bd4c-685cc3bf2d92.m4a" type="audio/mp4" length="8420107"/>
+      <itunes:duration>00:11:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>ローカルLLMは実務で十分か：推論環境と検証の境界</title>
       <description>【今日のテーゼ】ローカルLLMが実務で十分かどうかはモデル名だけでは決まらず、用途ごとの品質、速度、費用、データ管理の条件で評価する必要がある。ランタイムの更新や個人の速度報告は検証の出発点にはなるが、実際の要件を満たす証明にはならない。
 
