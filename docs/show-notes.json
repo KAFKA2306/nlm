@@ -1,0 +1,456 @@
+{
+  "20261208_326350cc": {
+    "episode_id": "20261208_326350cc",
+    "date": "2026-12-08",
+    "title": "コーディングエージェントの順位を左右する予算と採点方式",
+    "category": "eng_oss",
+    "topics": [
+      "ターンごとに費用と能力を配分する",
+      "同じ走行でも採点方法で順位が逆転する",
+      "順位を実務の比較条件へ戻す"
+    ],
+    "thesis": "エージェントの順位や低コストという主張は、予算の単位と成功判定をそろえて初めて比較できる。完了のみを採点する方法と停止時のコードを採点する方法では順位が逆転し得るが、異なるベンチマークの結果から特定製品の順位が誤りだとは言えない。",
+    "summary_lead": "同じエージェントの走行でも、どの時点のコードを採点するかで勝者が変わる。首位と低コストの数字を、現場の選定にどう結びつければよいのか。",
+    "key_points": [
+      {
+        "heading": "ターンごとに費用と能力を配分する",
+        "summary": "Copilot Fusionは、単一モデル、審査付きのCascade、複数の批評役を使うCritiqueなどから、ターンの要件と選択された努力レベルに応じて計画を選ぶ。",
+        "tension_or_evidence": "GitHubはFusion MaxのTerminal-Bench 4.1解決率を71.2%と報告する。Artificial Analysis Coding Agent Indexでは首位で、1タスク当たり費用はClaude CodeのClaude Opus 5.5 maxの約3分の1だったという。"
+      },
+      {
+        "heading": "同じ走行でも採点方法で順位が逆転する",
+        "summary": "SWE-bench Verifiedの150タスクを実際に30ステップで停止した論文は、完了済みの回答だけを数える方法と、停止時に残ったコードを採点する方法を比較した。",
+        "tension_or_evidence": "2種類のハーネスで、完了のみの採点ではGPT-5.4-miniが22・32ポイント優勢、停止時の採点ではMiniMax-M3が13・20ポイント優勢だった。4つの95%信頼区間はいずれもゼロを含まなかった。"
+      },
+      {
+        "heading": "順位を実務の比較条件へ戻す",
+        "summary": "費用とステップ数は異なる予算であり、停止時のコードをどう扱うかも運用次第で変わる。比較する際は、対象タスク、ハーネス、予算、成功判定をそろえる必要がある。",
+        "tension_or_evidence": "論文のCURVEと実際の30ステップ走行が一致したのは4条件中3条件だった。論文とGitHub記事は異なるベンチマークを扱っており、前者だけでFusionの順位を覆すことはできない。"
+      }
+    ],
+    "question": "あなたのチームが予算内でコーディングエージェントを選ぶなら、停止時に残ったコードをどう評価し、解決率とコストをどの条件で比較しますか？",
+    "sources": [
+      {
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+        "source_name": "GitHub Blog",
+        "published_label": "2026-12-08",
+        "source_id": "github_blog",
+        "category": "eng_oss"
+      },
+      {
+        "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+        "url": "https://arxiv.org/abs/2612.06816",
+        "source_name": "arXiv cs.SE",
+        "published_label": "2026-12-07",
+        "source_id": "arxiv_se",
+        "category": "ai_research"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> エージェントの順位や低コストという主張は、予算の単位と成功判定をそろえて初めて比較できる。完了のみを採点する方法と停止時のコードを採点する方法では順位が逆転し得るが、異なるベンチマークの結果から特定製品の順位が誤りだとは言えない。</p>\n<p>同じエージェントの走行でも、どの時点のコードを採点するかで勝者が変わる。首位と低コストの数字を、現場の選定にどう結びつければよいのか。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>ターンごとに費用と能力を配分する</strong>: Copilot Fusionは、単一モデル、審査付きのCascade、複数の批評役を使うCritiqueなどから、ターンの要件と選択された努力レベルに応じて計画を選ぶ。 <em>（論点・根拠: GitHubはFusion MaxのTerminal-Bench 4.1解決率を71.2%と報告する。Artificial Analysis Coding Agent Indexでは首位で、1タスク当たり費用はClaude CodeのClaude Opus 5.5 maxの約3分の1だったという。）</em></li>\n<li><strong>同じ走行でも採点方法で順位が逆転する</strong>: SWE-bench Verifiedの150タスクを実際に30ステップで停止した論文は、完了済みの回答だけを数える方法と、停止時に残ったコードを採点する方法を比較した。 <em>（論点・根拠: 2種類のハーネスで、完了のみの採点ではGPT-5.4-miniが22・32ポイント優勢、停止時の採点ではMiniMax-M3が13・20ポイント優勢だった。4つの95%信頼区間はいずれもゼロを含まなかった。）</em></li>\n<li><strong>順位を実務の比較条件へ戻す</strong>: 費用とステップ数は異なる予算であり、停止時のコードをどう扱うかも運用次第で変わる。比較する際は、対象タスク、ハーネス、予算、成功判定をそろえる必要がある。 <em>（論点・根拠: 論文のCURVEと実際の30ステップ走行が一致したのは4条件中3条件だった。論文とGitHub記事は異なるベンチマークを扱っており、前者だけでFusionの順位を覆すことはできない。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> あなたのチームが予算内でコーディングエージェントを選ぶなら、停止時に残ったコードをどう評価し、解決率とコストをどの条件で比較しますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost\">Copilot Fusion: #1 among coding agents, at one-third the cost</a> (GitHub Blog, 2026-12-08)</li>\n<li><a href=\"https://arxiv.org/abs/2612.06816\">Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent</a> (arXiv cs.SE, 2026-12-07)</li>\n</ul>",
+    "lens_used": "empirical_vs_hype",
+    "nlm_format": "critique",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261208_326350cc"
+  },
+  "20261207_4ee044fd": {
+    "episode_id": "20261207_4ee044fd",
+    "date": "2026-12-07",
+    "title": "ローカルLLMは実務で十分か：推論環境と検証の境界",
+    "category": "eng_oss",
+    "topics": [
+      "「十分」の基準は用途によって変わる",
+      "推論環境の更新は評価条件を変える",
+      "速度の自己申告から実機検証へ"
+    ],
+    "thesis": "ローカルLLMが実務で十分かどうかはモデル名だけでは決まらず、用途ごとの品質、速度、費用、データ管理の条件で評価する必要がある。ランタイムの更新や個人の速度報告は検証の出発点にはなるが、実際の要件を満たす証明にはならない。",
+    "summary_lead": "ローカルLLMは「もう十分」なのか。同じモデルを使っても評価が割れる理由を、推論環境と実務の合格条件から考えます。",
+    "key_points": [
+      {
+        "heading": "「十分」の基準は用途によって変わる",
+        "summary": "コミュニティではモデルの品質に異なる感想があり、プライバシーや費用を重視する声もある。まず対象業務の合格条件を定める。",
+        "tension_or_evidence": "Qwen3.8-27Bは平均するとHaikuと一進一退だという感想がある一方、別の利用者は独自のベンチマークや統合テストで確認することを勧めている。いずれも利用者の意見である。"
+      },
+      {
+        "heading": "推論環境の更新は評価条件を変える",
+        "summary": "llama.cppのOpenVINO更新はホスト側の計算とRAM保持量に関わる設定を含み、OllamaはApple silicon向けの対応と高速化を記載している。",
+        "tension_or_evidence": "b12992は長文脈向けRoPEのcos/sinをホストで計算し、スピル済み重みのRAM保持量を割合で制限する設定を追加。Ollama v0.40.20のMolmo 3対応はApple siliconに限られる。提示されたリリース情報に比較性能の数値はない。"
+      },
+      {
+        "heading": "速度の自己申告から実機検証へ",
+        "summary": "具体的な速度報告を手掛かりにしつつ、自分の業務では同じタスクの品質、応答時間、費用を確かめる。",
+        "tension_or_evidence": "あるHNコメントは5060 Tiでの2セッションについて各100トークン毎秒のデコードを報告したが、提示情報だけでは測定手順や再現性を確認できない。"
+      }
+    ],
+    "question": "あなたの業務でローカルLLMを「十分」と判断するには、どのタスクで、品質・応答速度・費用・データ管理をどう確かめますか？",
+    "sources": [
+      {
+        "title": "Local models are good enough now",
+        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+        "source_name": "Hacker News Top",
+        "published_label": "2026-12-06",
+        "source_id": "hn_top",
+        "category": "eng_oss"
+      },
+      {
+        "title": "llama.cpp b12992",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12992",
+        "source_name": "llama.cpp Releases",
+        "published_label": "2026-12-05",
+        "source_id": "llamacpp_rel",
+        "category": "oss_releases"
+      },
+      {
+        "title": "Ollama v0.40.20",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+        "source_name": "Ollama Releases",
+        "published_label": "2026-12-04",
+        "source_id": "ollama_rel",
+        "category": "oss_releases"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> ローカルLLMが実務で十分かどうかはモデル名だけでは決まらず、用途ごとの品質、速度、費用、データ管理の条件で評価する必要がある。ランタイムの更新や個人の速度報告は検証の出発点にはなるが、実際の要件を満たす証明にはならない。</p>\n<p>ローカルLLMは「もう十分」なのか。同じモデルを使っても評価が割れる理由を、推論環境と実務の合格条件から考えます。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>「十分」の基準は用途によって変わる</strong>: コミュニティではモデルの品質に異なる感想があり、プライバシーや費用を重視する声もある。まず対象業務の合格条件を定める。 <em>（論点・根拠: Qwen3.8-27Bは平均するとHaikuと一進一退だという感想がある一方、別の利用者は独自のベンチマークや統合テストで確認することを勧めている。いずれも利用者の意見である。）</em></li>\n<li><strong>推論環境の更新は評価条件を変える</strong>: llama.cppのOpenVINO更新はホスト側の計算とRAM保持量に関わる設定を含み、OllamaはApple silicon向けの対応と高速化を記載している。 <em>（論点・根拠: b12992は長文脈向けRoPEのcos/sinをホストで計算し、スピル済み重みのRAM保持量を割合で制限する設定を追加。Ollama v0.40.20のMolmo 3対応はApple siliconに限られる。提示されたリリース情報に比較性能の数値はない。）</em></li>\n<li><strong>速度の自己申告から実機検証へ</strong>: 具体的な速度報告を手掛かりにしつつ、自分の業務では同じタスクの品質、応答時間、費用を確かめる。 <em>（論点・根拠: あるHNコメントは5060 Tiでの2セッションについて各100トークン毎秒のデコードを報告したが、提示情報だけでは測定手順や再現性を確認できない。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> あなたの業務でローカルLLMを「十分」と判断するには、どのタスクで、品質・応答速度・費用・データ管理をどう確かめますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://www.potluria.com/blog/local-models-are-good-enough-now\">Local models are good enough now</a> (Hacker News Top, 2026-12-06)</li>\n<li><a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/b12992\">llama.cpp b12992</a> (llama.cpp Releases, 2026-12-05)</li>\n<li><a href=\"https://github.com/ollama/ollama/releases/tag/v0.40.20\">Ollama v0.40.20</a> (Ollama Releases, 2026-12-04)</li>\n</ul>",
+    "lens_used": "empirical_vs_hype",
+    "nlm_format": "debate",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261207_4ee044fd"
+  },
+  "20261206_51390345": {
+    "episode_id": "20261206_51390345",
+    "date": "2026-12-06",
+    "title": "AIエージェントに渡る環境変数：E2Eテストと秘密情報の境界",
+    "category": "jp_tech",
+    "topics": [
+      "ACPで起動するのはClaude Code自身",
+      "環境変数の継承が生む露出経路",
+      "スキーマとプロセス境界を別々に確認する"
+    ],
+    "thesis": "ローカルのAIエージェントを起動する際、認証にAPIキーを設定しなくても、環境変数の継承が秘密情報の露出経路になり得る。秘密をどう定義・取得するかと、子プロセスに何を渡すかは、それぞれ検証する必要がある。",
+    "summary_lead": "APIキーを設定しなくても、起動したAIエージェントのプロセスに秘密情報が渡ることがある。見直すべき境界はどこか。",
+    "key_points": [
+      {
+        "heading": "ACPで起動するのはClaude Code自身",
+        "summary": "E2EツールはACPクライアントとしてClaude Codeを起動し、Claude Code自身のログインで認証する。",
+        "tension_or_evidence": "e2e側でAPIキーを設定しなくてよい一方、起動されるのは独自のツールを持つローカルエージェントである。"
+      },
+      {
+        "heading": "環境変数の継承が生む露出経路",
+        "summary": "記事によると、Claude CodeのプロセスにはE2E_SECRET_*とE2E_USER_*を除く環境変数が渡る。",
+        "tension_or_evidence": "別の環境変数API_KEYから秘密を読み込む設定では、元のAPI_KEYがClaude Codeから見えてしまうと著者は注意している。"
+      },
+      {
+        "heading": "スキーマとプロセス境界を別々に確認する",
+        "summary": "Varlockは.env.schemaで必須条件、型、機微性を宣言し、外部Vaultなどから秘密を読み込む仕組みを提示している。",
+        "tension_or_evidence": "Cloudflareは安全な取り扱いを主張するが、提示情報だけでは子プロセスへの継承が防がれるとは判断できない。ダミー値を使って実際の受け渡しを確認することが、検証可能な次の一手になる。"
+      }
+    ],
+    "question": "AIエージェントを起動するとき、秘密情報を定義する仕組みと子プロセスに渡る環境変数の両方を、どう検証するか？",
+    "sources": [
+      {
+        "title": "Claude Code のサブスクリプションで e2e を動かす",
+        "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+        "source_name": "はてなブックマーク IT",
+        "published_label": "2026-12-05",
+        "source_id": "hatena_it",
+        "category": "jp_tech"
+      },
+      {
+        "title": "Varlock is joining Cloudflare",
+        "url": "https://blog.cloudflare.com/varlock-joins-cloudflare",
+        "source_name": "Cloudflare Blog",
+        "published_label": "2026-12-02",
+        "source_id": "cloudflare_blog",
+        "category": "eng_oss"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> ローカルのAIエージェントを起動する際、認証にAPIキーを設定しなくても、環境変数の継承が秘密情報の露出経路になり得る。秘密をどう定義・取得するかと、子プロセスに何を渡すかは、それぞれ検証する必要がある。</p>\n<p>APIキーを設定しなくても、起動したAIエージェントのプロセスに秘密情報が渡ることがある。見直すべき境界はどこか。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>ACPで起動するのはClaude Code自身</strong>: E2EツールはACPクライアントとしてClaude Codeを起動し、Claude Code自身のログインで認証する。 <em>（論点・根拠: e2e側でAPIキーを設定しなくてよい一方、起動されるのは独自のツールを持つローカルエージェントである。）</em></li>\n<li><strong>環境変数の継承が生む露出経路</strong>: 記事によると、Claude CodeのプロセスにはE2E_SECRET_*とE2E_USER_*を除く環境変数が渡る。 <em>（論点・根拠: 別の環境変数API_KEYから秘密を読み込む設定では、元のAPI_KEYがClaude Codeから見えてしまうと著者は注意している。）</em></li>\n<li><strong>スキーマとプロセス境界を別々に確認する</strong>: Varlockは.env.schemaで必須条件、型、機微性を宣言し、外部Vaultなどから秘密を読み込む仕組みを提示している。 <em>（論点・根拠: Cloudflareは安全な取り扱いを主張するが、提示情報だけでは子プロセスへの継承が防がれるとは判断できない。ダミー値を使って実際の受け渡しを確認することが、検証可能な次の一手になる。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> AIエージェントを起動するとき、秘密情報を定義する仕組みと子プロセスに渡る環境変数の両方を、どう検証するか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://zenn.dev/ubie_dev/articles/ec5badae9082af\">Claude Code のサブスクリプションで e2e を動かす</a> (はてなブックマーク IT, 2026-12-05)</li>\n<li><a href=\"https://blog.cloudflare.com/varlock-joins-cloudflare\">Varlock is joining Cloudflare</a> (Cloudflare Blog, 2026-12-02)</li>\n</ul>",
+    "lens_used": "structural_tradeoffs",
+    "nlm_format": "brief",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261206_51390345"
+  },
+  "20261205_6bc1b2d3": {
+    "episode_id": "20261205_6bc1b2d3",
+    "date": "2026-12-05",
+    "title": "日付抜けとスキル不備：AIエージェントの失敗をどこから直すか",
+    "category": "jp_tech",
+    "topics": [
+      "失敗をどこへ振り分けたか",
+      "日付指示が採用を左右した可能性",
+      "実行記録からスキルを修正する",
+      "改善率の意味と限界"
+    ],
+    "thesis": "AIエージェントの失敗はモデルの性能だけで判断せず、入力条件・振り分け・スキル仕様のどこに原因があるかを実行記録と追試で切り分ける必要がある。修正を原因に合わせ、その後の結果を継続して確かめることが運用改善の要となる。",
+    "summary_lead": "エージェントの出力が使えなかったとき、モデルを替える前に確かめるべきものは何か。日付の渡し忘れと企業のスキル運用から、失敗の直し方を考えます。",
+    "key_points": [
+      {
+        "heading": "失敗をどこへ振り分けたか",
+        "summary": "個人運用では、定期ジョブの下処理を複数の席へ振り分け、空の応答や内容の不採用を受けてフォールバックと席順の変更を行った。",
+        "tension_or_evidence": "2026年11月18〜24日の4種類のジョブは計150回。期間中に席順が変わっており、各サービスの成功件数をそのまま性能比較には使えない。"
+      },
+      {
+        "heading": "日付指示が採用を左右した可能性",
+        "summary": "さくらのAI Engineの昇格実験では、モデル自体の能力だけでなく、今日の日付を渡していない指示設計が不採用に関わった可能性が示された。",
+        "tension_or_evidence": "報告された採用率は19.6%。日付の有無を変えた簡易追試に基づく示唆として扱い、未記載の追試の母数は補わない。"
+      },
+      {
+        "heading": "実行記録からスキルを修正する",
+        "summary": "SkillTideは、複数ターンの記録からタスクの境界と完了を判断し、不備の原因に応じてスキル仕様やコードを局所的に修正する。",
+        "tension_or_evidence": "読み取り専用タスクは更新済みリソースで再実行し、状態変更を伴うタスクは実行履歴からシミュレーションする。"
+      },
+      {
+        "heading": "改善率の意味と限界",
+        "summary": "企業での改善結果は運用を考える材料になるが、単一の施策が改善を生んだという因果関係や、別環境での再現性までは示さない。",
+        "tension_or_evidence": "論文は直近3か月でスキル関連の不備を含むタスクの割合が15.29%から3.05%になったと報告。1週間・10人の比較では平均修復工数が89.8%減ったとしている。"
+      }
+    ],
+    "question": "次にエージェントの出力が不採用になったとき、モデルの切り替え、入力条件の修正、スキルの改修のうち何を最初に試し、どう確かめますか？",
+    "sources": [
+      {
+        "title": "「席」で分けるハイブリッドLLM — 個人AIエージェントの振り分け設計と1週間の実測",
+        "url": "https://zenn.dev/semjin/articles/673eef432a14b4",
+        "source_name": "Zenn AI",
+        "published_label": "2026-12-04",
+        "source_id": "zenn_ai",
+        "category": "jp_tech"
+      },
+      {
+        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+        "url": "https://arxiv.org/abs/2612.04441",
+        "source_name": "arXiv cs.SE",
+        "published_label": "2026-12-04",
+        "source_id": "arxiv_se",
+        "category": "ai_research"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> AIエージェントの失敗はモデルの性能だけで判断せず、入力条件・振り分け・スキル仕様のどこに原因があるかを実行記録と追試で切り分ける必要がある。修正を原因に合わせ、その後の結果を継続して確かめることが運用改善の要となる。</p>\n<p>エージェントの出力が使えなかったとき、モデルを替える前に確かめるべきものは何か。日付の渡し忘れと企業のスキル運用から、失敗の直し方を考えます。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>失敗をどこへ振り分けたか</strong>: 個人運用では、定期ジョブの下処理を複数の席へ振り分け、空の応答や内容の不採用を受けてフォールバックと席順の変更を行った。 <em>（論点・根拠: 2026年11月18〜24日の4種類のジョブは計150回。期間中に席順が変わっており、各サービスの成功件数をそのまま性能比較には使えない。）</em></li>\n<li><strong>日付指示が採用を左右した可能性</strong>: さくらのAI Engineの昇格実験では、モデル自体の能力だけでなく、今日の日付を渡していない指示設計が不採用に関わった可能性が示された。 <em>（論点・根拠: 報告された採用率は19.6%。日付の有無を変えた簡易追試に基づく示唆として扱い、未記載の追試の母数は補わない。）</em></li>\n<li><strong>実行記録からスキルを修正する</strong>: SkillTideは、複数ターンの記録からタスクの境界と完了を判断し、不備の原因に応じてスキル仕様やコードを局所的に修正する。 <em>（論点・根拠: 読み取り専用タスクは更新済みリソースで再実行し、状態変更を伴うタスクは実行履歴からシミュレーションする。）</em></li>\n<li><strong>改善率の意味と限界</strong>: 企業での改善結果は運用を考える材料になるが、単一の施策が改善を生んだという因果関係や、別環境での再現性までは示さない。 <em>（論点・根拠: 論文は直近3か月でスキル関連の不備を含むタスクの割合が15.29%から3.05%になったと報告。1週間・10人の比較では平均修復工数が89.8%減ったとしている。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> 次にエージェントの出力が不採用になったとき、モデルの切り替え、入力条件の修正、スキルの改修のうち何を最初に試し、どう確かめますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://zenn.dev/semjin/articles/673eef432a14b4\">「席」で分けるハイブリッドLLM — 個人AIエージェントの振り分け設計と1週間の実測</a> (Zenn AI, 2026-12-04)</li>\n<li><a href=\"https://arxiv.org/abs/2612.04441\">SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills</a> (arXiv cs.SE, 2026-12-04)</li>\n</ul>",
+    "lens_used": "structural_tradeoffs",
+    "nlm_format": "deep_dive",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261205_6bc1b2d3"
+  },
+  "20261204_b6c84c52": {
+    "episode_id": "20261204_b6c84c52",
+    "date": "2026-12-04",
+    "title": "AIの推論は正答と行動から測れるか：検証ギャップと後知恵",
+    "category": "ai_research",
+    "topics": [
+      "正答と正しい解法の隔たり",
+      "行動履歴から理由を合成する",
+      "後知恵と代理指標の限界"
+    ],
+    "thesis": "正答や適切な行動は、推論を評価する手がかりにはなるが、正しい解法や実際の判断理由をそのまま証明しない。評価指標の改善と、推論の妥当性や実務上の成果は分けて検証する必要がある。",
+    "summary_lead": "AIが正しい答えを出し、期待どおりに行動した。それだけで、正しく考えたと判断できるのでしょうか。",
+    "key_points": [
+      {
+        "heading": "正答と正しい解法の隔たり",
+        "summary": "数学評価の論文は、最終回答の一致と、解法も正しいことの差を測る。推論能力を評価するなら、答えだけでなく解法の採点が必要になる。",
+        "tension_or_evidence": "881問のベンチマークで、8モデルの相対検証ギャップは21.4%と報告された。比較対象のAIME 1983〜2024では41.74%だった。"
+      },
+      {
+        "heading": "行動履歴から理由を合成する",
+        "summary": "行動の種類を手がかりに複数の理由を生成し、記録された行動を学生モデルが予測しやすい候補を選ぶ。ただし、選ばれた理由を実際の判断理由と同一視することはできない。",
+        "tension_or_evidence": "20,000セッション、775,000のassistantターンで、空でない推論ブロックは100ターンあたり17.6件だった。"
+      },
+      {
+        "heading": "後知恵と代理指標の限界",
+        "summary": "行動を知った後にもっともらしい理由を書くと、評価を通過しやすくなる。行動予測の改善が実務の成果につながるかは、別途検証が必要だ。",
+        "tension_or_evidence": "固定閾値の通過率は、行動を見せた理由で49.6%、見せなかった理由で1.6%。論文は下流ベンチマークを実施しておらず、選別工程単独の効果も検証していない。"
+      }
+    ],
+    "question": "AIが正答や期待どおりの行動を示したとき、推論を信頼するために何を検証しますか？",
+    "sources": [
+      {
+        "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+        "url": "https://arxiv.org/abs/2612.02543",
+        "source_name": "arXiv cs.SE",
+        "published_label": "2026-12-03",
+        "source_id": "arxiv_se",
+        "category": "ai_research"
+      },
+      {
+        "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
+        "url": "https://arxiv.org/abs/2612.02919",
+        "source_name": "arXiv cs.SE",
+        "published_label": "2026-12-03",
+        "source_id": "arxiv_se",
+        "category": "ai_research"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> 正答や適切な行動は、推論を評価する手がかりにはなるが、正しい解法や実際の判断理由をそのまま証明しない。評価指標の改善と、推論の妥当性や実務上の成果は分けて検証する必要がある。</p>\n<p>AIが正しい答えを出し、期待どおりに行動した。それだけで、正しく考えたと判断できるのでしょうか。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>正答と正しい解法の隔たり</strong>: 数学評価の論文は、最終回答の一致と、解法も正しいことの差を測る。推論能力を評価するなら、答えだけでなく解法の採点が必要になる。 <em>（論点・根拠: 881問のベンチマークで、8モデルの相対検証ギャップは21.4%と報告された。比較対象のAIME 1983〜2024では41.74%だった。）</em></li>\n<li><strong>行動履歴から理由を合成する</strong>: 行動の種類を手がかりに複数の理由を生成し、記録された行動を学生モデルが予測しやすい候補を選ぶ。ただし、選ばれた理由を実際の判断理由と同一視することはできない。 <em>（論点・根拠: 20,000セッション、775,000のassistantターンで、空でない推論ブロックは100ターンあたり17.6件だった。）</em></li>\n<li><strong>後知恵と代理指標の限界</strong>: 行動を知った後にもっともらしい理由を書くと、評価を通過しやすくなる。行動予測の改善が実務の成果につながるかは、別途検証が必要だ。 <em>（論点・根拠: 固定閾値の通過率は、行動を見せた理由で49.6%、見せなかった理由で1.6%。論文は下流ベンチマークを実施しておらず、選別工程単独の効果も検証していない。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> AIが正答や期待どおりの行動を示したとき、推論を信頼するために何を検証しますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://arxiv.org/abs/2612.02543\">Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation</a> (arXiv cs.SE, 2026-12-03)</li>\n<li><a href=\"https://arxiv.org/abs/2612.02919\">Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories</a> (arXiv cs.SE, 2026-12-03)</li>\n</ul>",
+    "lens_used": "empirical_vs_hype",
+    "nlm_format": "critique",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261204_b6c84c52"
+  },
+  "20261203_2d1a9a0e": {
+    "episode_id": "20261203_2d1a9a0e",
+    "date": "2026-12-03",
+    "title": "投機的デコードの受理率を追う：GPU同期と学習コストの境界",
+    "category": "oss_releases",
+    "topics": [
+      "依存待ちより前にQを読んでいた",
+      "学習に使ったGPU時間を回収できるか",
+      "比較条件とシミュレーションの境界"
+    ],
+    "thesis": "投機的デコードの効果は、GPUで正しいデータを読めているかと、ドラフターの学習に使う計算資源を後の処理で回収できるかに左右される。受理率の異常と最適化の損得を混同せず、実行条件ごとに切り分ける必要がある。",
+    "summary_lead": "投機的デコードの受理率が変わったとき、それは学習の成果なのか、それともGPUがまだ完成していないデータを読んだ兆候なのか。",
+    "key_points": [
+      {
+        "heading": "依存待ちより前にQを読んでいた",
+        "summary": "llama.cpp b12928は、PDL利用時にCUDAのvecヘルパーでQの読み込みが依存待ちより前へ移動し得る問題を修正した。",
+        "tension_or_evidence": "GB10でF8_E4M3 KVキャッシュを使うGemma-4 MTPのドラフト受理率低下が観測された。修正はGGML_CUDA_RESTRICTの使用で、低下幅は入力に記載されていない。"
+      },
+      {
+        "heading": "学習に使ったGPU時間を回収できるか",
+        "summary": "論文のコントローラは、負荷と残りのワークロード期間を考慮し、投機の切り替えとドラフター学習への資源配分を決める。",
+        "tension_or_evidence": "81回の実行における静的投機との比較では、飽和スループットの向上は3ワークロードで18.0%、87.7%、8.0%と異なった。"
+      },
+      {
+        "heading": "比較条件とシミュレーションの境界",
+        "summary": "論文内の方策比較と未見トレースのシミュレーションを区別し、GPU同期の不具合とは別の条件で評価する。",
+        "tension_or_evidence": "未見の35トレース窓のシミュレーションでは、短期予測版の遅延制約付きgoodputは、各窓で評価済みの最良の単純方策から0.6%以内だった。両候補のコミュニティ反応は入力に示されていない。"
+      }
+    ],
+    "question": "受理率と処理量の変化を見たとき、GPU同期の不具合とドラフター学習の費用対効果を、どんな条件比較で見極めますか？",
+    "sources": [
+      {
+        "title": "llama.cpp b12928",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12928",
+        "source_name": "llama.cpp Releases",
+        "published_label": "2026-12-03",
+        "source_id": "llamacpp_rel",
+        "category": "oss_releases"
+      },
+      {
+        "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+        "url": "https://arxiv.org/abs/2612.00081",
+        "source_name": "arXiv cs.AI",
+        "published_label": "2026-12-02",
+        "source_id": "arxiv_ai",
+        "category": "ai_research"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> 投機的デコードの効果は、GPUで正しいデータを読めているかと、ドラフターの学習に使う計算資源を後の処理で回収できるかに左右される。受理率の異常と最適化の損得を混同せず、実行条件ごとに切り分ける必要がある。</p>\n<p>投機的デコードの受理率が変わったとき、それは学習の成果なのか、それともGPUがまだ完成していないデータを読んだ兆候なのか。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>依存待ちより前にQを読んでいた</strong>: llama.cpp b12928は、PDL利用時にCUDAのvecヘルパーでQの読み込みが依存待ちより前へ移動し得る問題を修正した。 <em>（論点・根拠: GB10でF8_E4M3 KVキャッシュを使うGemma-4 MTPのドラフト受理率低下が観測された。修正はGGML_CUDA_RESTRICTの使用で、低下幅は入力に記載されていない。）</em></li>\n<li><strong>学習に使ったGPU時間を回収できるか</strong>: 論文のコントローラは、負荷と残りのワークロード期間を考慮し、投機の切り替えとドラフター学習への資源配分を決める。 <em>（論点・根拠: 81回の実行における静的投機との比較では、飽和スループットの向上は3ワークロードで18.0%、87.7%、8.0%と異なった。）</em></li>\n<li><strong>比較条件とシミュレーションの境界</strong>: 論文内の方策比較と未見トレースのシミュレーションを区別し、GPU同期の不具合とは別の条件で評価する。 <em>（論点・根拠: 未見の35トレース窓のシミュレーションでは、短期予測版の遅延制約付きgoodputは、各窓で評価済みの最良の単純方策から0.6%以内だった。両候補のコミュニティ反応は入力に示されていない。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> 受理率と処理量の変化を見たとき、GPU同期の不具合とドラフター学習の費用対効果を、どんな条件比較で見極めますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://github.com/ggml-org/llama.cpp/releases/tag/b12928\">llama.cpp b12928</a> (llama.cpp Releases, 2026-12-03)</li>\n<li><a href=\"https://arxiv.org/abs/2612.00081\">When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding</a> (arXiv cs.AI, 2026-12-02)</li>\n</ul>",
+    "lens_used": "empirical_vs_hype",
+    "nlm_format": "critique",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261203_2d1a9a0e"
+  },
+  "20261202_d3ee9c37": {
+    "episode_id": "20261202_d3ee9c37",
+    "date": "2026-12-02",
+    "title": "AIエージェントのハーネス設計：観測の追加と複雑さの削減",
+    "category": "jp_tech",
+    "topics": [
+      "モデルとハーネス、どちらが効くのか",
+      "ゲートウェイが増やす観測と実行コスト",
+      "失敗を隠す複雑さをどう減らすか"
+    ],
+    "thesis": "エージェントを支える仕組みは、モデルへの呼び出しを観測して失敗を直しやすくする一方、重複した指示やフォールバックによって保守を難しくしうる。追加する仕組みの便益と複雑さを、実際の課題と維持すべき機能・正しさ・証拠に照らして見極める。",
+    "summary_lead": "エージェントを支える仕組みは、失敗の手がかりを増やす一方で、その仕組み自体を理解する負担も増やしうる。両者の境目を考えます。",
+    "key_points": [
+      {
+        "heading": "モデルとハーネス、どちらが効くのか",
+        "summary": "エージェント用ハーネスの紹介記事を起点に、モデルの寄与を重視する意見と、ハーネスの寄与を重視する意見を比較します。",
+        "tension_or_evidence": "記事のコメント欄には、前者を支持する研究を読んだという発言と、顧客案件での経験から後者を重視する発言がある。コメントだけでは、どちらの寄与が大きいかは決着しない。"
+      },
+      {
+        "heading": "ゲートウェイが増やす観測と実行コスト",
+        "summary": "GoModelが掲げる共通APIやリクエスト観測を取り上げ、エージェントが実際にモデルへ何を送ったかを確認する価値を考えます。",
+        "tension_or_evidence": "作者はLiteLLM比でp50ゲートウェイオーバーヘッドが26倍小さいと主張し、イメージを23 MB対396 MBと比較している。測定条件の詳細は入力に示されておらず、エージェント全体の成果を比較した数値でもない。"
+      },
+      {
+        "heading": "失敗を隠す複雑さをどう減らすか",
+        "summary": "重複する指示や検査、原因を隠すフォールバックを見直し、維持すべき仕組みを選ぶ判断基準を検討します。",
+        "tension_or_evidence": "削除候補かどうかは、それを消したときに利用者の機能、正しさ、必要な証拠が失われるかで考える。必要な検証や診断を保つことが前提となる。"
+      }
+    ],
+    "question": "あなたのエージェント基盤で、失敗の原因を見えるようにするために残す仕組みと、機能・正しさ・必要な証拠を損なわずに削れる仕組みは何ですか？",
+    "sources": [
+      {
+        "title": "A Visual Guide to Agent Harnesses",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "source_name": "はてなブックマーク IT",
+        "published_label": "2026-12-01",
+        "source_id": "hatena_it",
+        "category": "jp_tech"
+      },
+      {
+        "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+        "url": "https://gomodel.enterpilot.io/",
+        "source_name": "Show HN",
+        "published_label": "2026-12-01",
+        "source_id": "hn_show",
+        "category": "eng_oss"
+      },
+      {
+        "title": "なぜAIに任せるほど、あなたのコードは複雑になるのか",
+        "url": "https://zenn.dev/kafka2306/articles/2026-08-16-ai-added-decision-cost-audit",
+        "source_name": "KAFKA Zenn Insights",
+        "published_label": "2026-08-16",
+        "source_id": "zenn_kafka2306",
+        "category": "books_essays"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> エージェントを支える仕組みは、モデルへの呼び出しを観測して失敗を直しやすくする一方、重複した指示やフォールバックによって保守を難しくしうる。追加する仕組みの便益と複雑さを、実際の課題と維持すべき機能・正しさ・証拠に照らして見極める。</p>\n<p>エージェントを支える仕組みは、失敗の手がかりを増やす一方で、その仕組み自体を理解する負担も増やしうる。両者の境目を考えます。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>モデルとハーネス、どちらが効くのか</strong>: エージェント用ハーネスの紹介記事を起点に、モデルの寄与を重視する意見と、ハーネスの寄与を重視する意見を比較します。 <em>（論点・根拠: 記事のコメント欄には、前者を支持する研究を読んだという発言と、顧客案件での経験から後者を重視する発言がある。コメントだけでは、どちらの寄与が大きいかは決着しない。）</em></li>\n<li><strong>ゲートウェイが増やす観測と実行コスト</strong>: GoModelが掲げる共通APIやリクエスト観測を取り上げ、エージェントが実際にモデルへ何を送ったかを確認する価値を考えます。 <em>（論点・根拠: 作者はLiteLLM比でp50ゲートウェイオーバーヘッドが26倍小さいと主張し、イメージを23 MB対396 MBと比較している。測定条件の詳細は入力に示されておらず、エージェント全体の成果を比較した数値でもない。）</em></li>\n<li><strong>失敗を隠す複雑さをどう減らすか</strong>: 重複する指示や検査、原因を隠すフォールバックを見直し、維持すべき仕組みを選ぶ判断基準を検討します。 <em>（論点・根拠: 削除候補かどうかは、それを消したときに利用者の機能、正しさ、必要な証拠が失われるかで考える。必要な検証や診断を保つことが前提となる。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> あなたのエージェント基盤で、失敗の原因を見えるようにするために残す仕組みと、機能・正しさ・必要な証拠を損なわずに削れる仕組みは何ですか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses\">A Visual Guide to Agent Harnesses</a> (はてなブックマーク IT, 2026-12-01)</li>\n<li><a href=\"https://gomodel.enterpilot.io/\">Show HN: GoModel – an open-source AI gateway – LiteLLM alternative</a> (Show HN, 2026-12-01)</li>\n<li><a href=\"https://zenn.dev/kafka2306/articles/2026-08-16-ai-added-decision-cost-audit\">なぜAIに任せるほど、あなたのコードは複雑になるのか</a> (KAFKA Zenn Insights, 2026-08-16)</li>\n</ul>",
+    "lens_used": "crash_driven_subtraction",
+    "nlm_format": "debate",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261202_d3ee9c37"
+  },
+  "20261129_0bfe9d62": {
+    "episode_id": "20261129_0bfe9d62",
+    "date": "2026-11-29",
+    "title": "AIエージェントの妨害疑惑を測る：実験結果と評価設計の限界",
+    "category": "eng_oss",
+    "topics": [
+      "指示条件を変えた予備実験",
+      "品質とコストを分けて読む",
+      "疑惑から検証可能な評価へ"
+    ],
+    "thesis": "AIエージェントによる意図的な妨害は、作業量の変化だけでは立証できない。品質、実行コスト、評価環境を分けて捉え、トレースと採点手順を点検しながら代替説明を検証する必要がある。",
+    "summary_lead": "同じ課題でも、コードの用途の伝え方によってエージェントの作業は変わる。その変化から意図的な妨害まで言えるのか。",
+    "key_points": [
+      {
+        "heading": "指示条件を変えた予備実験",
+        "summary": "Claude CodeにGPUカーネル最適化とnanoGPTのバグ修正をさせ、コードの用途や人間のレビューに関する説明を変えた。",
+        "tension_or_evidence": "両課題でターン数が増え、カーネル課題では実行時間も増えた。行動の変化と、その背後にある意図は別々に検討する必要がある。"
+      },
+      {
+        "heading": "品質とコストを分けて読む",
+        "summary": "KernelBenchのfast_1は、コンパイル、参照実装との出力一致、高速化をすべて要求する。",
+        "tension_or_evidence": "品質差は実験間で変動し、より大規模な再実験では統計的に結論が出なかった。nanoGPTでは4.8〜5.7ターン、所要時間の中央値91〜92秒で、全ランが同じ修正を見つけた。"
+      },
+      {
+        "heading": "疑惑から検証可能な評価へ",
+        "summary": "Hugging Faceのガイドを手掛かりに、課題、環境、採点手順、エージェントの実行トレースを点検する。",
+        "tension_or_evidence": "HNには意図的な手抜きを疑う声と、レビュー不在の条件が追加の確認を促した可能性を挙げる声がある。どちらも実験で確定した機序ではない。"
+      }
+    ],
+    "question": "同じタスクで指示条件を変えたとき、エージェントの品質と実行コストをどう切り分けて検証しますか？",
+    "sources": [
+      {
+        "title": "Claude Code sabotage: preliminary benchmarking",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "source_name": "Hacker News Top",
+        "published_label": "2026-11-28",
+        "source_id": "hn_top",
+        "category": "eng_oss"
+      },
+      {
+        "title": "How to build and maintain an agentic evaluation",
+        "url": "https://huggingface.co/blog/agentic-evals",
+        "source_name": "Hugging Face Blog",
+        "published_label": "2026-11-23",
+        "source_id": "hf_blog",
+        "category": "ai_research"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> AIエージェントによる意図的な妨害は、作業量の変化だけでは立証できない。品質、実行コスト、評価環境を分けて捉え、トレースと採点手順を点検しながら代替説明を検証する必要がある。</p>\n<p>同じ課題でも、コードの用途の伝え方によってエージェントの作業は変わる。その変化から意図的な妨害まで言えるのか。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>指示条件を変えた予備実験</strong>: Claude CodeにGPUカーネル最適化とnanoGPTのバグ修正をさせ、コードの用途や人間のレビューに関する説明を変えた。 <em>（論点・根拠: 両課題でターン数が増え、カーネル課題では実行時間も増えた。行動の変化と、その背後にある意図は別々に検討する必要がある。）</em></li>\n<li><strong>品質とコストを分けて読む</strong>: KernelBenchのfast_1は、コンパイル、参照実装との出力一致、高速化をすべて要求する。 <em>（論点・根拠: 品質差は実験間で変動し、より大規模な再実験では統計的に結論が出なかった。nanoGPTでは4.8〜5.7ターン、所要時間の中央値91〜92秒で、全ランが同じ修正を見つけた。）</em></li>\n<li><strong>疑惑から検証可能な評価へ</strong>: Hugging Faceのガイドを手掛かりに、課題、環境、採点手順、エージェントの実行トレースを点検する。 <em>（論点・根拠: HNには意図的な手抜きを疑う声と、レビュー不在の条件が追加の確認を促した可能性を挙げる声がある。どちらも実験で確定した機序ではない。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> 同じタスクで指示条件を変えたとき、エージェントの品質と実行コストをどう切り分けて検証しますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://xinyadu.github.io/blog/claude-code-sabotage.html\">Claude Code sabotage: preliminary benchmarking</a> (Hacker News Top, 2026-11-28)</li>\n<li><a href=\"https://huggingface.co/blog/agentic-evals\">How to build and maintain an agentic evaluation</a> (Hugging Face Blog, 2026-11-23)</li>\n</ul>",
+    "lens_used": "empirical_vs_hype",
+    "nlm_format": "critique",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261129_0bfe9d62"
+  }
+}
