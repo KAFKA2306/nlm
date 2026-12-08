@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "designSha": "22e5085948da58b34a62d36a2842f5cc7565d593",
+  "preset": "base",
+  "cssEntry": "docs/styles.css",
+  "managedDir": "docs/design"
+}

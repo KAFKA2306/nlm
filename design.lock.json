@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "designSha": "22e5085948da58b34a62d36a2842f5cc7565d593",
+  "preset": "base",
+  "configHash": "c8e8755fe73122b7a36a45805b71c37ba8463000589da985df4944e2994f5e6e",
+  "manifestHash": "2c4423cc931effe48a8d328c84a15d0ef229422f2339993c8d7e4e4af441fae2",
+  "logoHash": null,
+  "installedRegistryItems": [],
+  "managedFiles": [
+    {
+      "path": "docs/design/kafka-tokens.css",
+      "sha256": "eae52b73ea6f930275ac2db1d98f15ae73b569a0c23723d7939af38d3f4ef7f4"
+    },
+    {
+      "path": "docs/design/kafka-globals.css",
+      "sha256": "2304371a0c507131844c2fbaa8e9725dedc72ba3165226ba6f2d1862812256bc"
+    },
+    {
+      "path": "docs/design/kafka-components.css",
+      "sha256": "e1282d56bfb343c0422763dc24c95c6a1e45f828facb2a4f42738076bdccb7e7"
+    },
+    {
+      "path": "docs/design/portable-conformance.mjs",
+      "sha256": "70bfa04581a25b6e88eefa97f50fd679b8f93b9640407676721a43d2d17d52be"
+    },
+    {
+      "path": "docs/design/conformance-policy.mjs",
+      "sha256": "93c2f7a8f694bbe2092237e73444f050062a5ad40dedf4b298e5211743144d21"
+    }
+  ],
+  "integration": {
+    "cssEntry": "docs/styles.css",
+    "blockHash": "e6ba0df25bcb8865e335d602233eaac540a70774202071e7baa30ac9118dddaf"
+  }
+}

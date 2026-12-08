@@ -1,31 +1,456 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" data-theme="paper">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KAFKA探究室</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; line-height: 1.6; text-align: center; background: #121212; color: #e0e0e0; }
-    a { color: #bb86fc; text-decoration: none; font-weight: bold; }
-    a:hover { text-decoration: underline; }
-    .card { background: #1e1e1e; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); margin-top: 20px; }
-    .btn-list { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
-    .btn { display: block; padding: 12px; background: #2e2e2e; border-radius: 6px; border: 1px solid #3e3e3e; }
-    .btn:hover { background: #3e3e3e; }
-  </style>
-</head>
-<body>
-  <h1>KAFKA探究室</h1>
-  <p><img src="artwork.png" alt="KAFKA探究室 cover art" width="240" style="border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.5);"></p>
-  <p>AI・ソフトウェア設計・OSS・学術論文・半導体の一次情報と開発者コミュニティの論点を、毎日1テーマで掘り下げる技術ポッドキャスト「KAFKA探究室」。構造的トレードオフと反証可能な視座を音声と構造化Show Notesで届けます。</p>
+  <title>KAFKA探究室 — 一次情報と構造的トレードオフを掘り下げる技術ポッドキャスト</title>
+  <meta name="description" content="AI・ソフトウェア設計・OSS・学術論文・半導体の一次情報と開発者コミュニティの論点を、毎日1テーマで掘り下げる技術ポッドキャスト「KAFKA探究室」。構造的トレードオフと反証可能な視座を音声と構造化Show Notesで届けます。">
+  <link rel="canonical" href="https://kafka2306.github.io/nlm/">
+  <link rel="alternate" type="application/rss+xml" title="KAFKA探究室 RSS Feed" href="https://kafka2306.github.io/nlm/feed.xml">
+  <link rel="icon" type="image/png" href="artwork.png">
 
-  <div class="card">
-    <h3>ポッドキャストを購読する</h3>
-    <div class="btn-list">
-      <a class="btn" href="feed.xml">RSS Feed URL (コピーして利用)</a>
-      <a class="btn" href="episodes.json">Offline Audio Manifest (episodes.json)</a>
-      <a class="btn" href="itpc://kafka2306.github.io/nlm/feed.xml">Apple Podcasts / iTunes で登録</a>
-      <a class="btn" href="pcast://kafka2306.github.io/nlm/feed.xml">一般的なアプリで登録</a>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KAFKA探究室">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="KAFKA探究室 — 技術ポッドキャスト">
+  <meta property="og:description" content="AI・ソフトウェア設計・OSS・学術論文・半導体の一次情報と開発者コミュニティの論点を、毎日1テーマで掘り下げる技術ポッドキャスト。音声と構造化Show Notesですぐ聴けます。">
+  <meta property="og:url" content="https://kafka2306.github.io/nlm/">
+  <meta property="og:image" content="https://kafka2306.github.io/nlm/artwork.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KAFKA探究室 — 技術ポッドキャスト">
+  <meta name="twitter:description" content="一次情報と構造的トレードオフを音声と構造化Show Notesで届ける技術ポッドキャスト「KAFKA探究室」。">
+  <meta name="twitter:image" content="https://kafka2306.github.io/nlm/artwork.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastSeries",
+    "name": "KAFKA探究室",
+    "description": "AI・ソフトウェア設計・OSS・学術論文・半導体の一次情報と開発者コミュニティの論点を、毎日1テーマで掘り下げる技術ポッドキャスト「KAFKA探究室」。構造的トレードオフと反証可能な視座を音声と構造化Show Notesで届けます。",
+    "url": "https://kafka2306.github.io/nlm/",
+    "webFeed": "https://kafka2306.github.io/nlm/feed.xml",
+    "image": "https://kafka2306.github.io/nlm/artwork.png",
+    "inLanguage": "ja",
+    "genre": "Technology",
+    "author": {
+      "@type": "Person",
+      "name": "KAFKA",
+      "url": "https://github.com/KAFKA2306"
+    },
+    "sameAs": [
+      "https://music.amazon.co.jp/podcasts/393e3fc4-6c5d-4a57-b3e7-691f7958b35a/kafka%E6%8E%A2%E7%A9%B6%E5%AE%A4",
+      "https://zenn.dev/kafka2306",
+      "https://github.com/KAFKA2306/nlm"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body class="nlm-body">
+  <a class="k-visually-hidden skip-link" href="#main-content">本文へ移動</a>
+
+  <header class="masthead" role="banner">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./" aria-label="KAFKA探究室 ホーム">
+        <img class="brand-thumb" src="artwork.png" alt="KAFKA探究室" width="32" height="32">
+        <span class="brand-text">
+          <strong>KAFKA探究室</strong>
+          <small class="mono">TECH PODCAST · NLM</small>
+        </span>
+      </a>
+
+      <nav class="masthead-nav" aria-label="セクション移動">
+        <a class="nav-link" href="#curated">おすすめ</a>
+        <a class="nav-link" href="#episode-detail">Show Notes</a>
+        <a class="nav-link" href="#catalog">全エピソード</a>
+        <a class="nav-link" href="#subscribe">購読</a>
+      </nav>
+
+      <div class="masthead-actions">
+        <button id="header-copy-rss" class="k-button k-button-secondary touch-btn" type="button">
+          RSSコピー
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="shell main-flow" tabindex="-1">
+    <!-- Status Banner for Live Announcements -->
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Program Intro & Metrics -->
+    <section class="intro-band" aria-labelledby="program-title">
+      <div class="intro-copy">
+        <p class="eyebrow mono">PRIMARY SOURCES × STRUCTURAL TRADEOFFS</p>
+        <h1 id="program-title" class="program-title">KAFKA探究室</h1>
+        <p class="program-lead">
+          AI・ソフトウェア設計・OSS・学術論文・半導体の一次情報と開発者コミュニティの論点を、毎日1テーマで掘り下げる技術ポッドキャスト。構造的トレードオフと反証可能な視座を、音声と構造化Show Notesで届けます。
+        </p>
+      </div>
+      <div class="intro-metrics" aria-label="番組データ概要">
+        <div class="k-metric">
+          <div class="k-metric-meta">
+            <span class="k-metric-label">公開エピソード</span>
+            <span class="k-metric-kind">Catalog</span>
+          </div>
+          <div id="metric-total" class="k-metric-value">--</div>
+        </div>
+        <div class="k-metric">
+          <div class="k-metric-meta">
+            <span class="k-metric-label">Show Notes付き</span>
+            <span class="k-metric-kind">Structured</span>
+          </div>
+          <div id="metric-structured" class="k-metric-value">--</div>
+        </div>
+        <div class="k-metric">
+          <div class="k-metric-meta">
+            <span class="k-metric-label">最新更新</span>
+            <span class="k-metric-kind">Published</span>
+          </div>
+          <div id="metric-latest-date" class="k-metric-value">--</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Loading / Error State -->
+    <section id="feed-status-state" class="state-card" aria-live="polite">
+      <p class="state-title">エピソード一覧を読み込んでいます...</p>
+      <p class="state-desc"><code>episodes.json</code> と <code>feed.xml</code> から最新の配信データとShow Notesを取得中です。</p>
+    </section>
+
+    <!-- Hero Feature + Quick Subscribe Rail -->
+    <section id="hero-section" class="hero-grid" aria-labelledby="hero-heading" hidden>
+      <article class="hero-card" aria-label="最新のShow Notesエピソード">
+        <div class="hero-meta-row">
+          <span class="badge badge-accent">最新のShow Notes</span>
+          <span id="hero-format-badge" class="badge badge-outline">--</span>
+          <time id="hero-date" class="mono meta-text" datetime="">--</time>
+          <span id="hero-duration" class="mono meta-text">--:--</span>
+          <span id="hero-source-count" class="meta-text">--</span>
+        </div>
+
+        <h2 id="hero-heading" class="hero-title">--</h2>
+
+        <div class="thesis-box">
+          <span class="thesis-label mono">今日のテーゼ</span>
+          <p id="hero-thesis" class="thesis-text">--</p>
+        </div>
+
+        <p id="hero-hook" class="hero-hook">--</p>
+
+        <div class="hero-actions">
+          <button id="hero-play-btn" class="k-button hero-cta touch-btn" type="button">
+            <span aria-hidden="true">▶</span>
+            <span id="hero-play-label">今すぐ聴く</span>
+          </button>
+          <button id="hero-notes-btn" class="k-button k-button-secondary touch-btn" type="button">
+            Show Notesを読む
+          </button>
+          <button id="hero-share-btn" class="k-button k-button-secondary touch-btn" type="button">
+            リンクをコピー
+          </button>
+        </div>
+        <p id="hero-resume-note" class="resume-note mono" hidden></p>
+      </article>
+
+      <aside class="artwork-rail" aria-label="番組カバーと購読入口">
+        <div class="artwork-frame">
+          <img src="artwork.png" alt="KAFKA探究室 カバーアート" width="320" height="320">
+        </div>
+        <div class="rail-subscribe">
+          <p class="rail-heading">お使いのアプリで聴く</p>
+          <div class="rail-links">
+            <a class="k-button touch-btn rail-btn" href="https://music.amazon.co.jp/podcasts/393e3fc4-6c5d-4a57-b3e7-691f7958b35a/kafka%E6%8E%A2%E7%A9%B6%E5%AE%A4" target="_blank" rel="noopener noreferrer">
+              Amazon Musicで聴く
+            </a>
+            <a class="k-button k-button-secondary touch-btn rail-btn" href="itpc://kafka2306.github.io/nlm/feed.xml">
+              Apple Podcastsで登録
+            </a>
+            <div class="rail-btn-pair">
+              <button id="rail-copy-rss" class="k-button k-button-secondary touch-btn" type="button">
+                RSS URLコピー
+              </button>
+              <button id="rail-open-qr" class="k-button k-button-secondary touch-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="qr-dialog">
+                QRコード
+              </button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Curated Onboarding -->
+    <section id="curated" class="section-block" aria-labelledby="curated-heading" hidden>
+      <div class="section-header">
+        <div>
+          <p class="eyebrow mono">START HERE</p>
+          <h2 id="curated-heading" class="section-title">初めての方へ・おすすめ3選</h2>
+        </div>
+        <p class="section-subtitle">切り口と尺が異なる代表回から、番組の聴きどころをすぐ体験できます。</p>
+      </div>
+      <div id="curated-grid" class="curated-grid"></div>
+    </section>
+
+    <!-- Selected Episode Structured Show Notes Reader -->
+    <section id="episode-detail" class="section-block detail-section" aria-labelledby="detail-title" hidden>
+      <div class="section-header">
+        <div>
+          <p class="eyebrow mono">EPISODE SHOW NOTES</p>
+          <h2 class="section-title">選択中のエピソード詳細</h2>
+        </div>
+        <a class="k-button k-button-secondary touch-btn" href="#catalog">一覧へ戻る</a>
+      </div>
+
+      <article id="detail-article" class="detail-card">
+        <header class="detail-header">
+          <div class="detail-badges">
+            <span id="detail-series-badge" class="badge">--</span>
+            <span id="detail-format-badge" class="badge badge-outline" hidden>--</span>
+            <time id="detail-date" class="mono meta-text" datetime="">--</time>
+            <span id="detail-duration" class="mono meta-text">--:--</span>
+            <span id="detail-size" class="mono meta-text" hidden>--</span>
+          </div>
+
+          <h3 id="detail-title" class="detail-title">--</h3>
+
+          <div class="detail-actions">
+            <button id="detail-play-btn" class="k-button touch-btn" type="button">
+              <span aria-hidden="true">▶</span>
+              <span id="detail-play-label">この回を再生</span>
+            </button>
+            <button id="detail-copy-link" class="k-button k-button-secondary touch-btn" type="button">
+              共有URLをコピー
+            </button>
+            <button id="detail-open-qr" class="k-button k-button-secondary touch-btn" type="button" aria-haspopup="dialog" aria-controls="qr-dialog">
+              この回のQR
+            </button>
+          </div>
+          <p id="detail-permalink-line" class="permalink-line mono"></p>
+        </header>
+
+        <div id="detail-body" class="detail-body"></div>
+      </article>
+    </section>
+
+    <!-- Multi-Axis Episode Catalog -->
+    <section id="catalog" class="section-block" aria-labelledby="catalog-heading" hidden>
+      <div class="section-header">
+        <div>
+          <p class="eyebrow mono">ARCHIVE EXPLORER</p>
+          <h2 id="catalog-heading" class="section-title">エピソード探索</h2>
+        </div>
+        <p id="catalog-count" class="k-filter-count" aria-live="polite">-- 件</p>
+      </div>
+
+      <div class="catalog-controls" role="region" aria-label="エピソード検索と絞り込み">
+        <div class="k-tabs-list series-tabs" role="tablist" aria-label="表示対象">
+          <button id="tab-series-structured" class="k-tabs-tab touch-tab" type="button" role="tab" aria-selected="true" data-active="true" data-series="structured">
+            Show Notes付き新シリーズ
+          </button>
+          <button id="tab-series-all" class="k-tabs-tab touch-tab" type="button" role="tab" aria-selected="false" data-series="all">
+            全エピソード（アーカイブ含む）
+          </button>
+        </div>
+
+        <div class="k-filter-toolbar">
+          <div class="k-filter-search">
+            <label class="k-visually-hidden" for="catalog-search">キーワード検索（題名・テーゼ・論点・一次出典）</label>
+            <input id="catalog-search" class="k-input touch-input" type="search" placeholder="検索: 題名・テーゼ・論点・一次出典（例: llama.cpp, SWE-bench）" autocomplete="off">
+          </div>
+
+          <div class="filter-chips" role="group" aria-label="形式フィルタ">
+            <button class="filter-chip touch-btn" type="button" data-format="all" aria-pressed="true">すべて</button>
+            <button class="filter-chip touch-btn" type="button" data-format="debate" aria-pressed="false">対話 Debate</button>
+            <button class="filter-chip touch-btn" type="button" data-format="critique" aria-pressed="false">批評 Critique</button>
+            <button class="filter-chip touch-btn" type="button" data-format="deep_dive" aria-pressed="false">深掘り Deep Dive</button>
+            <button class="filter-chip touch-btn" type="button" data-format="brief" aria-pressed="false">要点 Brief</button>
+          </div>
+
+          <button id="filter-short-btn" class="filter-chip touch-btn" type="button" aria-pressed="false">
+            10分以内
+          </button>
+
+          <button id="filter-reset-btn" class="k-button k-button-secondary touch-btn" type="button" hidden>
+            条件をリセット
+          </button>
+        </div>
+      </div>
+
+      <div id="catalog-empty" class="state-card" hidden>
+        <p class="state-title">条件に一致するエピソードがありません</p>
+        <p class="state-desc">検索語を変えるか、形式・再生時間の条件を解除してください。アーカイブ回を探す場合は「全エピソード」へ切り替えてください。</p>
+        <div class="state-actions">
+          <button id="empty-reset-btn" class="k-button touch-btn" type="button">すべての条件をリセット</button>
+          <button id="empty-all-btn" class="k-button k-button-secondary touch-btn" type="button">全エピソードで検索</button>
+        </div>
+      </div>
+
+      <div id="catalog-list" class="episode-list" aria-live="polite"></div>
+
+      <div id="catalog-pagination" class="pagination-row" hidden>
+        <button id="load-more-btn" class="k-button k-button-secondary touch-btn" type="button">
+          さらに表示
+        </button>
+      </div>
+    </section>
+
+    <!-- Frictionless Subscribing & Offline Sync -->
+    <section id="subscribe" class="section-block subscribe-section" aria-labelledby="subscribe-heading">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow mono">SUBSCRIBE &amp; OFFLINE SYNC</p>
+          <h2 id="subscribe-heading" class="section-title">番組を購読・オフライン同期する</h2>
+        </div>
+        <p class="section-subtitle">ポッドキャストアプリへの登録から、オフライン再生用マニフェストまでワンタップで利用できます。</p>
+      </div>
+
+      <div class="subscribe-grid">
+        <a class="subscribe-card touch-card" href="https://music.amazon.co.jp/podcasts/393e3fc4-6c5d-4a57-b3e7-691f7958b35a/kafka%E6%8E%A2%E7%A9%B6%E5%AE%A4" target="_blank" rel="noopener noreferrer">
+          <span class="sub-kicker mono">STREAMING</span>
+          <strong>Amazon Music</strong>
+          <span class="sub-desc">Amazon Musicの番組ページでそのまま聴く・フォローする</span>
+        </a>
+
+        <a class="subscribe-card touch-card" href="itpc://kafka2306.github.io/nlm/feed.xml">
+          <span class="sub-kicker mono">ITPC://</span>
+          <strong>Apple Podcasts</strong>
+          <span class="sub-desc">Apple Podcasts / iTunes を開いて番組を登録</span>
+        </a>
+
+        <a class="subscribe-card touch-card" href="pcast://kafka2306.github.io/nlm/feed.xml">
+          <span class="sub-kicker mono">PCAST://</span>
+          <strong>Podcastアプリで開く</strong>
+          <span class="sub-desc">端末の標準PodcastクライアントへRSSフィードを渡す</span>
+        </a>
+
+        <button id="sub-copy-rss" class="subscribe-card touch-card" type="button">
+          <span class="sub-kicker mono">RSS 2.0</span>
+          <strong>RSS URLをコピー</strong>
+          <span class="sub-desc mono">https://kafka2306.github.io/nlm/feed.xml</span>
+        </button>
+
+        <button id="sub-open-qr" class="subscribe-card touch-card" type="button" aria-haspopup="dialog" aria-controls="qr-dialog">
+          <span class="sub-kicker mono">OFFLINE SVG QR</span>
+          <strong>QRコードでスマホ登録</strong>
+          <span class="sub-desc">外部通信なしのオフライン生成QRをカメラで読み取る</span>
+        </button>
+
+        <a class="subscribe-card touch-card" href="episodes.json">
+          <span class="sub-kicker mono">JSON MANIFEST</span>
+          <strong>episodes.json（オフライン同期）</strong>
+          <span class="sub-desc">全配信回のメタデータ・SHA-256・音声URLマニフェスト</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>KAFKA探究室</strong>
+          <p class="footer-note">公開ページは <code>episodes.json</code>・<code>feed.xml</code>（および <code>show-notes.json</code>）から動的に描画されます。</p>
+        </div>
+        <nav class="footer-links" aria-label="KAFKAエコシステム">
+          <a class="footer-link touch-link" href="https://kafka2306.github.io/articles/" target="_blank" rel="noopener noreferrer">KAFKA Articles</a>
+          <a class="footer-link touch-link" href="https://kafka2306.github.io/books/" target="_blank" rel="noopener noreferrer">KAFKA BOOKS</a>
+          <a class="footer-link touch-link" href="https://zenn.dev/kafka2306" target="_blank" rel="noopener noreferrer">Zenn</a>
+          <a class="footer-link touch-link" href="https://github.com/KAFKA2306/nlm" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="footer-link touch-link" href="feed.xml">RSS XML</a>
+        </nav>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Persistent Sticky Audio Player -->
+  <aside id="sticky-player" class="sticky-player" aria-label="音声プレイヤー" hidden>
+    <audio id="audio-el" preload="metadata"></audio>
+    <div class="shell player-inner">
+      <div class="player-track">
+        <img class="player-art" src="artwork.png" alt="" width="40" height="40">
+        <div class="player-track-meta">
+          <div class="player-status-row">
+            <span id="player-status-badge" class="player-status mono">待機中</span>
+          </div>
+          <button id="player-title-btn" class="player-title-btn" type="button" title="この回のShow Notesを開く">
+            <span id="player-title">--</span>
+          </button>
+          <span id="player-shortcut-hint" class="player-hint mono">Space: 再生/停止 · ← -15s · → +30s</span>
+        </div>
+      </div>
+
+      <div class="player-controls">
+        <div class="player-transport">
+          <button id="player-back-15" class="k-button k-button-secondary player-btn touch-btn" type="button" aria-label="15秒戻す">
+            -15s
+          </button>
+          <button id="player-play-toggle" class="k-button player-play-btn touch-btn" type="button" aria-label="再生">
+            <span id="player-play-icon" aria-hidden="true">▶</span>
+            <span id="player-play-text" class="player-play-text">再生</span>
+          </button>
+          <button id="player-fwd-30" class="k-button k-button-secondary player-btn touch-btn" type="button" aria-label="30秒進める">
+            +30s
+          </button>
+        </div>
+
+        <div class="player-timeline">
+          <span id="player-current" class="mono time-label">00:00</span>
+          <input id="player-seek" class="player-seek" type="range" min="0" max="100" value="0" step="1" aria-label="再生位置">
+          <span id="player-total" class="mono time-label">00:00</span>
+        </div>
+
+        <div class="player-extras">
+          <label class="k-visually-hidden" for="player-speed">再生速度</label>
+          <select id="player-speed" class="k-input player-speed touch-btn" aria-label="再生速度">
+            <option value="0.8">0.8x</option>
+            <option value="1" selected>1.0x</option>
+            <option value="1.25">1.25x</option>
+            <option value="1.5">1.5x</option>
+            <option value="2">2.0x</option>
+          </select>
+
+          <button id="player-autonext" class="k-button k-button-secondary player-btn touch-btn" type="button" aria-pressed="false" title="再生終了後に次のエピソードを自動再生">
+            連続再生: OFF
+          </button>
+
+          <button id="player-mute" class="k-button k-button-secondary player-btn touch-btn" type="button" aria-label="ミュート切替" aria-pressed="false">
+            音量
+          </button>
+          <label class="k-visually-hidden" for="player-volume">音量</label>
+          <input id="player-volume" class="player-volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="音量">
+        </div>
+      </div>
+
+      <div id="player-error-bar" class="player-error-bar" role="alert" hidden>
+        <span id="player-error-msg">音声の読み込みに失敗しました。</span>
+        <button id="player-retry-btn" class="k-button k-button-secondary touch-btn" type="button">再試行</button>
+        <a id="player-direct-audio" class="k-button k-button-secondary touch-btn" href="#" target="_blank" rel="noopener noreferrer">音声URLを開く</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Offline SVG QR Code Popover Dialog -->
+  <div id="qr-backdrop" class="k-dialog-backdrop" hidden></div>
+  <div id="qr-dialog" class="k-dialog-popup qr-dialog" role="dialog" aria-modal="true" aria-labelledby="qr-dialog-title" hidden>
+    <div class="k-dialog-header">
+      <h2 id="qr-dialog-title" class="k-dialog-title">QRコードで登録・共有</h2>
+      <p id="qr-dialog-desc" class="k-dialog-description">外部APIを使わずブラウザ内で生成したSVG QRコードです。</p>
+    </div>
+
+    <div class="k-tabs-list qr-tabs" role="tablist" aria-label="QRコード対象">
+      <button id="qr-tab-rss" class="k-tabs-tab touch-tab" type="button" role="tab" aria-selected="true" data-active="true">RSS Feed URL</button>
+      <button id="qr-tab-episode" class="k-tabs-tab touch-tab" type="button" role="tab" aria-selected="false">現在のページ URL</button>
+    </div>
+
+    <div class="k-dialog-body qr-body">
+      <div id="qr-svg-container" class="qr-svg-box" aria-label="QRコード画像"></div>
+      <p id="qr-target-url" class="mono qr-url-text"></p>
+    </div>
+
+    <div class="k-dialog-actions">
+      <button id="qr-copy-url" class="k-button k-button-secondary touch-btn" type="button">URLをコピー</button>
+      <button id="qr-close-btn" class="k-button touch-btn" type="button">閉じる</button>
     </div>
   </div>
 </body>
