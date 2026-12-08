@@ -153,8 +153,7 @@ func init() {
 		fmt.Fprintf(os.Stderr, "Other Commands:\n")
 		fmt.Fprintf(os.Stderr, "  auth [profile]    Setup authentication\n")
 		fmt.Fprintf(os.Stderr, "  refresh           Refresh authentication credentials\n")
-		fmt.Fprintf(os.Stderr, "  feedback <msg>    Submit feedback\n")
-		fmt.Fprintf(os.Stderr, "  hb                Send heartbeat\n\n")
+		fmt.Fprintf(os.Stderr, "  feedback <msg>    Submit feedback\n\n")
 	}
 }
 
@@ -446,7 +445,7 @@ func isValidCommand(cmd string) bool {
 		"create-artifact", "get-artifact", "list-artifacts", "artifacts", "rename-artifact", "delete-artifact",
 		"generate-guide", "generate-outline", "generate-section", "generate-magic", "generate-mindmap", "generate-chat", "chat", "chat-list", "delete-chat", "chat-config", "set-instructions",
 		"rephrase", "expand", "summarize", "critique", "brainstorm", "verify", "explain", "outline", "study-guide", "faq", "briefing-doc", "mindmap", "timeline", "toc",
-		"auth", "refresh", "hb", "share", "share-private", "share-details", "feedback",
+		"auth", "refresh", "share", "share-private", "share-details", "feedback",
 	}
 
 	for _, valid := range validCommands {
@@ -564,15 +563,6 @@ func run() error {
 		}
 	} else if debug {
 		fmt.Fprintf(os.Stderr, "DEBUG: Using JSON array response format (no rt parameter)\n")
-	}
-
-	// Support HTTP recording for testing
-	if recordingDir := os.Getenv("HTTPRR_RECORDING_DIR"); recordingDir != "" {
-		// In recording mode, we would set up HTTP client options
-		// This requires integration with httprr library
-		if debug {
-			fmt.Fprintf(os.Stderr, "DEBUG: HTTP recording enabled with directory: %s\n", recordingDir)
-		}
 	}
 
 	client := api.New(authToken, cookies, opts...)
@@ -805,8 +795,6 @@ func runCmd(client *api.Client, cmd string, args ...string) error {
 	// Other operations
 	case "feedback":
 		err = submitFeedback(client, args[0])
-	case "hb":
-		err = heartbeat(client)
 	default:
 		flag.Usage()
 		os.Exit(1)
@@ -1234,10 +1222,6 @@ func createAudioOverview(c *api.Client, projectID string, instructions string) e
 		fmt.Printf("  Saved audio to: %s\n", filename)
 	}
 
-	return nil
-}
-
-func heartbeat(c *api.Client) error {
 	return nil
 }
 

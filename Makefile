@@ -1,4 +1,4 @@
-.PHONY: all build test clean install ontology auth auth-clear run
+.PHONY: all build test clean install auth auth-clear run
 
 all: build
 
@@ -16,8 +16,6 @@ clean:
 
 generate:
 	cd proto && go tool buf generate
-ontology:
-	go run ./cmd/podcast-ontology podcast/config.yaml
 
 auth: build
 	./nlm auth

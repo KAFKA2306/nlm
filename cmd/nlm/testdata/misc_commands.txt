@@ -11,14 +11,3 @@ stderr 'usage: nlm feedback <message>'
 ! exec ./nlm_test feedback feedback
 stderr 'Authentication required'
 ! stderr 'panic'
-
-# === HEARTBEAT COMMAND ===
-# Test hb (heartbeat) without authentication
-! exec ./nlm_test hb
-stderr 'Authentication required'
-! stderr 'panic'
-
-# Test hb with extra arguments (should still work)
-! exec ./nlm_test hb extra
-stderr 'Authentication required'
-! stderr 'panic'

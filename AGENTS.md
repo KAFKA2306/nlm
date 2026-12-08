@@ -20,7 +20,6 @@
 - 認証情報は secret として扱い、値を stdout / log / Issue / artifact に残さない
 - `~/.nlm/env` は `0600` で保存される前提を壊さない
 - generated code は `gen/` を直接直さず、`proto/` / template を直して `make generate` する
-- `cmd/nlm/mcp.go` の存在だけで MCP を supported と判定しない。command routing と test が揃うまで `nlm mcp` は未提供
 - `docs/` の HTML/XML/画像は公開 artifact。README の代替にしない
 
 ## Documentation contract

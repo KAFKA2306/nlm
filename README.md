@@ -6,7 +6,7 @@
 
 NotebookLMでnotebookを作る、sourceを追加する、内容を確認する、audioやartifactを生成する――同じ操作を何度も行うなら、手順をコマンドとして再実行できる方が、何を実行したかも検証しやすくなります。実装ファイルが存在していても、command dispatcherへ登録されていない機能はCLIから利用できません。
 
-nlmは、NotebookLMの操作をCLIから再現可能に扱うGoクライアントです。このrepositoryにはCLI本体に加えて、`KAFKA探究室` のPodcast配信物と、会話・開発・研究で実際に使った技術用語を学習用に整理する用語集を置いています。NotebookLMとの通信にはRPC / batchexecute実装を使い、実装済みでもdispatcher未登録の`nlm mcp`は現時点のsupported commandとして扱いません。
+nlmは、NotebookLMの操作をCLIから再現可能に扱うGoクライアントです。このrepositoryにはCLI本体に加えて、`KAFKA探究室` のPodcast配信物と、会話・開発・研究で実際に使った技術用語を学習用に整理する用語集を置いています。NotebookLMとの通信にはRPC / batchexecute実装を使います。
 
 ## Current boundaries
 
@@ -14,7 +14,6 @@ nlmは、NotebookLMの操作をCLIから再現可能に扱うGoクライアン�
 - Go directive: `1.24.0`
 - 認証情報: `~/.nlm/env` に `0600` で保存
 - NotebookLM との通信はこのリポジトリ内の RPC / batchexecute 実装に依存するため、上流の挙動変更で壊れる可能性があります
-- `cmd/nlm/mcp.go` には stdio MCP server 実装がありますが、現行 CLI の command dispatcher には `mcp` が登録されていません。したがって **`nlm mcp` は現時点の supported command ではありません**
 - `nlm glossary ...` はNotebookLM認証を使わないローカルcommand familyです。標準ではrepository内の `data/glossary/terms.yaml` を探索し、別パスを使う場合は `NLM_GLOSSARY_PATH` を指定します
 - 学習用語集はデータ、閲覧用Markdown、`nlm glossary ...` CLIまで実装済みです
 
@@ -75,7 +74,7 @@ NotebookLM側のcommand surfaceはコードと `nlm help` を正準とします�
 | Transform | `summarize`, `rephrase`, `expand`, `critique`, `verify`, `explain`, `study-guide`, `faq`, `briefing-doc`, `mindmap`, `timeline`, `toc` |
 | Glossary | `glossary list`, `glossary search`, `glossary show`, `glossary check`, `glossary generate` |
 | Share | `share`, `share-private`, `share-details` |
-| Auth / misc | `auth`, `refresh`, `feedback`, `hb` |
+| Auth / misc | `auth`, `refresh`, `feedback` |
 
 最小例:
 
@@ -93,11 +92,6 @@ nlm glossary search RLS
 会話・開発・研究で**実際に使った技術用語**を拾い、学習用の正準データとして継続的に育てます。LLMがもっともらしい定義を生成して終わりにせず、一次情報・標準仕様・原論文で確認できた語だけを `verified` に昇格させます。
 
 ### Current inventory
-
-件数とreview状態はREADMEへ複製せず、[`data/glossary/recent-term-inventory.yaml`](data/glossary/recent-term-inventory.yaml) を現在の抽出監査authorityとして参照します。検証済み定義の正本は [`data/glossary/terms.yaml`](data/glossary/terms.yaml)、人間向け生成ビューは [`docs/glossary.md`](docs/glossary.md) です。schemaは [`data/glossary/schema.json`](data/glossary/schema.json) にあります。
-
-inventoryは、この作業で取得できた直近ChatGPT会話コンテキストとrecent-work retrievalから抽出した監査集合です。**ChatGPT全履歴の完全exportとは扱いません。**
-### Current snapshot — 2026-08-14
 
 件数とreview状態はREADMEへ複製せず、[`data/glossary/recent-term-inventory.yaml`](data/glossary/recent-term-inventory.yaml) を現在の抽出監査authorityとして参照します。検証済み定義の正本は [`data/glossary/terms.yaml`](data/glossary/terms.yaml)、人間向け生成ビューは [`docs/glossary.md`](docs/glossary.md) です。schemaは [`data/glossary/schema.json`](data/glossary/schema.json) にあります。
 
@@ -171,8 +165,6 @@ nlm -debug list
 
 実装上の主な debug flag は `-debug`, `-debug-dump-payload`, `-debug-parsing`, `-debug-field-mapping` です。旧文書にあった `NLM_DEBUG=true` は現行 CLI の正準設定ではありません。
 
-`HTTPRR_RECORDING_DIR` は現行 `main.go` で検出されますが、recording client への接続は未実装です。record/replay が動くものとして運用しません。
-
 ## Build and verification
 
 ```bash
@@ -220,7 +212,7 @@ make generate
 - https://kafka2306.github.io/nlm/
 - https://kafka2306.github.io/nlm/feed.xml
 
-GitHub Pages の公開物は `docs/index.html`, `docs/feed.xml`, `docs/artwork.png` にあります。Podcast の内容と CLI の仕様は別の責務として扱います。
+GitHub Pages の公開物は `docs/`（`docs/index.html`, `docs/app.js`, `docs/styles.css`, `docs/feed.xml`, `docs/episodes.json`, `docs/artwork.png`）にあります。Podcast の内容と CLI の仕様は別の責務として扱います。
 
 ## License
 
