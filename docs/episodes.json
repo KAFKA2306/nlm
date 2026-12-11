@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-08T10:59:44.571367+09:00",
+  "generated_at": "2026-12-12T06:41:26.350089+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,50 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 495,
+  "episode_count": 497,
   "episodes": [
+    {
+      "episode_id": "20261212_d15c347d",
+      "title": "AI投資は送電網でどう変わる？半導体の資金と電力の歴史",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/2f284bff-db05-42e9-a63d-9ef8bd730cda.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 14329663,
+      "sha256": "d15c347d5fc877b24db6404355558dc051d9f5e304b5b94265799b9caf2d42fa",
+      "duration_sec": 1174,
+      "filename": "2026-12-12_20261212_d15c347d.m4a",
+      "summary": "【今日のテーゼ】半導体企業の資金余力と、データセンターに大電力を届ける送電網・許認可は、AI投資を考えるうえで別々の条件だ。歴史ある電力結節点と企業別のストレス感応度を手がかりに、企業の資金指標だけでは立地や電力供給を判断できないことを考える。 高性能な調理器具を買えても、家の配線が必要な電力に対応しているとは限りません。AIへの投資も、お金と電気の両方から考えてみます。 【本日の論点】 1. 国境の町が電力の結節点になった: 1801年に分断されたラウフェンブルクでは、1958年に西ドイツ・スイス・フランスの電力網を結ぶ変電所が稼働しました。（論...",
+      "category": "compute_macro",
+      "topics": [
+        "国境の町が電力の結節点になった",
+        "AIチップに必要な電力をどこで確保するか",
+        "半導体企業の資金指標が示すもの"
+      ],
+      "nlm_format": "deep_dive",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261212_d15c347d"
+    },
+    {
+      "episode_id": "20261209_c28fee85",
+      "title": "暗号は安全なのか、盗まれた鍵とAIの警告を読み解く",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/3953a764-3824-4352-b41c-5504e26e6544.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 7259742,
+      "sha256": "c28fee85bb5020831008a7ae3b661f9ca59692237a14c7bd843aada7fbf94a1d",
+      "duration_sec": 594,
+      "filename": "2026-12-09_20261209_c28fee85.m4a",
+      "summary": "【今日のテーゼ】暗号方式への研究上の懸念と、署名に使う鍵の流出は、分けて考えなければ対策を誤りかねない。二つの報道を通じて、確認されたことと未確認の可能性を区別し、利用者が行動できる形でリスクを伝える難しさを考える。 丈夫な玄関の鍵でも、合鍵が盗まれたかもしれないと聞いたら、まず何を確かめますか？ 【本日の論点】 1. 署名鍵が疑われると、何を信じられるか: HashiCorpのリポジトリに仕掛けられたワークフローをめぐり、Aikidoはリリース鍵を含む可能性のある認証情報の流出を報告した。署名の仕組みと、その鍵の管理を分けて考える。（論点・根拠:...",
+      "category": "science_society",
+      "topics": [
+        "署名鍵が疑われると、何を信じられるか",
+        "発見されていない被害と、次のリリースへの懸念",
+        "「今は危険でない」と「今すぐ移行」の間"
+      ],
+      "nlm_format": "deep_dive",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261209_c28fee85"
+    },
     {
       "episode_id": "20261208_326350cc",
       "title": "コーディングエージェントの順位を左右する予算と採点方式",

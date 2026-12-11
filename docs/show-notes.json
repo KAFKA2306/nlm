@@ -1,4 +1,112 @@
 {
+  "20261212_d15c347d": {
+    "episode_id": "20261212_d15c347d",
+    "date": "2026-12-12",
+    "title": "AI投資は送電網でどう変わる？半導体の資金と電力の歴史",
+    "category": "compute_macro",
+    "topics": [
+      "国境の町が電力の結節点になった",
+      "AIチップに必要な電力をどこで確保するか",
+      "半導体企業の資金指標が示すもの"
+    ],
+    "thesis": "半導体企業の資金余力と、データセンターに大電力を届ける送電網・許認可は、AI投資を考えるうえで別々の条件だ。歴史ある電力結節点と企業別のストレス感応度を手がかりに、企業の資金指標だけでは立地や電力供給を判断できないことを考える。",
+    "summary_lead": "高性能な調理器具を買えても、家の配線が必要な電力に対応しているとは限りません。AIへの投資も、お金と電気の両方から考えてみます。",
+    "key_points": [
+      {
+        "heading": "国境の町が電力の結節点になった",
+        "summary": "1801年に分断されたラウフェンブルクでは、1958年に西ドイツ・スイス・フランスの電力網を結ぶ変電所が稼働しました。",
+        "tension_or_evidence": "かつて国境で分かれた町が、国をまたぐ送電網の接続点となり、現在はAI施設の立地にも関わっています。"
+      },
+      {
+        "heading": "AIチップに必要な電力をどこで確保するか",
+        "summary": "建設中のデータセンターは既存の高電圧線に直接接続される予定です。記事はチップの消費電力を0.5ギガワット弱としています。",
+        "tension_or_evidence": "記事ではスイス全体の電力需要の約7％に相当する計画値と説明しています。地元では用途変更が承認された一方、筆者は欧州全体の建設を許認可と電力が制約すると論じています。"
+      },
+      {
+        "heading": "半導体企業の資金指標が示すもの",
+        "summary": "厳しい条件の欄では、NVIDIAのFCFは371.6億ドル、Intelはマイナス56.4億ドルと表示されています。",
+        "tension_or_evidence": "これは企業別の決定論的な感応度で、予測や倒産確率ではありません。企業の数値から、特定のデータセンターの建設費や電力供給を読み取ることもできません。"
+      }
+    ],
+    "question": "AI向け施設を新設するとしたら、半導体企業の資金指標に加え、その土地の電力・送電・許認可について何を最初に確かめますか？",
+    "sources": [
+      {
+        "title": "Gigawatts for Europe",
+        "source_id": "works_in_progress",
+        "source_name": "Works in Progress",
+        "category": "science_society",
+        "published_label": "2026-12-12",
+        "url": "https://www.worksinprogress.news/p/gigawatts-for-europe"
+      },
+      {
+        "title": "半導体企業FCF・設備投資ストレス耐性分析 (2026-12-12)",
+        "source_id": "semiconductor_earnings",
+        "source_name": "Semiconductor & AI CapEx Ledger",
+        "category": "compute_macro",
+        "published_label": "2026-12-12",
+        "url": "https://kafka2306.github.io/semiconductor-earnings-model?view=resilience&at=2026-12-12"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> 半導体企業の資金余力と、データセンターに大電力を届ける送電網・許認可は、AI投資を考えるうえで別々の条件だ。歴史ある電力結節点と企業別のストレス感応度を手がかりに、企業の資金指標だけでは立地や電力供給を判断できないことを考える。</p>\n<p>高性能な調理器具を買えても、家の配線が必要な電力に対応しているとは限りません。AIへの投資も、お金と電気の両方から考えてみます。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>国境の町が電力の結節点になった</strong>: 1801年に分断されたラウフェンブルクでは、1958年に西ドイツ・スイス・フランスの電力網を結ぶ変電所が稼働しました。 <em>（論点・根拠: かつて国境で分かれた町が、国をまたぐ送電網の接続点となり、現在はAI施設の立地にも関わっています。）</em></li>\n<li><strong>AIチップに必要な電力をどこで確保するか</strong>: 建設中のデータセンターは既存の高電圧線に直接接続される予定です。記事はチップの消費電力を0.5ギガワット弱としています。 <em>（論点・根拠: 記事ではスイス全体の電力需要の約7％に相当する計画値と説明しています。地元では用途変更が承認された一方、筆者は欧州全体の建設を許認可と電力が制約すると論じています。）</em></li>\n<li><strong>半導体企業の資金指標が示すもの</strong>: 厳しい条件の欄では、NVIDIAのFCFは371.6億ドル、Intelはマイナス56.4億ドルと表示されています。 <em>（論点・根拠: これは企業別の決定論的な感応度で、予測や倒産確率ではありません。企業の数値から、特定のデータセンターの建設費や電力供給を読み取ることもできません。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> AI向け施設を新設するとしたら、半導体企業の資金指標に加え、その土地の電力・送電・許認可について何を最初に確かめますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://www.worksinprogress.news/p/gigawatts-for-europe\">Gigawatts for Europe</a> (Works in Progress, 2026-12-12)</li>\n<li><a href=\"https://kafka2306.github.io/semiconductor-earnings-model?view=resilience&amp;at=2026-12-12\">半導体企業FCF・設備投資ストレス耐性分析 (2026-12-12)</a> (Semiconductor &amp; AI CapEx Ledger, 2026-12-12)</li>\n</ul>",
+    "lens_used": "historical_parallel_and_books",
+    "nlm_format": "deep_dive",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261212_d15c347d"
+  },
+  "20261209_c28fee85": {
+    "episode_id": "20261209_c28fee85",
+    "date": "2026-12-09",
+    "title": "暗号は安全なのか、盗まれた鍵とAIの警告を読み解く",
+    "category": "science_society",
+    "topics": [
+      "署名鍵が疑われると、何を信じられるか",
+      "発見されていない被害と、次のリリースへの懸念",
+      "「今は危険でない」と「今すぐ移行」の間"
+    ],
+    "thesis": "暗号方式への研究上の懸念と、署名に使う鍵の流出は、分けて考えなければ対策を誤りかねない。二つの報道を通じて、確認されたことと未確認の可能性を区別し、利用者が行動できる形でリスクを伝える難しさを考える。",
+    "summary_lead": "丈夫な玄関の鍵でも、合鍵が盗まれたかもしれないと聞いたら、まず何を確かめますか？",
+    "key_points": [
+      {
+        "heading": "署名鍵が疑われると、何を信じられるか",
+        "summary": "HashiCorpのリポジトリに仕掛けられたワークフローをめぐり、Aikidoはリリース鍵を含む可能性のある認証情報の流出を報告した。署名の仕組みと、その鍵の管理を分けて考える。",
+        "tension_or_evidence": "12月5日に12リポジトリへ悪意あるブランチが作られ、少なくとも6リポジトリから認証情報が外部に送られたと報告。鍵の種類は記事上「含まれるとみられる」という扱い。"
+      },
+      {
+        "heading": "発見されていない被害と、次のリリースへの懸念",
+        "summary": "記事執筆時点で正規リリースなどに悪意あるコードは見つかっていない。一方、流出した可能性のある認証情報は、今後の公開物への信頼に関わる。",
+        "tension_or_evidence": "Aikidoは当時、バージョン固定や新しいリリースを控える対応を提案した。解消状況は提供資料からは確認できない。"
+      },
+      {
+        "heading": "「今は危険でない」と「今すぐ移行」の間",
+        "summary": "AIを使った暗号研究をめぐる報道から、危険の評価と予防の勧告を利用者にどう伝えるかを考える。",
+        "tension_or_evidence": "MIT Technology Reviewによると、NSAは差し迫った危険はないとしつつ、より強い暗号への即時移行を推奨した。ニュースレターは、暗号資産がすべて安全でないという主張を誤りとしている。"
+      }
+    ],
+    "question": "ソフトの「安全」を判断するとき、何が確認でき、何が未確認なのかをどう伝えますか？",
+    "sources": [
+      {
+        "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+        "source_id": "hatena_it",
+        "source_name": "はてなブックマーク IT",
+        "category": "jp_tech",
+        "published_label": "2026-12-07",
+        "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+      },
+      {
+        "title": "The Download: The retro tech revival and AI’s communication problem",
+        "source_id": "mit_tr",
+        "source_name": "MIT Technology Review",
+        "category": "science_society",
+        "published_label": "2026-12-08",
+        "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> 暗号方式への研究上の懸念と、署名に使う鍵の流出は、分けて考えなければ対策を誤りかねない。二つの報道を通じて、確認されたことと未確認の可能性を区別し、利用者が行動できる形でリスクを伝える難しさを考える。</p>\n<p>丈夫な玄関の鍵でも、合鍵が盗まれたかもしれないと聞いたら、まず何を確かめますか？</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>署名鍵が疑われると、何を信じられるか</strong>: HashiCorpのリポジトリに仕掛けられたワークフローをめぐり、Aikidoはリリース鍵を含む可能性のある認証情報の流出を報告した。署名の仕組みと、その鍵の管理を分けて考える。 <em>（論点・根拠: 12月5日に12リポジトリへ悪意あるブランチが作られ、少なくとも6リポジトリから認証情報が外部に送られたと報告。鍵の種類は記事上「含まれるとみられる」という扱い。）</em></li>\n<li><strong>発見されていない被害と、次のリリースへの懸念</strong>: 記事執筆時点で正規リリースなどに悪意あるコードは見つかっていない。一方、流出した可能性のある認証情報は、今後の公開物への信頼に関わる。 <em>（論点・根拠: Aikidoは当時、バージョン固定や新しいリリースを控える対応を提案した。解消状況は提供資料からは確認できない。）</em></li>\n<li><strong>「今は危険でない」と「今すぐ移行」の間</strong>: AIを使った暗号研究をめぐる報道から、危険の評価と予防の勧告を利用者にどう伝えるかを考える。 <em>（論点・根拠: MIT Technology Reviewによると、NSAは差し迫った危険はないとしつつ、より強い暗号への即時移行を推奨した。ニュースレターは、暗号資産がすべて安全でないという主張を誤りとしている。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> ソフトの「安全」を判断するとき、何が確認でき、何が未確認なのかをどう伝えますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk\">Stolen HashiCorp release keys put Terraform and Vault users at risk</a> (はてなブックマーク IT, 2026-12-07)</li>\n<li><a href=\"https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication\">The Download: The retro tech revival and AI’s communication problem</a> (MIT Technology Review, 2026-12-08)</li>\n</ul>",
+    "lens_used": "human_impact_and_adoption",
+    "nlm_format": "deep_dive",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261209_c28fee85"
+  },
   "20261208_326350cc": {
     "episode_id": "20261208_326350cc",
     "date": "2026-12-08",
