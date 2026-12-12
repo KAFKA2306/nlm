@@ -1,4 +1,66 @@
 {
+  "20261213_65df7f21": {
+    "episode_id": "20261213_65df7f21",
+    "date": "2026-12-13",
+    "title": "良い道具なのに広まらない？使い始めの壁をどう越える",
+    "category": "design_culture",
+    "topics": [
+      "試す機会が少ないと、見える価値も偏る",
+      "初めての参加を助ける建築の道具",
+      "使った後の声を画面に反映する"
+    ],
+    "thesis": "試す機会が少なければ初心者の経験に基づいて判断が固まり、利益の出る技術でも普及しない可能性が理論上ある。初めての参加を助ける建築用の型枠と、利用者の声に応じた画面調整から、入口の支援と利用後の改善を考える。",
+    "summary_lead": "新しいアプリの操作に迷い、便利さがわかる前に閉じてしまったことはありませんか？",
+    "key_points": [
+      {
+        "heading": "試す機会が少ないと、見える価値も偏る",
+        "summary": "経済学の理論モデルは、経験から技術を評価する過程で、試行がまれな技術ほど初心者の経験に判断が左右されうることを示す。",
+        "tension_or_evidence": "利益の出る技術でも、採用と非採用の両方が持続しうるという理論結果。実際の普及率を測定した結果ではない。"
+      },
+      {
+        "heading": "初めての参加を助ける建築の道具",
+        "summary": "ロンドンの地域施設では、コンピュータ制御で切り出した木製の型枠が、経験のない人による曲面の壁づくりを助けた。",
+        "tension_or_evidence": "50人を超える人が壁を手作業で築いた。建設への参加事例であり、施設や技術の長期的な利用率を示すものではない。"
+      },
+      {
+        "heading": "使った後の声を画面に反映する",
+        "summary": "画面デザインの記事によれば、Appleは利用者のフィードバックを受け、Liquid Glassの透明度や視覚密度を調節する機能を追加した。",
+        "tension_or_evidence": "見た目の魅力と操作のわかりやすさをどう両立するか。記事の抜粋には、フィードバックの人数や定着率の数値は示されていない。"
+      }
+    ],
+    "question": "あなたなら新しい道具の最初の壁をどう下げ、利用者の声をどう反映しますか？",
+    "sources": [
+      {
+        "title": "Coarse Learning in Markov Decision Problems",
+        "source_id": "arxiv_econ",
+        "source_name": "arXiv econ",
+        "category": "macro_markets",
+        "published_label": "2026-12-11",
+        "url": "https://arxiv.org/abs/2612.17088"
+      },
+      {
+        "title": "Neolithic longhouses inform CobBauge community hub by Studio Dera",
+        "source_id": "dezeen",
+        "source_name": "Dezeen",
+        "category": "design_culture",
+        "published_label": "2026-12-12",
+        "url": "https://www.dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera"
+      },
+      {
+        "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+        "source_id": "smashing_mag",
+        "source_name": "Smashing Magazine",
+        "category": "design_culture",
+        "published_label": "2026-12-11",
+        "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> 試す機会が少なければ初心者の経験に基づいて判断が固まり、利益の出る技術でも普及しない可能性が理論上ある。初めての参加を助ける建築用の型枠と、利用者の声に応じた画面調整から、入口の支援と利用後の改善を考える。</p>\n<p>新しいアプリの操作に迷い、便利さがわかる前に閉じてしまったことはありませんか？</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>試す機会が少ないと、見える価値も偏る</strong>: 経済学の理論モデルは、経験から技術を評価する過程で、試行がまれな技術ほど初心者の経験に判断が左右されうることを示す。 <em>（論点・根拠: 利益の出る技術でも、採用と非採用の両方が持続しうるという理論結果。実際の普及率を測定した結果ではない。）</em></li>\n<li><strong>初めての参加を助ける建築の道具</strong>: ロンドンの地域施設では、コンピュータ制御で切り出した木製の型枠が、経験のない人による曲面の壁づくりを助けた。 <em>（論点・根拠: 50人を超える人が壁を手作業で築いた。建設への参加事例であり、施設や技術の長期的な利用率を示すものではない。）</em></li>\n<li><strong>使った後の声を画面に反映する</strong>: 画面デザインの記事によれば、Appleは利用者のフィードバックを受け、Liquid Glassの透明度や視覚密度を調節する機能を追加した。 <em>（論点・根拠: 見た目の魅力と操作のわかりやすさをどう両立するか。記事の抜粋には、フィードバックの人数や定着率の数値は示されていない。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> あなたなら新しい道具の最初の壁をどう下げ、利用者の声をどう反映しますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://arxiv.org/abs/2612.17088\">Coarse Learning in Markov Decision Problems</a> (arXiv econ, 2026-12-11)</li>\n<li><a href=\"https://www.dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera\">Neolithic longhouses inform CobBauge community hub by Studio Dera</a> (Dezeen, 2026-12-12)</li>\n<li><a href=\"https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences\">The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences</a> (Smashing Magazine, 2026-12-11)</li>\n</ul>",
+    "lens_used": "human_impact_and_adoption",
+    "nlm_format": "deep_dive",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261213_65df7f21"
+  },
   "20261212_d15c347d": {
     "episode_id": "20261212_d15c347d",
     "date": "2026-12-12",

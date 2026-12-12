@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-12T06:41:26.350089+09:00",
+  "generated_at": "2026-12-13T06:41:04.658319+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,29 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 497,
+  "episode_count": 498,
   "episodes": [
+    {
+      "episode_id": "20261213_65df7f21",
+      "title": "良い道具なのに広まらない？使い始めの壁をどう越える",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/2e5eb1a7-d41f-4119-96aa-64a387d62fb2.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 11741097,
+      "sha256": "65df7f21885944d2cc326efe3f470e9a58b3cda746aed9b4ee908b808b2119f0",
+      "duration_sec": 962,
+      "filename": "2026-12-13_20261213_65df7f21.m4a",
+      "summary": "【今日のテーゼ】試す機会が少なければ初心者の経験に基づいて判断が固まり、利益の出る技術でも普及しない可能性が理論上ある。初めての参加を助ける建築用の型枠と、利用者の声に応じた画面調整から、入口の支援と利用後の改善を考える。 新しいアプリの操作に迷い、便利さがわかる前に閉じてしまったことはありませんか？ 【本日の論点】 1. 試す機会が少ないと、見える価値も偏る: 経済学の理論モデルは、経験から技術を評価する過程で、試行がまれな技術ほど初心者の経験に判断が左右されうることを示す。（論点・根拠: 利益の出る技術でも、採用と非採用の両方が持続しうるという...",
+      "category": "design_culture",
+      "topics": [
+        "試す機会が少ないと、見える価値も偏る",
+        "初めての参加を助ける建築の道具",
+        "使った後の声を画面に反映する"
+      ],
+      "nlm_format": "deep_dive",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261213_65df7f21"
+    },
     {
       "episode_id": "20261212_d15c347d",
       "title": "AI投資は送電網でどう変わる？半導体の資金と電力の歴史",
