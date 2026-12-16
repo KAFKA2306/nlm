@@ -1,4 +1,58 @@
 {
+  "20261217_4ec6a6a2": {
+    "episode_id": "20261217_4ec6a6a2",
+    "date": "2026-12-17",
+    "title": "AIが間違った記録を信じたら、工場と投資で何が起きる？",
+    "category": "ai_research",
+    "topics": [
+      "工場では記録と現物のずれが計画を狂わせる",
+      "投資では偽の履歴が次の判断を変える",
+      "照合と停止を仕事の流れに組み込む"
+    ],
+    "thesis": "AIエージェントの判断は、推論能力だけでなく、参照する記録が実際の状態と一致しているかに左右される。工場の計画と投資判断という異なる場面を通じ、実行前の照合と状況変化時の停止が信頼性にどう関わるかを検討する。",
+    "summary_lead": "在庫表には部品があるのに、棚を見たらない。その記録をAIが信じて仕事を進めたら、何が起きるでしょうか。",
+    "key_points": [
+      {
+        "heading": "工場では記録と現物のずれが計画を狂わせる",
+        "summary": "航空宇宙の認証工場を模した実験では、AIが記録を解釈し、厳密な最適化ソフトが実行する役割分担が調べられた。",
+        "tension_or_evidence": "助言として最適化ソフトを使うだけでは改善が見られず、実行を委ねた条件では平均成績が58.5点から74.5点に上昇した。"
+      },
+      {
+        "heading": "投資では偽の履歴が次の判断を変える",
+        "summary": "売買の正式記録はそのままに、AIが読み出す過去の履歴だけを改変し、判断への影響を検証した。",
+        "tension_or_evidence": "1,620回の実行のうち、指示を除いた条件では上昇・横ばい相場で行動が消極的になったが、下落相場では効果が検出されなかった。収益と最大損失幅にも共通の方向はなかった。"
+      },
+      {
+        "heading": "照合と停止を仕事の流れに組み込む",
+        "summary": "工場研究では実行前に記録を照合し、途中で記録が変わったときには実行を中断する方法が試された。金融研究でも正式記録との照合が別途検証された。",
+        "tension_or_evidence": "工場研究はシミュレーションであり、金融の照合結果は別途収集されたDeepSeekでの検証に基づく。どの現場でも同じ効果が出るとは限らない。"
+      }
+    ],
+    "question": "あなたがAIに仕事を任せるなら、実行前にどの記録を現実と照合し、状況が変わったときにどこで止めますか？",
+    "sources": [
+      {
+        "title": "Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift",
+        "source_id": "arxiv_se",
+        "source_name": "arXiv cs.SE",
+        "category": "ai_research",
+        "published_label": "2026-12-16",
+        "url": "https://arxiv.org/abs/2612.23805"
+      },
+      {
+        "title": "When Fabricated Risk Histories Alter LLM Trading Decisions",
+        "source_id": "arxiv_qfin",
+        "source_name": "arXiv q-fin",
+        "category": "macro_markets",
+        "published_label": "2026-12-16",
+        "url": "https://arxiv.org/abs/2612.22990"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> AIエージェントの判断は、推論能力だけでなく、参照する記録が実際の状態と一致しているかに左右される。工場の計画と投資判断という異なる場面を通じ、実行前の照合と状況変化時の停止が信頼性にどう関わるかを検討する。</p>\n<p>在庫表には部品があるのに、棚を見たらない。その記録をAIが信じて仕事を進めたら、何が起きるでしょうか。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>工場では記録と現物のずれが計画を狂わせる</strong>: 航空宇宙の認証工場を模した実験では、AIが記録を解釈し、厳密な最適化ソフトが実行する役割分担が調べられた。 <em>（論点・根拠: 助言として最適化ソフトを使うだけでは改善が見られず、実行を委ねた条件では平均成績が58.5点から74.5点に上昇した。）</em></li>\n<li><strong>投資では偽の履歴が次の判断を変える</strong>: 売買の正式記録はそのままに、AIが読み出す過去の履歴だけを改変し、判断への影響を検証した。 <em>（論点・根拠: 1,620回の実行のうち、指示を除いた条件では上昇・横ばい相場で行動が消極的になったが、下落相場では効果が検出されなかった。収益と最大損失幅にも共通の方向はなかった。）</em></li>\n<li><strong>照合と停止を仕事の流れに組み込む</strong>: 工場研究では実行前に記録を照合し、途中で記録が変わったときには実行を中断する方法が試された。金融研究でも正式記録との照合が別途検証された。 <em>（論点・根拠: 工場研究はシミュレーションであり、金融の照合結果は別途収集されたDeepSeekでの検証に基づく。どの現場でも同じ効果が出るとは限らない。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> あなたがAIに仕事を任せるなら、実行前にどの記録を現実と照合し、状況が変わったときにどこで止めますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://arxiv.org/abs/2612.23805\">Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift</a> (arXiv cs.SE, 2026-12-16)</li>\n<li><a href=\"https://arxiv.org/abs/2612.22990\">When Fabricated Risk Histories Alter LLM Trading Decisions</a> (arXiv q-fin, 2026-12-16)</li>\n</ul>",
+    "lens_used": "first_principles_mechanism",
+    "nlm_format": "deep_dive",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261217_4ec6a6a2"
+  },
   "20261213_65df7f21": {
     "episode_id": "20261213_65df7f21",
     "date": "2026-12-13",

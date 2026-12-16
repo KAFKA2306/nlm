@@ -21,6 +21,43 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>AIが間違った記録を信じたら、工場と投資で何が起きる？</title>
+      <link>https://kafka2306.github.io/nlm/?ep=20261217_4ec6a6a2</link>
+      <description>【今日のテーゼ】AIエージェントの判断は、推論能力だけでなく、参照する記録が実際の状態と一致しているかに左右される。工場の計画と投資判断という異なる場面を通じ、実行前の照合と状況変化時の停止が信頼性にどう関わるかを検討する。
+
+在庫表には部品があるのに、棚を見たらない。その記録をAIが信じて仕事を進めたら、何が起きるでしょうか。
+
+【本日の論点】
+1. 工場では記録と現物のずれが計画を狂わせる: 航空宇宙の認証工場を模した実験では、AIが記録を解釈し、厳密な最適化ソフトが実行する役割分担が調べられた。（論点・根拠: 助言として最適化ソフトを使うだけでは改善が見られず、実行を委ねた条件では平均成績が58.5点から74.5点に上昇した。）
+2. 投資では偽の履歴が次の判断を変える: 売買の正式記録はそのままに、AIが読み出す過去の履歴だけを改変し、判断への影響を検証した。（論点・根拠: 1,620回の実行のうち、指示を除いた条件では上昇・横ばい相場で行動が消極的になったが、下落相場では効果が検出されなかった。収益と最大損失幅にも共通の方向はなかった。）
+3. 照合と停止を仕事の流れに組み込む: 工場研究では実行前に記録を照合し、途中で記録が変わったときには実行を中断する方法が試された。金融研究でも正式記録との照合が別途検証された。（論点・根拠: 工場研究はシミュレーションであり、金融の照合結果は別途収集されたDeepSeekでの検証に基づく。どの現場でも同じ効果が出るとは限らない。）
+
+【今日の1問】あなたがAIに仕事を任せるなら、実行前にどの記録を現実と照合し、状況が変わったときにどこで止めますか？
+
+【一次出典】
+- arXiv cs.SE｜Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift (2026-12-16) — https://arxiv.org/abs/2612.23805
+- arXiv q-fin｜When Fabricated Risk Histories Alter LLM Trading Decisions (2026-12-16) — https://arxiv.org/abs/2612.22990</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; AIエージェントの判断は、推論能力だけでなく、参照する記録が実際の状態と一致しているかに左右される。工場の計画と投資判断という異なる場面を通じ、実行前の照合と状況変化時の停止が信頼性にどう関わるかを検討する。&lt;/p&gt;
+&lt;p&gt;在庫表には部品があるのに、棚を見たらない。その記録をAIが信じて仕事を進めたら、何が起きるでしょうか。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;工場では記録と現物のずれが計画を狂わせる&lt;/strong&gt;: 航空宇宙の認証工場を模した実験では、AIが記録を解釈し、厳密な最適化ソフトが実行する役割分担が調べられた。 &lt;em&gt;（論点・根拠: 助言として最適化ソフトを使うだけでは改善が見られず、実行を委ねた条件では平均成績が58.5点から74.5点に上昇した。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;投資では偽の履歴が次の判断を変える&lt;/strong&gt;: 売買の正式記録はそのままに、AIが読み出す過去の履歴だけを改変し、判断への影響を検証した。 &lt;em&gt;（論点・根拠: 1,620回の実行のうち、指示を除いた条件では上昇・横ばい相場で行動が消極的になったが、下落相場では効果が検出されなかった。収益と最大損失幅にも共通の方向はなかった。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;照合と停止を仕事の流れに組み込む&lt;/strong&gt;: 工場研究では実行前に記録を照合し、途中で記録が変わったときには実行を中断する方法が試された。金融研究でも正式記録との照合が別途検証された。 &lt;em&gt;（論点・根拠: 工場研究はシミュレーションであり、金融の照合結果は別途収集されたDeepSeekでの検証に基づく。どの現場でも同じ効果が出るとは限らない。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; あなたがAIに仕事を任せるなら、実行前にどの記録を現実と照合し、状況が変わったときにどこで止めますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.23805&quot;&gt;Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift&lt;/a&gt; (arXiv cs.SE, 2026-12-16)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.22990&quot;&gt;When Fabricated Risk Histories Alter LLM Trading Decisions&lt;/a&gt; (arXiv q-fin, 2026-12-16)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261217_4ec6a6a2</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/097f0053-4d96-492c-a675-3c730eb6ef3b.m4a" type="audio/mp4" length="13004499"/>
+      <itunes:duration>00:17:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>良い道具なのに広まらない？使い始めの壁をどう越える</title>
       <link>https://kafka2306.github.io/nlm/?ep=20261213_65df7f21</link>
       <description>【今日のテーゼ】試す機会が少なければ初心者の経験に基づいて判断が固まり、利益の出る技術でも普及しない可能性が理論上ある。初めての参加を助ける建築用の型枠と、利用者の声に応じた画面調整から、入口の支援と利用後の改善を考える。

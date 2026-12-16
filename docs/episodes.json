@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-13T06:41:04.658319+09:00",
+  "generated_at": "2026-12-17T06:39:43.636550+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,29 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 498,
+  "episode_count": 499,
   "episodes": [
+    {
+      "episode_id": "20261217_4ec6a6a2",
+      "title": "AIが間違った記録を信じたら、工場と投資で何が起きる？",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/097f0053-4d96-492c-a675-3c730eb6ef3b.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 13004499,
+      "sha256": "4ec6a6a20c54fbaaaafa5a9946f4c9c532c45d5143c401c87fdcb90439c3b74e",
+      "duration_sec": 1066,
+      "filename": "2026-12-17_20261217_4ec6a6a2.m4a",
+      "summary": "【今日のテーゼ】AIエージェントの判断は、推論能力だけでなく、参照する記録が実際の状態と一致しているかに左右される。工場の計画と投資判断という異なる場面を通じ、実行前の照合と状況変化時の停止が信頼性にどう関わるかを検討する。 在庫表には部品があるのに、棚を見たらない。その記録をAIが信じて仕事を進めたら、何が起きるでしょうか。 【本日の論点】 1. 工場では記録と現物のずれが計画を狂わせる: 航空宇宙の認証工場を模した実験では、AIが記録を解釈し、厳密な最適化ソフトが実行する役割分担が調べられた。（論点・根拠: 助言として最適化ソフトを使うだけでは...",
+      "category": "ai_research",
+      "topics": [
+        "工場では記録と現物のずれが計画を狂わせる",
+        "投資では偽の履歴が次の判断を変える",
+        "照合と停止を仕事の流れに組み込む"
+      ],
+      "nlm_format": "deep_dive",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261217_4ec6a6a2"
+    },
     {
       "episode_id": "20261213_65df7f21",
       "title": "良い道具なのに広まらない？使い始めの壁をどう越える",
