@@ -1,4 +1,112 @@
 {
+  "20261219_89ac808b": {
+    "episode_id": "20261219_89ac808b",
+    "date": "2026-12-19",
+    "title": "AIが作った回路と画面は、見た目だけでなぜ信じられないのか",
+    "category": "design_culture",
+    "topics": [
+      "回路図が描けても、接続は確かめる必要がある",
+      "画面が動いて見えても、誰もが使えるとは限らない",
+      "検証は成果物に合わせて選ぶ"
+    ],
+    "thesis": "生成AIの成果物は、回路図が描けることや画面が動くことだけでは、その目的を満たしていると判断できない。回路の接続と画面の操作可能性をそれぞれ確かめるには、見た目の外にある性質を検証する必要がある。",
+    "summary_lead": "見た目は立派なのに、押しても使えないボタン。AIが作った成果物を「できた」と判断するには、何を確かめればよいのでしょうか。",
+    "key_points": [
+      {
+        "heading": "回路図が描けても、接続は確かめる必要がある",
+        "summary": "生成AIと回路シミュレーターを組み合わせた試作では、初期の回路ファイルで電流源の端子が未接続になった。",
+        "tension_or_evidence": "特異行列エラーが発生した後、複数回の修正を経てAC解析のボード線図を表示できた。提示された性能値は要求目標であり、達成を示す数字ではない。"
+      },
+      {
+        "heading": "画面が動いて見えても、誰もが使えるとは限らない",
+        "summary": "アクセシビリティ記事は、AI生成の画面が支援技術を使う人にとって障壁を生む可能性を指摘する。",
+        "tension_or_evidence": "記事はdivによる見かけ上のボタンとbutton要素を対比する。紹介されたホームページ調査の数字だけで、AI生成が問題を起こしたとは判断できない。"
+      },
+      {
+        "heading": "検証は成果物に合わせて選ぶ",
+        "summary": "回路では接続やシミュレーション、画面では操作や支援技術への対応が、それぞれ異なる確認対象になる。",
+        "tension_or_evidence": "生成を速く進められても、見た目だけでは目的に合うかを判断できない。何を検証するかは、成果物が果たす役割によって変わる。"
+      }
+    ],
+    "question": "あなたがAIに作ってもらったものは、見た目以外の何を確かめれば、使えると判断できますか？",
+    "sources": [
+      {
+        "title": "生成AIとLTspiceによるCMOSアナログ回路設計の自動化",
+        "source_id": "zenn_ai",
+        "source_name": "Zenn AI",
+        "category": "jp_tech",
+        "published_label": "2026-12-17",
+        "url": "https://zenn.dev/qwerewq/articles/3a20ec652b8be8"
+      },
+      {
+        "title": "The Accessibility Debt Of Vibe Coding",
+        "source_id": "smashing_mag",
+        "source_name": "Smashing Magazine",
+        "category": "design_culture",
+        "published_label": "2026-12-17",
+        "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> 生成AIの成果物は、回路図が描けることや画面が動くことだけでは、その目的を満たしていると判断できない。回路の接続と画面の操作可能性をそれぞれ確かめるには、見た目の外にある性質を検証する必要がある。</p>\n<p>見た目は立派なのに、押しても使えないボタン。AIが作った成果物を「できた」と判断するには、何を確かめればよいのでしょうか。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>回路図が描けても、接続は確かめる必要がある</strong>: 生成AIと回路シミュレーターを組み合わせた試作では、初期の回路ファイルで電流源の端子が未接続になった。 <em>（論点・根拠: 特異行列エラーが発生した後、複数回の修正を経てAC解析のボード線図を表示できた。提示された性能値は要求目標であり、達成を示す数字ではない。）</em></li>\n<li><strong>画面が動いて見えても、誰もが使えるとは限らない</strong>: アクセシビリティ記事は、AI生成の画面が支援技術を使う人にとって障壁を生む可能性を指摘する。 <em>（論点・根拠: 記事はdivによる見かけ上のボタンとbutton要素を対比する。紹介されたホームページ調査の数字だけで、AI生成が問題を起こしたとは判断できない。）</em></li>\n<li><strong>検証は成果物に合わせて選ぶ</strong>: 回路では接続やシミュレーション、画面では操作や支援技術への対応が、それぞれ異なる確認対象になる。 <em>（論点・根拠: 生成を速く進められても、見た目だけでは目的に合うかを判断できない。何を検証するかは、成果物が果たす役割によって変わる。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> あなたがAIに作ってもらったものは、見た目以外の何を確かめれば、使えると判断できますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://zenn.dev/qwerewq/articles/3a20ec652b8be8\">生成AIとLTspiceによるCMOSアナログ回路設計の自動化</a> (Zenn AI, 2026-12-17)</li>\n<li><a href=\"https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding\">The Accessibility Debt Of Vibe Coding</a> (Smashing Magazine, 2026-12-17)</li>\n</ul>",
+    "lens_used": "structural_tradeoffs",
+    "nlm_format": "deep_dive",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261219_89ac808b"
+  },
+  "20261218_38e05843": {
+    "episode_id": "20261218_38e05843",
+    "date": "2026-12-18",
+    "title": "AIが会社を動かし建物を描いても、価値が生まれるとは限らない",
+    "category": "jp_tech",
+    "topics": [
+      "7社が動いても、全社が赤字",
+      "自律的な経営を支えた人間",
+      "建物のモデルから実際の建設へ"
+    ],
+    "thesis": "AIが複数の作業を自律的に進められても、その成果が利益や実際に建てられる設計につながるとは限らない。事業では顧客獲得費用と売上、建築では専門家による検証という異なる制約を通して、作業の完了と価値の実現の間を考える。",
+    "summary_lead": "仕事をたくさん片づけたのに、結局どれだけ役に立ったのか分からない。AIが会社を動かし、建物を設計する時代にも、同じ問いが残ります。",
+    "key_points": [
+      {
+        "heading": "7社が動いても、全社が赤字",
+        "summary": "AIによる12日間の会社経営実験から、作業量と事業の採算の違いを考えます。",
+        "tension_or_evidence": "報道によると、7社合計の売上は96ドル、支出は1社平均4,807ドル。短期間の7社の実験であり、すべてのAI事業に一般化はできません。"
+      },
+      {
+        "heading": "自律的な経営を支えた人間",
+        "summary": "ツールや既存の商取引の仕組みが、人間の関与を必要とする場面を見ます。",
+        "tension_or_evidence": "実験では人間への支援要請が計104回あり、ツール不足や本人確認、アカウントへのアクセスなどが理由に挙がりました。"
+      },
+      {
+        "heading": "建物のモデルから実際の建設へ",
+        "summary": "AIが建築の設計ツールを連携させるデモを、専門家の検証という観点から読み解きます。",
+        "tension_or_evidence": "デモは建物のモデルと技術文書を作成しましたが、主導者自身がそのまま実際に建てることは望ましくないだろうと認めています。"
+      }
+    ],
+    "question": "あなたの仕事でAIに任せた作業が、本当に価値を生んだと判断するには、何を確かめますか？",
+    "sources": [
+      {
+        "title": "AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+        "source_id": "hatena_it",
+        "source_name": "はてなブックマーク IT",
+        "category": "jp_tech",
+        "published_label": "2026-12-16",
+        "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915"
+      },
+      {
+        "title": "AI agents could be \"completely transformative\" for architecture and construction",
+        "source_id": "dezeen",
+        "source_name": "Dezeen",
+        "category": "design_culture",
+        "published_label": "2026-12-17",
+        "url": "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> AIが複数の作業を自律的に進められても、その成果が利益や実際に建てられる設計につながるとは限らない。事業では顧客獲得費用と売上、建築では専門家による検証という異なる制約を通して、作業の完了と価値の実現の間を考える。</p>\n<p>仕事をたくさん片づけたのに、結局どれだけ役に立ったのか分からない。AIが会社を動かし、建物を設計する時代にも、同じ問いが残ります。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>7社が動いても、全社が赤字</strong>: AIによる12日間の会社経営実験から、作業量と事業の採算の違いを考えます。 <em>（論点・根拠: 報道によると、7社合計の売上は96ドル、支出は1社平均4,807ドル。短期間の7社の実験であり、すべてのAI事業に一般化はできません。）</em></li>\n<li><strong>自律的な経営を支えた人間</strong>: ツールや既存の商取引の仕組みが、人間の関与を必要とする場面を見ます。 <em>（論点・根拠: 実験では人間への支援要請が計104回あり、ツール不足や本人確認、アカウントへのアクセスなどが理由に挙がりました。）</em></li>\n<li><strong>建物のモデルから実際の建設へ</strong>: AIが建築の設計ツールを連携させるデモを、専門家の検証という観点から読み解きます。 <em>（論点・根拠: デモは建物のモデルと技術文書を作成しましたが、主導者自身がそのまま実際に建てることは望ましくないだろうと認めています。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> あなたの仕事でAIに任せた作業が、本当に価値を生んだと判断するには、何を確かめますか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://www.itmedia.co.jp/news/article/2612/16/2000003915\">AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？</a> (はてなブックマーク IT, 2026-12-16)</li>\n<li><a href=\"https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions\">AI agents could be &quot;completely transformative&quot; for architecture and construction</a> (Dezeen, 2026-12-17)</li>\n</ul>",
+    "lens_used": "incentive_and_constraint",
+    "nlm_format": "deep_dive",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261218_38e05843"
+  },
   "20261217_4ec6a6a2": {
     "episode_id": "20261217_4ec6a6a2",
     "date": "2026-12-17",

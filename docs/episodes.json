@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-17T06:39:43.636550+09:00",
+  "generated_at": "2026-12-19T06:39:11.759242+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,50 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 499,
+  "episode_count": 501,
   "episodes": [
+    {
+      "episode_id": "20261219_89ac808b",
+      "title": "AIが作った回路と画面は、見た目だけでなぜ信じられないのか",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/4254a2ff-4018-41bf-96ec-0ec3066be47c.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 10282924,
+      "sha256": "89ac808b748a48d4eb0dc04403baff64327c399b668186e2efaad57d48fd222e",
+      "duration_sec": 842,
+      "filename": "2026-12-19_20261219_89ac808b.m4a",
+      "summary": "【今日のテーゼ】生成AIの成果物は、回路図が描けることや画面が動くことだけでは、その目的を満たしていると判断できない。回路の接続と画面の操作可能性をそれぞれ確かめるには、見た目の外にある性質を検証する必要がある。 見た目は立派なのに、押しても使えないボタン。AIが作った成果物を「できた」と判断するには、何を確かめればよいのでしょうか。 【本日の論点】 1. 回路図が描けても、接続は確かめる必要がある: 生成AIと回路シミュレーターを組み合わせた試作では、初期の回路ファイルで電流源の端子が未接続になった。（論点・根拠: 特異行列エラーが発生した後、複...",
+      "category": "design_culture",
+      "topics": [
+        "回路図が描けても、接続は確かめる必要がある",
+        "画面が動いて見えても、誰もが使えるとは限らない",
+        "検証は成果物に合わせて選ぶ"
+      ],
+      "nlm_format": "deep_dive",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261219_89ac808b"
+    },
+    {
+      "episode_id": "20261218_38e05843",
+      "title": "AIが会社を動かし建物を描いても、価値が生まれるとは限らない",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/f1ca9bdd-0c42-4c28-be00-bf9d77ad5fb5.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 9571646,
+      "sha256": "38e058436269c7101ef45c94e3ba78a562ac8c09273bb8cbf93b7b5915b7c0d4",
+      "duration_sec": 784,
+      "filename": "2026-12-18_20261218_38e05843.m4a",
+      "summary": "【今日のテーゼ】AIが複数の作業を自律的に進められても、その成果が利益や実際に建てられる設計につながるとは限らない。事業では顧客獲得費用と売上、建築では専門家による検証という異なる制約を通して、作業の完了と価値の実現の間を考える。 仕事をたくさん片づけたのに、結局どれだけ役に立ったのか分からない。AIが会社を動かし、建物を設計する時代にも、同じ問いが残ります。 【本日の論点】 1. 7社が動いても、全社が赤字: AIによる12日間の会社経営実験から、作業量と事業の採算の違いを考えます。（論点・根拠: 報道によると、7社合計の売上は96ドル、支出は1...",
+      "category": "jp_tech",
+      "topics": [
+        "7社が動いても、全社が赤字",
+        "自律的な経営を支えた人間",
+        "建物のモデルから実際の建設へ"
+      ],
+      "nlm_format": "deep_dive",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261218_38e05843"
+    },
     {
       "episode_id": "20261217_4ec6a6a2",
       "title": "AIが間違った記録を信じたら、工場と投資で何が起きる？",

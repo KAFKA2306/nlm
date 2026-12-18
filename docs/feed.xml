@@ -21,6 +21,80 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>AIが作った回路と画面は、見た目だけでなぜ信じられないのか</title>
+      <link>https://kafka2306.github.io/nlm/?ep=20261219_89ac808b</link>
+      <description>【今日のテーゼ】生成AIの成果物は、回路図が描けることや画面が動くことだけでは、その目的を満たしていると判断できない。回路の接続と画面の操作可能性をそれぞれ確かめるには、見た目の外にある性質を検証する必要がある。
+
+見た目は立派なのに、押しても使えないボタン。AIが作った成果物を「できた」と判断するには、何を確かめればよいのでしょうか。
+
+【本日の論点】
+1. 回路図が描けても、接続は確かめる必要がある: 生成AIと回路シミュレーターを組み合わせた試作では、初期の回路ファイルで電流源の端子が未接続になった。（論点・根拠: 特異行列エラーが発生した後、複数回の修正を経てAC解析のボード線図を表示できた。提示された性能値は要求目標であり、達成を示す数字ではない。）
+2. 画面が動いて見えても、誰もが使えるとは限らない: アクセシビリティ記事は、AI生成の画面が支援技術を使う人にとって障壁を生む可能性を指摘する。（論点・根拠: 記事はdivによる見かけ上のボタンとbutton要素を対比する。紹介されたホームページ調査の数字だけで、AI生成が問題を起こしたとは判断できない。）
+3. 検証は成果物に合わせて選ぶ: 回路では接続やシミュレーション、画面では操作や支援技術への対応が、それぞれ異なる確認対象になる。（論点・根拠: 生成を速く進められても、見た目だけでは目的に合うかを判断できない。何を検証するかは、成果物が果たす役割によって変わる。）
+
+【今日の1問】あなたがAIに作ってもらったものは、見た目以外の何を確かめれば、使えると判断できますか？
+
+【一次出典】
+- Zenn AI｜生成AIとLTspiceによるCMOSアナログ回路設計の自動化 (2026-12-17) — https://zenn.dev/qwerewq/articles/3a20ec652b8be8
+- Smashing Magazine｜The Accessibility Debt Of Vibe Coding (2026-12-17) — https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; 生成AIの成果物は、回路図が描けることや画面が動くことだけでは、その目的を満たしていると判断できない。回路の接続と画面の操作可能性をそれぞれ確かめるには、見た目の外にある性質を検証する必要がある。&lt;/p&gt;
+&lt;p&gt;見た目は立派なのに、押しても使えないボタン。AIが作った成果物を「できた」と判断するには、何を確かめればよいのでしょうか。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;回路図が描けても、接続は確かめる必要がある&lt;/strong&gt;: 生成AIと回路シミュレーターを組み合わせた試作では、初期の回路ファイルで電流源の端子が未接続になった。 &lt;em&gt;（論点・根拠: 特異行列エラーが発生した後、複数回の修正を経てAC解析のボード線図を表示できた。提示された性能値は要求目標であり、達成を示す数字ではない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;画面が動いて見えても、誰もが使えるとは限らない&lt;/strong&gt;: アクセシビリティ記事は、AI生成の画面が支援技術を使う人にとって障壁を生む可能性を指摘する。 &lt;em&gt;（論点・根拠: 記事はdivによる見かけ上のボタンとbutton要素を対比する。紹介されたホームページ調査の数字だけで、AI生成が問題を起こしたとは判断できない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;検証は成果物に合わせて選ぶ&lt;/strong&gt;: 回路では接続やシミュレーション、画面では操作や支援技術への対応が、それぞれ異なる確認対象になる。 &lt;em&gt;（論点・根拠: 生成を速く進められても、見た目だけでは目的に合うかを判断できない。何を検証するかは、成果物が果たす役割によって変わる。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; あなたがAIに作ってもらったものは、見た目以外の何を確かめれば、使えると判断できますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://zenn.dev/qwerewq/articles/3a20ec652b8be8&quot;&gt;生成AIとLTspiceによるCMOSアナログ回路設計の自動化&lt;/a&gt; (Zenn AI, 2026-12-17)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding&quot;&gt;The Accessibility Debt Of Vibe Coding&lt;/a&gt; (Smashing Magazine, 2026-12-17)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261219_89ac808b</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/4254a2ff-4018-41bf-96ec-0ec3066be47c.m4a" type="audio/mp4" length="10282924"/>
+      <itunes:duration>00:14:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AIが会社を動かし建物を描いても、価値が生まれるとは限らない</title>
+      <link>https://kafka2306.github.io/nlm/?ep=20261218_38e05843</link>
+      <description>【今日のテーゼ】AIが複数の作業を自律的に進められても、その成果が利益や実際に建てられる設計につながるとは限らない。事業では顧客獲得費用と売上、建築では専門家による検証という異なる制約を通して、作業の完了と価値の実現の間を考える。
+
+仕事をたくさん片づけたのに、結局どれだけ役に立ったのか分からない。AIが会社を動かし、建物を設計する時代にも、同じ問いが残ります。
+
+【本日の論点】
+1. 7社が動いても、全社が赤字: AIによる12日間の会社経営実験から、作業量と事業の採算の違いを考えます。（論点・根拠: 報道によると、7社合計の売上は96ドル、支出は1社平均4,807ドル。短期間の7社の実験であり、すべてのAI事業に一般化はできません。）
+2. 自律的な経営を支えた人間: ツールや既存の商取引の仕組みが、人間の関与を必要とする場面を見ます。（論点・根拠: 実験では人間への支援要請が計104回あり、ツール不足や本人確認、アカウントへのアクセスなどが理由に挙がりました。）
+3. 建物のモデルから実際の建設へ: AIが建築の設計ツールを連携させるデモを、専門家の検証という観点から読み解きます。（論点・根拠: デモは建物のモデルと技術文書を作成しましたが、主導者自身がそのまま実際に建てることは望ましくないだろうと認めています。）
+
+【今日の1問】あなたの仕事でAIに任せた作業が、本当に価値を生んだと判断するには、何を確かめますか？
+
+【一次出典】
+- はてなブックマーク IT｜AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？ (2026-12-16) — https://www.itmedia.co.jp/news/article/2612/16/2000003915
+- Dezeen｜AI agents could be &quot;completely transformative&quot; for architecture and construction (2026-12-17) — https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; AIが複数の作業を自律的に進められても、その成果が利益や実際に建てられる設計につながるとは限らない。事業では顧客獲得費用と売上、建築では専門家による検証という異なる制約を通して、作業の完了と価値の実現の間を考える。&lt;/p&gt;
+&lt;p&gt;仕事をたくさん片づけたのに、結局どれだけ役に立ったのか分からない。AIが会社を動かし、建物を設計する時代にも、同じ問いが残ります。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;7社が動いても、全社が赤字&lt;/strong&gt;: AIによる12日間の会社経営実験から、作業量と事業の採算の違いを考えます。 &lt;em&gt;（論点・根拠: 報道によると、7社合計の売上は96ドル、支出は1社平均4,807ドル。短期間の7社の実験であり、すべてのAI事業に一般化はできません。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;自律的な経営を支えた人間&lt;/strong&gt;: ツールや既存の商取引の仕組みが、人間の関与を必要とする場面を見ます。 &lt;em&gt;（論点・根拠: 実験では人間への支援要請が計104回あり、ツール不足や本人確認、アカウントへのアクセスなどが理由に挙がりました。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;建物のモデルから実際の建設へ&lt;/strong&gt;: AIが建築の設計ツールを連携させるデモを、専門家の検証という観点から読み解きます。 &lt;em&gt;（論点・根拠: デモは建物のモデルと技術文書を作成しましたが、主導者自身がそのまま実際に建てることは望ましくないだろうと認めています。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; あなたの仕事でAIに任せた作業が、本当に価値を生んだと判断するには、何を確かめますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.itmedia.co.jp/news/article/2612/16/2000003915&quot;&gt;AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？&lt;/a&gt; (はてなブックマーク IT, 2026-12-16)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions&quot;&gt;AI agents could be &amp;quot;completely transformative&amp;quot; for architecture and construction&lt;/a&gt; (Dezeen, 2026-12-17)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261218_38e05843</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/f1ca9bdd-0c42-4c28-be00-bf9d77ad5fb5.m4a" type="audio/mp4" length="9571646"/>
+      <itunes:duration>00:13:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AIが間違った記録を信じたら、工場と投資で何が起きる？</title>
       <link>https://kafka2306.github.io/nlm/?ep=20261217_4ec6a6a2</link>
       <description>【今日のテーゼ】AIエージェントの判断は、推論能力だけでなく、参照する記録が実際の状態と一致しているかに左右される。工場の計画と投資判断という異なる場面を通じ、実行前の照合と状況変化時の停止が信頼性にどう関わるかを検討する。
