@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-19T06:39:11.759242+09:00",
+  "generated_at": "2026-12-20T06:39:35.692721+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,29 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 501,
+  "episode_count": 502,
   "episodes": [
+    {
+      "episode_id": "20261220_9c25162e",
+      "title": "似た式はどこまで信じられる？物理の類推とAI速度予測",
+      "published_at": "2026-12-20T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/a43a26bc-f192-46a1-a5d1-5e50d97bed47.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 10610867,
+      "sha256": "9c25162e49a88ef6c70e63462ec657ffbf4a1a92d56fede0d97d44a679e68b4b",
+      "duration_sec": 869,
+      "filename": "2026-12-20_20261220_9c25162e.m4a",
+      "summary": "【今日のテーゼ】異なる現象を同じ形のモデルで捉えると理解や予測が進む一方、モデルが省いた条件は実測との差となって現れる。物理学の類推とAIの動作速度予測を通じて、使える近似と行き過ぎた一般化を見分ける。 地図では同じ距離でも、坂道と平坦な道では歩く時間が違う。便利な予測は、何を省いているのでしょうか。 【本日の論点】 1. 自然界で式が似る理由を考える: 重力と電気力には距離の二乗に反比例する共通の形があり、異なる分野を理解する手がかりになる。（論点・根拠: 似た式は知識を移す助けになる一方、類推をそのまま別の現象の結論にまで広げると誤りうる。）...",
+      "category": "jp_tech",
+      "topics": [
+        "自然界で式が似る理由を考える",
+        "同じ速度予測でも実測は変わる",
+        "近似を使う前に条件を確かめる"
+      ],
+      "nlm_format": "critique",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261220_9c25162e"
+    },
     {
       "episode_id": "20261219_89ac808b",
       "title": "AIが作った回路と画面は、見た目だけでなぜ信じられないのか",

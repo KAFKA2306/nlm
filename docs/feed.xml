@@ -21,6 +21,43 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>似た式はどこまで信じられる？物理の類推とAI速度予測</title>
+      <link>https://kafka2306.github.io/nlm/?ep=20261220_9c25162e</link>
+      <description>【今日のテーゼ】異なる現象を同じ形のモデルで捉えると理解や予測が進む一方、モデルが省いた条件は実測との差となって現れる。物理学の類推とAIの動作速度予測を通じて、使える近似と行き過ぎた一般化を見分ける。
+
+地図では同じ距離でも、坂道と平坦な道では歩く時間が違う。便利な予測は、何を省いているのでしょうか。
+
+【本日の論点】
+1. 自然界で式が似る理由を考える: 重力と電気力には距離の二乗に反比例する共通の形があり、異なる分野を理解する手がかりになる。（論点・根拠: 似た式は知識を移す助けになる一方、類推をそのまま別の現象の結論にまで広げると誤りうる。）
+2. 同じ速度予測でも実測は変わる: AIモデルのCPU速度を測った記事では、2台に同じ毎秒9.5トークンという推定が出た。（論点・根拠: 同じ1.5Bモデルの実測は環境Aで毎秒23.88、環境Bで38.09〜41.20トークン。推定が機械間の違いを十分に表せていない例として読む。）
+3. 近似を使う前に条件を確かめる: 単純なモデルは見通しを与えるが、目的に合うかは省かれた条件と実測の比較で確かめる。（論点・根拠: 今回の速度実験は特定のモデル、量子化形式、入力・生成長、スレッド数に基づき、結果を全環境に一般化できない。）
+
+【今日の1問】あなたが仕事や日常で使う予測は、どんな条件を省いていて、何を実測すれば確かめられるでしょうか？
+
+【一次出典】
+- Quanta Magazine｜Why Does Nature Rhyme? (2026-12-18) — https://www.quantamagazine.org/why-does-nature-rhyme-20261218
+- Zenn AI｜llmfitの推定tok/sを実測と比べた——CPUでは実測の4分の1以下、GPUではほぼ一致 (2026-12-19) — https://zenn.dev/matsushima_a/articles/day-080-llmfit-estimate-vs-measured</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; 異なる現象を同じ形のモデルで捉えると理解や予測が進む一方、モデルが省いた条件は実測との差となって現れる。物理学の類推とAIの動作速度予測を通じて、使える近似と行き過ぎた一般化を見分ける。&lt;/p&gt;
+&lt;p&gt;地図では同じ距離でも、坂道と平坦な道では歩く時間が違う。便利な予測は、何を省いているのでしょうか。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;自然界で式が似る理由を考える&lt;/strong&gt;: 重力と電気力には距離の二乗に反比例する共通の形があり、異なる分野を理解する手がかりになる。 &lt;em&gt;（論点・根拠: 似た式は知識を移す助けになる一方、類推をそのまま別の現象の結論にまで広げると誤りうる。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;同じ速度予測でも実測は変わる&lt;/strong&gt;: AIモデルのCPU速度を測った記事では、2台に同じ毎秒9.5トークンという推定が出た。 &lt;em&gt;（論点・根拠: 同じ1.5Bモデルの実測は環境Aで毎秒23.88、環境Bで38.09〜41.20トークン。推定が機械間の違いを十分に表せていない例として読む。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;近似を使う前に条件を確かめる&lt;/strong&gt;: 単純なモデルは見通しを与えるが、目的に合うかは省かれた条件と実測の比較で確かめる。 &lt;em&gt;（論点・根拠: 今回の速度実験は特定のモデル、量子化形式、入力・生成長、スレッド数に基づき、結果を全環境に一般化できない。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; あなたが仕事や日常で使う予測は、どんな条件を省いていて、何を実測すれば確かめられるでしょうか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.quantamagazine.org/why-does-nature-rhyme-20261218&quot;&gt;Why Does Nature Rhyme?&lt;/a&gt; (Quanta Magazine, 2026-12-18)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://zenn.dev/matsushima_a/articles/day-080-llmfit-estimate-vs-measured&quot;&gt;llmfitの推定tok/sを実測と比べた——CPUでは実測の4分の1以下、GPUではほぼ一致&lt;/a&gt; (Zenn AI, 2026-12-19)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261220_9c25162e</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/a43a26bc-f192-46a1-a5d1-5e50d97bed47.m4a" type="audio/mp4" length="10610867"/>
+      <itunes:duration>00:14:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>AIが作った回路と画面は、見た目だけでなぜ信じられないのか</title>
       <link>https://kafka2306.github.io/nlm/?ep=20261219_89ac808b</link>
       <description>【今日のテーゼ】生成AIの成果物は、回路図が描けることや画面が動くことだけでは、その目的を満たしていると判断できない。回路の接続と画面の操作可能性をそれぞれ確かめるには、見た目の外にある性質を検証する必要がある。
