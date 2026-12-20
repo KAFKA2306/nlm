@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-20T06:39:35.692721+09:00",
+  "generated_at": "2026-12-21T06:38:57.153561+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,29 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 502,
+  "episode_count": 503,
   "episodes": [
+    {
+      "episode_id": "20261221_e31d3d03",
+      "title": "なぜこのページを開いた？庭づくりから考える調べ物の設計",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/323dda66-c98e-43a3-aa5e-b3cd85d27c4d.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 9367999,
+      "sha256": "e31d3d032b063cbe16bb22ec5d5a1fc598dd33bcecb7da0041f7560655754da9",
+      "duration_sec": 767,
+      "filename": "2026-12-21_20261221_e31d3d03.m4a",
+      "summary": "【今日のテーゼ】調べ物を支えるのは、情報を集める速さだけでなく、どこから何にたどり着いたかを後から見渡せる配置かもしれない。ブラウザの実験と庭づくりの書評を手がかりに、最初から完成図を決めず、探索の途中で関係を組み立てる設計を考える。 開きっぱなしのタブを眺めて、なぜこのページに来たのか思い出せなくなったことはありませんか。 【本日の論点】 1. ページを並べて探索の道筋を残す: Canvas Browserはリンク先を元ページの隣に開き、ページを動かしたり縮小して全体を見渡したりできる。（論点・根拠: 作者は開いた理由を覚えておきたいと語る一方、...",
+      "category": "eng_oss",
+      "topics": [
+        "ページを並べて探索の道筋を残す",
+        "庭づくりと途中で変わる設計",
+        "自由に配置できる道具をどう使うか"
+      ],
+      "nlm_format": "deep_dive",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261221_e31d3d03"
+    },
     {
       "episode_id": "20261220_9c25162e",
       "title": "似た式はどこまで信じられる？物理の類推とAI速度予測",

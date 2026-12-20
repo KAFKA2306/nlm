@@ -1,4 +1,58 @@
 {
+  "20261221_e31d3d03": {
+    "episode_id": "20261221_e31d3d03",
+    "date": "2026-12-21",
+    "title": "なぜこのページを開いた？庭づくりから考える調べ物の設計",
+    "category": "eng_oss",
+    "topics": [
+      "ページを並べて探索の道筋を残す",
+      "庭づくりと途中で変わる設計",
+      "自由に配置できる道具をどう使うか"
+    ],
+    "thesis": "調べ物を支えるのは、情報を集める速さだけでなく、どこから何にたどり着いたかを後から見渡せる配置かもしれない。ブラウザの実験と庭づくりの書評を手がかりに、最初から完成図を決めず、探索の途中で関係を組み立てる設計を考える。",
+    "summary_lead": "開きっぱなしのタブを眺めて、なぜこのページに来たのか思い出せなくなったことはありませんか。",
+    "key_points": [
+      {
+        "heading": "ページを並べて探索の道筋を残す",
+        "summary": "Canvas Browserはリンク先を元ページの隣に開き、ページを動かしたり縮小して全体を見渡したりできる。",
+        "tension_or_evidence": "作者は開いた理由を覚えておきたいと語る一方、コメントには、普段の閲覧では煩雑になり得るという疑問や、親子関係を持つタブで足りるという意見もある。"
+      },
+      {
+        "heading": "庭づくりと途中で変わる設計",
+        "summary": "読書記事は『庭のかたちが生まれるとき』を、設計図がない状態で素材や職人が応答しながら庭の形が生まれる過程を論じた本として紹介する。",
+        "tension_or_evidence": "庭とブラウザに共通する「途中で関係を組み立てる」という見方は番組の類推であり、操作の効果を実証する根拠ではない。"
+      },
+      {
+        "heading": "自由に配置できる道具をどう使うか",
+        "summary": "ページ間の関係を見渡せることと、日常の閲覧を手早く続けられることの両方を考える。",
+        "tension_or_evidence": "Canvas Browserは公開初期で、提示された情報ではmacOS 15以降のApple silicon向けに限られる。作者自身も、すべての人にとってより良い使い心地かは分からないとしている。"
+      }
+    ],
+    "question": "あなたが調べ物の途中で残したいのは、ページそのものですか、それともそこにたどり着いた道筋ですか？",
+    "sources": [
+      {
+        "title": "Show HN: A web browser for going down rabbit holes",
+        "source_id": "hn_show",
+        "source_name": "Show HN",
+        "category": "eng_oss",
+        "published_label": "2026-12-20",
+        "url": "https://news.ycombinator.com/item?id=50975131"
+      },
+      {
+        "title": "2026 年に読んでよかった本",
+        "source_id": "hatena_it",
+        "source_name": "はてなブックマーク IT",
+        "category": "jp_tech",
+        "published_label": "2026-12-20",
+        "url": "https://azukiazusa.dev/blog/books-i-liked-in-2026"
+      }
+    ],
+    "show_notes_html": "<p><strong>今日のテーゼ:</strong> 調べ物を支えるのは、情報を集める速さだけでなく、どこから何にたどり着いたかを後から見渡せる配置かもしれない。ブラウザの実験と庭づくりの書評を手がかりに、最初から完成図を決めず、探索の途中で関係を組み立てる設計を考える。</p>\n<p>開きっぱなしのタブを眺めて、なぜこのページに来たのか思い出せなくなったことはありませんか。</p>\n<h3>本日の論点</h3>\n<ul>\n<li><strong>ページを並べて探索の道筋を残す</strong>: Canvas Browserはリンク先を元ページの隣に開き、ページを動かしたり縮小して全体を見渡したりできる。 <em>（論点・根拠: 作者は開いた理由を覚えておきたいと語る一方、コメントには、普段の閲覧では煩雑になり得るという疑問や、親子関係を持つタブで足りるという意見もある。）</em></li>\n<li><strong>庭づくりと途中で変わる設計</strong>: 読書記事は『庭のかたちが生まれるとき』を、設計図がない状態で素材や職人が応答しながら庭の形が生まれる過程を論じた本として紹介する。 <em>（論点・根拠: 庭とブラウザに共通する「途中で関係を組み立てる」という見方は番組の類推であり、操作の効果を実証する根拠ではない。）</em></li>\n<li><strong>自由に配置できる道具をどう使うか</strong>: ページ間の関係を見渡せることと、日常の閲覧を手早く続けられることの両方を考える。 <em>（論点・根拠: Canvas Browserは公開初期で、提示された情報ではmacOS 15以降のApple silicon向けに限られる。作者自身も、すべての人にとってより良い使い心地かは分からないとしている。）</em></li>\n</ul>\n<p><strong>今日の1問:</strong> あなたが調べ物の途中で残したいのは、ページそのものですか、それともそこにたどり着いた道筋ですか？</p>\n<h3>一次出典</h3>\n<ul>\n<li><a href=\"https://news.ycombinator.com/item?id=50975131\">Show HN: A web browser for going down rabbit holes</a> (Show HN, 2026-12-20)</li>\n<li><a href=\"https://azukiazusa.dev/blog/books-i-liked-in-2026\">2026 年に読んでよかった本</a> (はてなブックマーク IT, 2026-12-20)</li>\n</ul>",
+    "lens_used": "historical_parallel_and_books",
+    "nlm_format": "deep_dive",
+    "nlm_length": "default",
+    "web_url": "https://kafka2306.github.io/nlm/?ep=20261221_e31d3d03"
+  },
   "20261220_9c25162e": {
     "episode_id": "20261220_9c25162e",
     "date": "2026-12-20",

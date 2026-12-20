@@ -21,6 +21,43 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>なぜこのページを開いた？庭づくりから考える調べ物の設計</title>
+      <link>https://kafka2306.github.io/nlm/?ep=20261221_e31d3d03</link>
+      <description>【今日のテーゼ】調べ物を支えるのは、情報を集める速さだけでなく、どこから何にたどり着いたかを後から見渡せる配置かもしれない。ブラウザの実験と庭づくりの書評を手がかりに、最初から完成図を決めず、探索の途中で関係を組み立てる設計を考える。
+
+開きっぱなしのタブを眺めて、なぜこのページに来たのか思い出せなくなったことはありませんか。
+
+【本日の論点】
+1. ページを並べて探索の道筋を残す: Canvas Browserはリンク先を元ページの隣に開き、ページを動かしたり縮小して全体を見渡したりできる。（論点・根拠: 作者は開いた理由を覚えておきたいと語る一方、コメントには、普段の閲覧では煩雑になり得るという疑問や、親子関係を持つタブで足りるという意見もある。）
+2. 庭づくりと途中で変わる設計: 読書記事は『庭のかたちが生まれるとき』を、設計図がない状態で素材や職人が応答しながら庭の形が生まれる過程を論じた本として紹介する。（論点・根拠: 庭とブラウザに共通する「途中で関係を組み立てる」という見方は番組の類推であり、操作の効果を実証する根拠ではない。）
+3. 自由に配置できる道具をどう使うか: ページ間の関係を見渡せることと、日常の閲覧を手早く続けられることの両方を考える。（論点・根拠: Canvas Browserは公開初期で、提示された情報ではmacOS 15以降のApple silicon向けに限られる。作者自身も、すべての人にとってより良い使い心地かは分からないとしている。）
+
+【今日の1問】あなたが調べ物の途中で残したいのは、ページそのものですか、それともそこにたどり着いた道筋ですか？
+
+【一次出典】
+- Show HN｜Show HN: A web browser for going down rabbit holes (2026-12-20) — https://news.ycombinator.com/item?id=50975131
+- はてなブックマーク IT｜2026 年に読んでよかった本 (2026-12-20) — https://azukiazusa.dev/blog/books-i-liked-in-2026</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; 調べ物を支えるのは、情報を集める速さだけでなく、どこから何にたどり着いたかを後から見渡せる配置かもしれない。ブラウザの実験と庭づくりの書評を手がかりに、最初から完成図を決めず、探索の途中で関係を組み立てる設計を考える。&lt;/p&gt;
+&lt;p&gt;開きっぱなしのタブを眺めて、なぜこのページに来たのか思い出せなくなったことはありませんか。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;ページを並べて探索の道筋を残す&lt;/strong&gt;: Canvas Browserはリンク先を元ページの隣に開き、ページを動かしたり縮小して全体を見渡したりできる。 &lt;em&gt;（論点・根拠: 作者は開いた理由を覚えておきたいと語る一方、コメントには、普段の閲覧では煩雑になり得るという疑問や、親子関係を持つタブで足りるという意見もある。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;庭づくりと途中で変わる設計&lt;/strong&gt;: 読書記事は『庭のかたちが生まれるとき』を、設計図がない状態で素材や職人が応答しながら庭の形が生まれる過程を論じた本として紹介する。 &lt;em&gt;（論点・根拠: 庭とブラウザに共通する「途中で関係を組み立てる」という見方は番組の類推であり、操作の効果を実証する根拠ではない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;自由に配置できる道具をどう使うか&lt;/strong&gt;: ページ間の関係を見渡せることと、日常の閲覧を手早く続けられることの両方を考える。 &lt;em&gt;（論点・根拠: Canvas Browserは公開初期で、提示された情報ではmacOS 15以降のApple silicon向けに限られる。作者自身も、すべての人にとってより良い使い心地かは分からないとしている。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; あなたが調べ物の途中で残したいのは、ページそのものですか、それともそこにたどり着いた道筋ですか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50975131&quot;&gt;Show HN: A web browser for going down rabbit holes&lt;/a&gt; (Show HN, 2026-12-20)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://azukiazusa.dev/blog/books-i-liked-in-2026&quot;&gt;2026 年に読んでよかった本&lt;/a&gt; (はてなブックマーク IT, 2026-12-20)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261221_e31d3d03</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/323dda66-c98e-43a3-aa5e-b3cd85d27c4d.m4a" type="audio/mp4" length="9367999"/>
+      <itunes:duration>00:12:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>似た式はどこまで信じられる？物理の類推とAI速度予測</title>
       <link>https://kafka2306.github.io/nlm/?ep=20261220_9c25162e</link>
       <description>【今日のテーゼ】異なる現象を同じ形のモデルで捉えると理解や予測が進む一方、モデルが省いた条件は実測との差となって現れる。物理学の類推とAIの動作速度予測を通じて、使える近似と行き過ぎた一般化を見分ける。
