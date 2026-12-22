@@ -21,6 +21,80 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <item>
+      <title>AIが研究のアイデアを出す時代、誰が問いを選ぶのか</title>
+      <link>https://kafka2306.github.io/nlm/?ep=20261223_b23f099a</link>
+      <description>【今日のテーゼ】AIが科学研究に入り込むと、問われるのはアイデアの数だけでなく、どの問いに実験時間と資金を配分するかという研究者の選択である。論文中の利用報告と生物学者の反応を手がかりに、探索の広がりと研究の主導権を考える。
+
+仕事で提案が山ほど届いたとき、どれを試すか決めるのも一仕事。科学研究でも、AIがアイデアを増やすほど、その選択が重要になるかもしれません。
+
+【本日の論点】
+1. 論文に記されたAI利用は増えている: 数学・物理の論文調査では、2026年の月次サンプルで生成AIの利用報告が両分野とも増え、数学の増加が特に大きかった。（論点・根拠: 数学は1月の1.7%から9月の30.4%、物理は4.5%から13.4%。明示的に報告された利用の調査であり、研究の質そのものを測った数値ではない。）
+2. 仮説を出すことと試すこと: Anthropicが公開した250件超の未証明の科学的仮説をめぐり、生物学者の受け止めは分かれた。（論点・根拠: 同社の資金を使って仮説を検証するという提案は、研究者が自分の問いと外部から提案された問いのどちらに時間を使うかという問題を浮かび上がらせる。）
+3. 探索の広がりをどう見極めるか: AI支援の報告は研究の進め方が変わる可能性を示す一方、報告件数だけでは発見の質や研究の主導権は分からない。（論点・根拠: 10月の数学サンプルでは26.7%が探索・議論の発展へのAI支援を報告したが、分類には従来型AIと生成AIが含まれ、判定もモデルや設定によって変わりうる。）
+
+【今日の1問】AIが大量の研究アイデアを出せるとき、限られた実験時間をどの問いに使うか、誰がどう決めるべきでしょうか？
+
+【一次出典】
+- MIT Technology Review｜The Download: The year’s worst tech and biology’s AI reckoning (2026-12-22) — https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning
+- arXiv physics｜Is AI Opening New Paths for Scientific Exploration? Preliminary Evidence from Mathematics and Physics Papers (2026-12-22) — https://arxiv.org/abs/2612.31530</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; AIが科学研究に入り込むと、問われるのはアイデアの数だけでなく、どの問いに実験時間と資金を配分するかという研究者の選択である。論文中の利用報告と生物学者の反応を手がかりに、探索の広がりと研究の主導権を考える。&lt;/p&gt;
+&lt;p&gt;仕事で提案が山ほど届いたとき、どれを試すか決めるのも一仕事。科学研究でも、AIがアイデアを増やすほど、その選択が重要になるかもしれません。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;論文に記されたAI利用は増えている&lt;/strong&gt;: 数学・物理の論文調査では、2026年の月次サンプルで生成AIの利用報告が両分野とも増え、数学の増加が特に大きかった。 &lt;em&gt;（論点・根拠: 数学は1月の1.7%から9月の30.4%、物理は4.5%から13.4%。明示的に報告された利用の調査であり、研究の質そのものを測った数値ではない。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;仮説を出すことと試すこと&lt;/strong&gt;: Anthropicが公開した250件超の未証明の科学的仮説をめぐり、生物学者の受け止めは分かれた。 &lt;em&gt;（論点・根拠: 同社の資金を使って仮説を検証するという提案は、研究者が自分の問いと外部から提案された問いのどちらに時間を使うかという問題を浮かび上がらせる。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;探索の広がりをどう見極めるか&lt;/strong&gt;: AI支援の報告は研究の進め方が変わる可能性を示す一方、報告件数だけでは発見の質や研究の主導権は分からない。 &lt;em&gt;（論点・根拠: 10月の数学サンプルでは26.7%が探索・議論の発展へのAI支援を報告したが、分類には従来型AIと生成AIが含まれ、判定もモデルや設定によって変わりうる。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; AIが大量の研究アイデアを出せるとき、限られた実験時間をどの問いに使うか、誰がどう決めるべきでしょうか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning&quot;&gt;The Download: The year’s worst tech and biology’s AI reckoning&lt;/a&gt; (MIT Technology Review, 2026-12-22)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://arxiv.org/abs/2612.31530&quot;&gt;Is AI Opening New Paths for Scientific Exploration? Preliminary Evidence from Mathematics and Physics Papers&lt;/a&gt; (arXiv physics, 2026-12-22)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261223_b23f099a</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/0772e70f-4fca-4d63-a418-f2a0daa129ac.m4a" type="audio/mp4" length="11470877"/>
+      <itunes:duration>00:15:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>半導体メモリーの競争は、なぜ資金の持久力で決まるのか</title>
+      <link>https://kafka2306.github.io/nlm/?ep=20261222_42f04601</link>
+      <description>【今日のテーゼ】メモリー産業では技術力に加え、好不況をまたいで工場への投資と損失に耐える資金の持久力が競争構造を左右する。中国企業の台頭と半導体企業の財務感応度を照らし合わせ、投資の継続可能性と公開情報だけでは分からない点を考える。
+
+売れる商品があっても、売れない時期に家賃を払えなければ店は続きません。巨額の工場投資を要するメモリー産業では、誰がその持久力を支えるのでしょうか。
+
+【本日の論点】
+1. 再編を繰り返したメモリー産業: DRAM市場は過去の撤退や買収を経て少数の大手に集約される一方、中国のCXMTとYMTCが存在感を高めています。（論点・根拠: IEEE Spectrumによると、2026年第2四半期のCXMTの世界DRAM売上シェアは10%、YMTCのNAND出荷量はビット数ベースで世界の14%です。指標が異なるため、両者の数字を直接比較することはできません。）
+2. 工場投資を支える資金はどこから来るか: 中国企業の成長を考える手掛かりとして、長年の技術・人材獲得と地方政府などの資金支援を確認します。（論点・根拠: 記事は合肥市政府によるCXMTの初期拡大支援と損失吸収、YMTCへの政府系基金や湖北省政府からの投資を挙げています。支援だけが成長の原因だと断定する材料ではありません。）
+3. 現金の余力と発注データを読み違えない: 財務のストレス感応度は企業間の違いを考える出発点になりますが、将来の業績予想ではありません。（論点・根拠: severeシナリオでMicronのFCFは159.1億ドル、設備投資は199.6億ドル。NAND単独の新規発注額を比較できる開示が0社という結果も、発注ゼロを意味しません。）
+
+【今日の1問】半導体企業が次の不況も投資を続けられるかを判断するなら、利益以外にどんな資金の流れを確かめますか？
+
+【一次出典】
+- IEEE Spectrum｜China’s Memory-Chip Makers Will Take on the World in 2027 (2026-12-22) — https://spectrum.ieee.org/chinese-memory-industry
+- Semiconductor &amp; AI CapEx Ledger｜半導体企業FCF・設備投資ストレス耐性分析 (2026-12-20) (2026-12-20) — https://kafka2306.github.io/semiconductor-earnings-model?view=resilience&amp;at=2026-12-20</description>
+      <content:encoded>&lt;p&gt;&lt;strong&gt;今日のテーゼ:&lt;/strong&gt; メモリー産業では技術力に加え、好不況をまたいで工場への投資と損失に耐える資金の持久力が競争構造を左右する。中国企業の台頭と半導体企業の財務感応度を照らし合わせ、投資の継続可能性と公開情報だけでは分からない点を考える。&lt;/p&gt;
+&lt;p&gt;売れる商品があっても、売れない時期に家賃を払えなければ店は続きません。巨額の工場投資を要するメモリー産業では、誰がその持久力を支えるのでしょうか。&lt;/p&gt;
+&lt;h3&gt;本日の論点&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;再編を繰り返したメモリー産業&lt;/strong&gt;: DRAM市場は過去の撤退や買収を経て少数の大手に集約される一方、中国のCXMTとYMTCが存在感を高めています。 &lt;em&gt;（論点・根拠: IEEE Spectrumによると、2026年第2四半期のCXMTの世界DRAM売上シェアは10%、YMTCのNAND出荷量はビット数ベースで世界の14%です。指標が異なるため、両者の数字を直接比較することはできません。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;工場投資を支える資金はどこから来るか&lt;/strong&gt;: 中国企業の成長を考える手掛かりとして、長年の技術・人材獲得と地方政府などの資金支援を確認します。 &lt;em&gt;（論点・根拠: 記事は合肥市政府によるCXMTの初期拡大支援と損失吸収、YMTCへの政府系基金や湖北省政府からの投資を挙げています。支援だけが成長の原因だと断定する材料ではありません。）&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;現金の余力と発注データを読み違えない&lt;/strong&gt;: 財務のストレス感応度は企業間の違いを考える出発点になりますが、将来の業績予想ではありません。 &lt;em&gt;（論点・根拠: severeシナリオでMicronのFCFは159.1億ドル、設備投資は199.6億ドル。NAND単独の新規発注額を比較できる開示が0社という結果も、発注ゼロを意味しません。）&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;今日の1問:&lt;/strong&gt; 半導体企業が次の不況も投資を続けられるかを判断するなら、利益以外にどんな資金の流れを確かめますか？&lt;/p&gt;
+&lt;h3&gt;一次出典&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://spectrum.ieee.org/chinese-memory-industry&quot;&gt;China’s Memory-Chip Makers Will Take on the World in 2027&lt;/a&gt; (IEEE Spectrum, 2026-12-22)&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://kafka2306.github.io/semiconductor-earnings-model?view=resilience&amp;amp;at=2026-12-20&quot;&gt;半導体企業FCF・設備投資ストレス耐性分析 (2026-12-20)&lt;/a&gt; (Semiconductor &amp;amp; AI CapEx Ledger, 2026-12-20)&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">20261222_42f04601</guid>
+      <enclosure url="https://archive.org/download/kafka-podcast-vault-v2/cf825fed-cc42-46ad-b577-b1e97cf49b41.m4a" type="audio/mp4" length="11182810"/>
+      <itunes:duration>00:15:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>なぜこのページを開いた？庭づくりから考える調べ物の設計</title>
       <link>https://kafka2306.github.io/nlm/?ep=20261221_e31d3d03</link>
       <description>【今日のテーゼ】調べ物を支えるのは、情報を集める速さだけでなく、どこから何にたどり着いたかを後から見渡せる配置かもしれない。ブラウザの実験と庭づくりの書評を手がかりに、最初から完成図を決めず、探索の途中で関係を組み立てる設計を考える。

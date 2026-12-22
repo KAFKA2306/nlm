@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "manifest_type": "kafka-audio-episodes",
-  "generated_at": "2026-12-21T06:38:57.153561+09:00",
+  "generated_at": "2026-12-23T06:39:20.811261+09:00",
   "channel": {
     "title": "KAFKA探究室",
     "language": "ja",
@@ -10,8 +10,50 @@
     "artwork_url": "https://kafka2306.github.io/nlm/artwork.png",
     "episodes_url": "https://kafka2306.github.io/nlm/episodes.json"
   },
-  "episode_count": 503,
+  "episode_count": 505,
   "episodes": [
+    {
+      "episode_id": "20261223_b23f099a",
+      "title": "AIが研究のアイデアを出す時代、誰が問いを選ぶのか",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/0772e70f-4fca-4d63-a418-f2a0daa129ac.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 11470877,
+      "sha256": "b23f099a6b15c896d4960f549cbc3f771c0d45fd95570cfd100b6556599f42a1",
+      "duration_sec": 940,
+      "filename": "2026-12-23_20261223_b23f099a.m4a",
+      "summary": "【今日のテーゼ】AIが科学研究に入り込むと、問われるのはアイデアの数だけでなく、どの問いに実験時間と資金を配分するかという研究者の選択である。論文中の利用報告と生物学者の反応を手がかりに、探索の広がりと研究の主導権を考える。 仕事で提案が山ほど届いたとき、どれを試すか決めるのも一仕事。科学研究でも、AIがアイデアを増やすほど、その選択が重要になるかもしれません。 【本日の論点】 1. 論文に記されたAI利用は増えている: 数学・物理の論文調査では、2026年の月次サンプルで生成AIの利用報告が両分野とも増え、数学の増加が特に大きかった。（論点・根拠...",
+      "category": "science_society",
+      "topics": [
+        "論文に記されたAI利用は増えている",
+        "仮説を出すことと試すこと",
+        "探索の広がりをどう見極めるか"
+      ],
+      "nlm_format": "deep_dive",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261223_b23f099a"
+    },
+    {
+      "episode_id": "20261222_42f04601",
+      "title": "半導体メモリーの競争は、なぜ資金の持久力で決まるのか",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "audio_url": "https://archive.org/download/kafka-podcast-vault-v2/cf825fed-cc42-46ad-b577-b1e97cf49b41.m4a",
+      "mime_type": "audio/mp4",
+      "bytes": 11182810,
+      "sha256": "42f04601afe95bbe05626b1dfb03cab611ec780e7faba8c43494e6eafb620f41",
+      "duration_sec": 916,
+      "filename": "2026-12-22_20261222_42f04601.m4a",
+      "summary": "【今日のテーゼ】メモリー産業では技術力に加え、好不況をまたいで工場への投資と損失に耐える資金の持久力が競争構造を左右する。中国企業の台頭と半導体企業の財務感応度を照らし合わせ、投資の継続可能性と公開情報だけでは分からない点を考える。 売れる商品があっても、売れない時期に家賃を払えなければ店は続きません。巨額の工場投資を要するメモリー産業では、誰がその持久力を支えるのでしょうか。 【本日の論点】 1. 再編を繰り返したメモリー産業: DRAM市場は過去の撤退や買収を経て少数の大手に集約される一方、中国のCXMTとYMTCが存在感を高めています。（論点...",
+      "category": "compute_macro",
+      "topics": [
+        "再編を繰り返したメモリー産業",
+        "工場投資を支える資金はどこから来るか",
+        "現金の余力と発注データを読み違えない"
+      ],
+      "nlm_format": "deep_dive",
+      "has_show_notes": true,
+      "web_url": "https://kafka2306.github.io/nlm/?ep=20261222_42f04601"
+    },
     {
       "episode_id": "20261221_e31d3d03",
       "title": "なぜこのページを開いた？庭づくりから考える調べ物の設計",
